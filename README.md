@@ -4,6 +4,8 @@
 
 ProfitIQ is a synthetic multi-branch retail decision-support project: reconcile sales, margin, expenses, budget and inventory, then surface actions through a reproducible star schema and business KPI model. Designed for native Power BI Desktop, with a self-contained offline HTML preview that can be opened without a license or server.
 
+[![Python and PostgreSQL CI](https://github.com/Surajkumar-hub-wq/ProfitIQ-Enterprise-BI/actions/workflows/ci.yml/badge.svg)](https://github.com/Surajkumar-hub-wq/ProfitIQ-Enterprise-BI/actions/workflows/ci.yml)
+
 ## Explore
 Open `preview/ProfitIQ.html` in your browser. Eight pages, year and branch selectors, a scenario slider and computed metrics use packaged synthetic data. The preview is not a Power BI file. For native implementation use [Power BI setup](docs/power-bi-build.md). The included TMDL script, Power Query M and theme are source deliverables; a verified PBIX is not included.
 
@@ -71,7 +73,7 @@ The loader is single-run into empty tables; a rerun rolls back on conflicts. Use
 | .github/workflows/ci.yml | configured Python + PostgreSQL CI workflow |
 
 ## Evidence and limitations
-See [Python test log](docs/test-log.txt), [reconciliation](docs/reconciliation.json) and [verification](docs/verification.md). CI is configured but not run on GitHub. PostgreSQL SQL execution and Power BI compatibility require local verification. This is a learning/reference implementation: no actual customer data, real profits, production deployment, causality, or verified business impact. The scenario baseline is a trailing mean, not a trained forecast. No paid services used.
+See [Python test log](docs/test-log.txt), [reconciliation](docs/reconciliation.json) and [verification](docs/verification.md). [Python and PostgreSQL CI passed](https://github.com/Surajkumar-hub-wq/ProfitIQ-Enterprise-BI/actions/runs/51021671577): dataset generation, unit tests, validation, schema creation, CSV loading and analytics SQL all completed successfully. Native Power BI compatibility still requires Desktop verification. This is a learning/reference implementation: no actual customer data, real profits, production deployment, causality, or verified business impact. The scenario baseline is a trailing mean, not a trained forecast. No paid services used.
 
 ## Recruiter demo (3 minutes)
 1. Show Executive Overview, switch year and branch.
