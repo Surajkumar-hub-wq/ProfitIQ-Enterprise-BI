@@ -1,0 +1,11 @@
+-- Run from repository root with psql -v ON_ERROR_STOP=1 -f sql/load.psql
+BEGIN;
+SET search_path=profitiq;
+\copy dim_date FROM 'data/dim_date.csv' WITH (FORMAT csv, HEADER true)
+\copy dim_branch FROM 'data/dim_branch.csv' WITH (FORMAT csv, HEADER true)
+\copy dim_product FROM 'data/dim_product.csv' WITH (FORMAT csv, HEADER true)
+\copy dim_customer FROM 'data/dim_customer.csv' WITH (FORMAT csv, HEADER true)
+\copy fact_sales FROM 'data/fact_sales.csv' WITH (FORMAT csv, HEADER true)
+\copy fact_finance FROM 'data/fact_finance.csv' WITH (FORMAT csv, HEADER true)
+\copy fact_inventory FROM 'data/fact_inventory.csv' WITH (FORMAT csv, HEADER true)
+COMMIT;

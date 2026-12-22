@@ -1,0 +1,8001 @@
+customer_id,segment
+1,Consumer
+2,Consumer
+3,Small Business
+4,Small Business
+5,Consumer
+6,Consumer
+7,Corporate
+8,Consumer
+9,Consumer
+10,Consumer
+11,Consumer
+12,Consumer
+13,Small Business
+14,Small Business
+15,Small Business
+16,Consumer
+17,Small Business
+18,Consumer
+19,Consumer
+20,Consumer
+21,Corporate
+22,Consumer
+23,Consumer
+24,Consumer
+25,Small Business
+26,Consumer
+27,Consumer
+28,Consumer
+29,Corporate
+30,Small Business
+31,Corporate
+32,Consumer
+33,Consumer
+34,Consumer
+35,Small Business
+36,Corporate
+37,Consumer
+38,Consumer
+39,Consumer
+40,Consumer
+41,Consumer
+42,Consumer
+43,Consumer
+44,Consumer
+45,Consumer
+46,Consumer
+47,Consumer
+48,Consumer
+49,Small Business
+50,Consumer
+51,Consumer
+52,Consumer
+53,Corporate
+54,Consumer
+55,Small Business
+56,Corporate
+57,Consumer
+58,Small Business
+59,Small Business
+60,Consumer
+61,Consumer
+62,Consumer
+63,Small Business
+64,Consumer
+65,Consumer
+66,Small Business
+67,Small Business
+68,Consumer
+69,Consumer
+70,Consumer
+71,Consumer
+72,Consumer
+73,Consumer
+74,Corporate
+75,Consumer
+76,Small Business
+77,Small Business
+78,Consumer
+79,Small Business
+80,Consumer
+81,Consumer
+82,Consumer
+83,Consumer
+84,Small Business
+85,Small Business
+86,Small Business
+87,Small Business
+88,Small Business
+89,Small Business
+90,Consumer
+91,Small Business
+92,Corporate
+93,Consumer
+94,Consumer
+95,Small Business
+96,Consumer
+97,Consumer
+98,Small Business
+99,Consumer
+100,Corporate
+101,Small Business
+102,Consumer
+103,Consumer
+104,Consumer
+105,Consumer
+106,Consumer
+107,Consumer
+108,Consumer
+109,Consumer
+110,Corporate
+111,Consumer
+112,Consumer
+113,Consumer
+114,Small Business
+115,Consumer
+116,Consumer
+117,Consumer
+118,Corporate
+119,Consumer
+120,Small Business
+121,Corporate
+122,Small Business
+123,Small Business
+124,Consumer
+125,Consumer
+126,Small Business
+127,Consumer
+128,Consumer
+129,Consumer
+130,Consumer
+131,Consumer
+132,Consumer
+133,Consumer
+134,Consumer
+135,Small Business
+136,Consumer
+137,Consumer
+138,Consumer
+139,Small Business
+140,Small Business
+141,Consumer
+142,Small Business
+143,Consumer
+144,Small Business
+145,Consumer
+146,Consumer
+147,Consumer
+148,Consumer
+149,Consumer
+150,Small Business
+151,Consumer
+152,Consumer
+153,Consumer
+154,Consumer
+155,Consumer
+156,Consumer
+157,Small Business
+158,Small Business
+159,Consumer
+160,Small Business
+161,Consumer
+162,Consumer
+163,Consumer
+164,Small Business
+165,Consumer
+166,Consumer
+167,Consumer
+168,Consumer
+169,Consumer
+170,Consumer
+171,Consumer
+172,Small Business
+173,Corporate
+174,Consumer
+175,Consumer
+176,Consumer
+177,Consumer
+178,Consumer
+179,Small Business
+180,Consumer
+181,Consumer
+182,Consumer
+183,Small Business
+184,Consumer
+185,Consumer
+186,Consumer
+187,Consumer
+188,Corporate
+189,Consumer
+190,Consumer
+191,Small Business
+192,Small Business
+193,Consumer
+194,Consumer
+195,Corporate
+196,Consumer
+197,Small Business
+198,Consumer
+199,Corporate
+200,Consumer
+201,Small Business
+202,Consumer
+203,Consumer
+204,Consumer
+205,Consumer
+206,Corporate
+207,Small Business
+208,Consumer
+209,Small Business
+210,Consumer
+211,Consumer
+212,Consumer
+213,Consumer
+214,Consumer
+215,Corporate
+216,Consumer
+217,Consumer
+218,Consumer
+219,Consumer
+220,Consumer
+221,Consumer
+222,Consumer
+223,Consumer
+224,Consumer
+225,Small Business
+226,Consumer
+227,Small Business
+228,Consumer
+229,Consumer
+230,Corporate
+231,Corporate
+232,Consumer
+233,Consumer
+234,Consumer
+235,Consumer
+236,Consumer
+237,Small Business
+238,Small Business
+239,Consumer
+240,Small Business
+241,Small Business
+242,Consumer
+243,Consumer
+244,Small Business
+245,Corporate
+246,Consumer
+247,Consumer
+248,Consumer
+249,Consumer
+250,Corporate
+251,Small Business
+252,Consumer
+253,Consumer
+254,Consumer
+255,Consumer
+256,Small Business
+257,Small Business
+258,Consumer
+259,Consumer
+260,Small Business
+261,Small Business
+262,Small Business
+263,Consumer
+264,Consumer
+265,Consumer
+266,Consumer
+267,Consumer
+268,Consumer
+269,Consumer
+270,Corporate
+271,Consumer
+272,Consumer
+273,Corporate
+274,Consumer
+275,Consumer
+276,Small Business
+277,Consumer
+278,Consumer
+279,Consumer
+280,Small Business
+281,Small Business
+282,Consumer
+283,Consumer
+284,Consumer
+285,Consumer
+286,Consumer
+287,Consumer
+288,Small Business
+289,Small Business
+290,Consumer
+291,Consumer
+292,Small Business
+293,Small Business
+294,Small Business
+295,Consumer
+296,Consumer
+297,Corporate
+298,Consumer
+299,Consumer
+300,Consumer
+301,Small Business
+302,Consumer
+303,Consumer
+304,Consumer
+305,Consumer
+306,Small Business
+307,Consumer
+308,Consumer
+309,Corporate
+310,Small Business
+311,Corporate
+312,Consumer
+313,Small Business
+314,Consumer
+315,Small Business
+316,Small Business
+317,Consumer
+318,Consumer
+319,Consumer
+320,Consumer
+321,Consumer
+322,Consumer
+323,Consumer
+324,Small Business
+325,Consumer
+326,Consumer
+327,Consumer
+328,Consumer
+329,Consumer
+330,Corporate
+331,Consumer
+332,Consumer
+333,Corporate
+334,Consumer
+335,Consumer
+336,Consumer
+337,Consumer
+338,Consumer
+339,Consumer
+340,Consumer
+341,Consumer
+342,Consumer
+343,Consumer
+344,Small Business
+345,Consumer
+346,Consumer
+347,Corporate
+348,Consumer
+349,Consumer
+350,Consumer
+351,Consumer
+352,Consumer
+353,Consumer
+354,Consumer
+355,Small Business
+356,Consumer
+357,Consumer
+358,Consumer
+359,Consumer
+360,Consumer
+361,Small Business
+362,Corporate
+363,Consumer
+364,Consumer
+365,Small Business
+366,Consumer
+367,Consumer
+368,Small Business
+369,Small Business
+370,Consumer
+371,Consumer
+372,Consumer
+373,Corporate
+374,Consumer
+375,Consumer
+376,Consumer
+377,Consumer
+378,Small Business
+379,Consumer
+380,Consumer
+381,Consumer
+382,Consumer
+383,Consumer
+384,Corporate
+385,Consumer
+386,Consumer
+387,Consumer
+388,Small Business
+389,Consumer
+390,Consumer
+391,Consumer
+392,Corporate
+393,Consumer
+394,Consumer
+395,Consumer
+396,Consumer
+397,Consumer
+398,Consumer
+399,Consumer
+400,Small Business
+401,Consumer
+402,Consumer
+403,Corporate
+404,Consumer
+405,Small Business
+406,Consumer
+407,Consumer
+408,Consumer
+409,Consumer
+410,Small Business
+411,Small Business
+412,Small Business
+413,Small Business
+414,Small Business
+415,Consumer
+416,Consumer
+417,Consumer
+418,Consumer
+419,Small Business
+420,Consumer
+421,Consumer
+422,Small Business
+423,Consumer
+424,Small Business
+425,Small Business
+426,Consumer
+427,Consumer
+428,Consumer
+429,Consumer
+430,Consumer
+431,Consumer
+432,Small Business
+433,Consumer
+434,Small Business
+435,Consumer
+436,Consumer
+437,Consumer
+438,Small Business
+439,Corporate
+440,Small Business
+441,Corporate
+442,Consumer
+443,Consumer
+444,Corporate
+445,Consumer
+446,Consumer
+447,Consumer
+448,Consumer
+449,Consumer
+450,Small Business
+451,Corporate
+452,Consumer
+453,Consumer
+454,Consumer
+455,Consumer
+456,Consumer
+457,Consumer
+458,Consumer
+459,Consumer
+460,Consumer
+461,Consumer
+462,Consumer
+463,Consumer
+464,Consumer
+465,Consumer
+466,Consumer
+467,Consumer
+468,Consumer
+469,Consumer
+470,Consumer
+471,Small Business
+472,Small Business
+473,Consumer
+474,Small Business
+475,Corporate
+476,Corporate
+477,Small Business
+478,Consumer
+479,Small Business
+480,Consumer
+481,Small Business
+482,Consumer
+483,Small Business
+484,Consumer
+485,Consumer
+486,Corporate
+487,Consumer
+488,Consumer
+489,Small Business
+490,Small Business
+491,Consumer
+492,Small Business
+493,Consumer
+494,Consumer
+495,Corporate
+496,Consumer
+497,Corporate
+498,Consumer
+499,Consumer
+500,Consumer
+501,Small Business
+502,Consumer
+503,Corporate
+504,Consumer
+505,Small Business
+506,Consumer
+507,Consumer
+508,Small Business
+509,Consumer
+510,Small Business
+511,Small Business
+512,Consumer
+513,Consumer
+514,Consumer
+515,Small Business
+516,Consumer
+517,Consumer
+518,Consumer
+519,Corporate
+520,Consumer
+521,Consumer
+522,Consumer
+523,Consumer
+524,Consumer
+525,Small Business
+526,Small Business
+527,Consumer
+528,Consumer
+529,Corporate
+530,Consumer
+531,Corporate
+532,Consumer
+533,Small Business
+534,Consumer
+535,Consumer
+536,Consumer
+537,Consumer
+538,Corporate
+539,Corporate
+540,Consumer
+541,Corporate
+542,Corporate
+543,Corporate
+544,Consumer
+545,Consumer
+546,Corporate
+547,Consumer
+548,Consumer
+549,Consumer
+550,Consumer
+551,Small Business
+552,Consumer
+553,Small Business
+554,Small Business
+555,Consumer
+556,Small Business
+557,Consumer
+558,Consumer
+559,Consumer
+560,Consumer
+561,Small Business
+562,Small Business
+563,Consumer
+564,Small Business
+565,Corporate
+566,Consumer
+567,Consumer
+568,Consumer
+569,Consumer
+570,Consumer
+571,Consumer
+572,Corporate
+573,Small Business
+574,Consumer
+575,Small Business
+576,Small Business
+577,Small Business
+578,Consumer
+579,Small Business
+580,Corporate
+581,Corporate
+582,Small Business
+583,Small Business
+584,Consumer
+585,Small Business
+586,Corporate
+587,Corporate
+588,Small Business
+589,Small Business
+590,Consumer
+591,Consumer
+592,Consumer
+593,Small Business
+594,Consumer
+595,Consumer
+596,Consumer
+597,Small Business
+598,Consumer
+599,Corporate
+600,Consumer
+601,Consumer
+602,Consumer
+603,Consumer
+604,Consumer
+605,Consumer
+606,Corporate
+607,Consumer
+608,Consumer
+609,Consumer
+610,Small Business
+611,Consumer
+612,Corporate
+613,Consumer
+614,Corporate
+615,Consumer
+616,Small Business
+617,Small Business
+618,Consumer
+619,Consumer
+620,Consumer
+621,Consumer
+622,Consumer
+623,Consumer
+624,Consumer
+625,Small Business
+626,Consumer
+627,Consumer
+628,Small Business
+629,Small Business
+630,Small Business
+631,Consumer
+632,Consumer
+633,Consumer
+634,Consumer
+635,Corporate
+636,Consumer
+637,Consumer
+638,Small Business
+639,Small Business
+640,Small Business
+641,Consumer
+642,Consumer
+643,Consumer
+644,Consumer
+645,Consumer
+646,Consumer
+647,Consumer
+648,Consumer
+649,Consumer
+650,Consumer
+651,Consumer
+652,Small Business
+653,Consumer
+654,Consumer
+655,Corporate
+656,Consumer
+657,Consumer
+658,Consumer
+659,Small Business
+660,Small Business
+661,Consumer
+662,Corporate
+663,Consumer
+664,Consumer
+665,Small Business
+666,Consumer
+667,Corporate
+668,Consumer
+669,Small Business
+670,Consumer
+671,Small Business
+672,Consumer
+673,Consumer
+674,Consumer
+675,Corporate
+676,Corporate
+677,Consumer
+678,Consumer
+679,Consumer
+680,Consumer
+681,Consumer
+682,Small Business
+683,Consumer
+684,Consumer
+685,Small Business
+686,Consumer
+687,Small Business
+688,Small Business
+689,Consumer
+690,Consumer
+691,Consumer
+692,Consumer
+693,Consumer
+694,Consumer
+695,Consumer
+696,Corporate
+697,Consumer
+698,Small Business
+699,Consumer
+700,Small Business
+701,Consumer
+702,Small Business
+703,Consumer
+704,Consumer
+705,Consumer
+706,Consumer
+707,Consumer
+708,Small Business
+709,Consumer
+710,Consumer
+711,Corporate
+712,Consumer
+713,Consumer
+714,Consumer
+715,Corporate
+716,Corporate
+717,Consumer
+718,Consumer
+719,Consumer
+720,Corporate
+721,Consumer
+722,Consumer
+723,Consumer
+724,Consumer
+725,Small Business
+726,Consumer
+727,Small Business
+728,Small Business
+729,Consumer
+730,Small Business
+731,Consumer
+732,Consumer
+733,Corporate
+734,Consumer
+735,Consumer
+736,Consumer
+737,Consumer
+738,Consumer
+739,Consumer
+740,Consumer
+741,Consumer
+742,Small Business
+743,Small Business
+744,Consumer
+745,Consumer
+746,Consumer
+747,Small Business
+748,Consumer
+749,Consumer
+750,Consumer
+751,Consumer
+752,Consumer
+753,Consumer
+754,Small Business
+755,Consumer
+756,Consumer
+757,Consumer
+758,Small Business
+759,Consumer
+760,Consumer
+761,Consumer
+762,Small Business
+763,Consumer
+764,Consumer
+765,Corporate
+766,Small Business
+767,Small Business
+768,Consumer
+769,Small Business
+770,Small Business
+771,Consumer
+772,Consumer
+773,Consumer
+774,Small Business
+775,Consumer
+776,Consumer
+777,Consumer
+778,Consumer
+779,Consumer
+780,Consumer
+781,Consumer
+782,Consumer
+783,Consumer
+784,Small Business
+785,Consumer
+786,Consumer
+787,Consumer
+788,Consumer
+789,Consumer
+790,Consumer
+791,Consumer
+792,Corporate
+793,Consumer
+794,Consumer
+795,Consumer
+796,Consumer
+797,Consumer
+798,Consumer
+799,Consumer
+800,Consumer
+801,Corporate
+802,Consumer
+803,Consumer
+804,Small Business
+805,Consumer
+806,Consumer
+807,Consumer
+808,Consumer
+809,Corporate
+810,Consumer
+811,Consumer
+812,Consumer
+813,Consumer
+814,Consumer
+815,Consumer
+816,Consumer
+817,Consumer
+818,Consumer
+819,Consumer
+820,Small Business
+821,Small Business
+822,Consumer
+823,Consumer
+824,Consumer
+825,Consumer
+826,Consumer
+827,Consumer
+828,Consumer
+829,Small Business
+830,Consumer
+831,Consumer
+832,Consumer
+833,Consumer
+834,Consumer
+835,Consumer
+836,Corporate
+837,Consumer
+838,Consumer
+839,Corporate
+840,Small Business
+841,Consumer
+842,Small Business
+843,Corporate
+844,Consumer
+845,Consumer
+846,Consumer
+847,Small Business
+848,Corporate
+849,Small Business
+850,Consumer
+851,Consumer
+852,Small Business
+853,Small Business
+854,Consumer
+855,Consumer
+856,Small Business
+857,Consumer
+858,Small Business
+859,Small Business
+860,Consumer
+861,Consumer
+862,Corporate
+863,Corporate
+864,Corporate
+865,Consumer
+866,Consumer
+867,Consumer
+868,Consumer
+869,Consumer
+870,Consumer
+871,Small Business
+872,Consumer
+873,Consumer
+874,Consumer
+875,Consumer
+876,Consumer
+877,Small Business
+878,Consumer
+879,Consumer
+880,Consumer
+881,Consumer
+882,Consumer
+883,Small Business
+884,Small Business
+885,Consumer
+886,Consumer
+887,Consumer
+888,Consumer
+889,Consumer
+890,Consumer
+891,Consumer
+892,Small Business
+893,Consumer
+894,Consumer
+895,Corporate
+896,Consumer
+897,Consumer
+898,Corporate
+899,Consumer
+900,Consumer
+901,Consumer
+902,Consumer
+903,Consumer
+904,Small Business
+905,Consumer
+906,Small Business
+907,Consumer
+908,Small Business
+909,Small Business
+910,Corporate
+911,Corporate
+912,Small Business
+913,Corporate
+914,Consumer
+915,Consumer
+916,Consumer
+917,Small Business
+918,Corporate
+919,Consumer
+920,Consumer
+921,Corporate
+922,Small Business
+923,Small Business
+924,Consumer
+925,Consumer
+926,Corporate
+927,Consumer
+928,Consumer
+929,Consumer
+930,Consumer
+931,Consumer
+932,Small Business
+933,Small Business
+934,Small Business
+935,Consumer
+936,Consumer
+937,Consumer
+938,Small Business
+939,Consumer
+940,Consumer
+941,Consumer
+942,Small Business
+943,Consumer
+944,Consumer
+945,Consumer
+946,Corporate
+947,Consumer
+948,Consumer
+949,Consumer
+950,Small Business
+951,Consumer
+952,Consumer
+953,Corporate
+954,Corporate
+955,Consumer
+956,Consumer
+957,Consumer
+958,Consumer
+959,Consumer
+960,Consumer
+961,Consumer
+962,Consumer
+963,Consumer
+964,Consumer
+965,Consumer
+966,Consumer
+967,Small Business
+968,Consumer
+969,Consumer
+970,Small Business
+971,Consumer
+972,Small Business
+973,Consumer
+974,Consumer
+975,Consumer
+976,Consumer
+977,Small Business
+978,Consumer
+979,Consumer
+980,Consumer
+981,Consumer
+982,Consumer
+983,Consumer
+984,Consumer
+985,Consumer
+986,Consumer
+987,Consumer
+988,Consumer
+989,Consumer
+990,Consumer
+991,Consumer
+992,Corporate
+993,Consumer
+994,Small Business
+995,Consumer
+996,Small Business
+997,Consumer
+998,Consumer
+999,Consumer
+1000,Consumer
+1001,Consumer
+1002,Small Business
+1003,Consumer
+1004,Consumer
+1005,Consumer
+1006,Small Business
+1007,Consumer
+1008,Small Business
+1009,Consumer
+1010,Consumer
+1011,Consumer
+1012,Consumer
+1013,Small Business
+1014,Small Business
+1015,Small Business
+1016,Consumer
+1017,Consumer
+1018,Consumer
+1019,Consumer
+1020,Consumer
+1021,Consumer
+1022,Corporate
+1023,Consumer
+1024,Consumer
+1025,Consumer
+1026,Consumer
+1027,Small Business
+1028,Consumer
+1029,Corporate
+1030,Consumer
+1031,Small Business
+1032,Small Business
+1033,Consumer
+1034,Consumer
+1035,Consumer
+1036,Consumer
+1037,Consumer
+1038,Consumer
+1039,Consumer
+1040,Consumer
+1041,Consumer
+1042,Small Business
+1043,Consumer
+1044,Small Business
+1045,Consumer
+1046,Consumer
+1047,Consumer
+1048,Consumer
+1049,Corporate
+1050,Consumer
+1051,Consumer
+1052,Consumer
+1053,Small Business
+1054,Corporate
+1055,Consumer
+1056,Small Business
+1057,Small Business
+1058,Consumer
+1059,Consumer
+1060,Small Business
+1061,Consumer
+1062,Consumer
+1063,Consumer
+1064,Consumer
+1065,Consumer
+1066,Small Business
+1067,Consumer
+1068,Consumer
+1069,Consumer
+1070,Consumer
+1071,Small Business
+1072,Consumer
+1073,Consumer
+1074,Consumer
+1075,Consumer
+1076,Consumer
+1077,Consumer
+1078,Consumer
+1079,Corporate
+1080,Consumer
+1081,Consumer
+1082,Small Business
+1083,Small Business
+1084,Consumer
+1085,Small Business
+1086,Small Business
+1087,Consumer
+1088,Consumer
+1089,Consumer
+1090,Consumer
+1091,Consumer
+1092,Small Business
+1093,Consumer
+1094,Corporate
+1095,Consumer
+1096,Small Business
+1097,Consumer
+1098,Small Business
+1099,Consumer
+1100,Consumer
+1101,Consumer
+1102,Consumer
+1103,Corporate
+1104,Consumer
+1105,Corporate
+1106,Corporate
+1107,Consumer
+1108,Corporate
+1109,Small Business
+1110,Consumer
+1111,Consumer
+1112,Consumer
+1113,Consumer
+1114,Small Business
+1115,Consumer
+1116,Consumer
+1117,Consumer
+1118,Small Business
+1119,Consumer
+1120,Consumer
+1121,Consumer
+1122,Small Business
+1123,Consumer
+1124,Consumer
+1125,Consumer
+1126,Consumer
+1127,Consumer
+1128,Consumer
+1129,Consumer
+1130,Small Business
+1131,Consumer
+1132,Consumer
+1133,Corporate
+1134,Consumer
+1135,Small Business
+1136,Small Business
+1137,Consumer
+1138,Consumer
+1139,Small Business
+1140,Consumer
+1141,Consumer
+1142,Corporate
+1143,Consumer
+1144,Small Business
+1145,Consumer
+1146,Consumer
+1147,Consumer
+1148,Consumer
+1149,Consumer
+1150,Small Business
+1151,Corporate
+1152,Consumer
+1153,Small Business
+1154,Consumer
+1155,Small Business
+1156,Consumer
+1157,Consumer
+1158,Consumer
+1159,Small Business
+1160,Consumer
+1161,Small Business
+1162,Small Business
+1163,Consumer
+1164,Corporate
+1165,Consumer
+1166,Consumer
+1167,Small Business
+1168,Small Business
+1169,Small Business
+1170,Corporate
+1171,Corporate
+1172,Small Business
+1173,Consumer
+1174,Consumer
+1175,Consumer
+1176,Small Business
+1177,Small Business
+1178,Consumer
+1179,Small Business
+1180,Small Business
+1181,Consumer
+1182,Consumer
+1183,Consumer
+1184,Consumer
+1185,Consumer
+1186,Consumer
+1187,Small Business
+1188,Consumer
+1189,Consumer
+1190,Consumer
+1191,Consumer
+1192,Small Business
+1193,Small Business
+1194,Consumer
+1195,Small Business
+1196,Consumer
+1197,Consumer
+1198,Corporate
+1199,Consumer
+1200,Consumer
+1201,Consumer
+1202,Consumer
+1203,Consumer
+1204,Consumer
+1205,Consumer
+1206,Consumer
+1207,Consumer
+1208,Consumer
+1209,Small Business
+1210,Small Business
+1211,Small Business
+1212,Consumer
+1213,Small Business
+1214,Small Business
+1215,Consumer
+1216,Consumer
+1217,Small Business
+1218,Consumer
+1219,Small Business
+1220,Small Business
+1221,Consumer
+1222,Small Business
+1223,Consumer
+1224,Consumer
+1225,Consumer
+1226,Small Business
+1227,Consumer
+1228,Consumer
+1229,Consumer
+1230,Consumer
+1231,Consumer
+1232,Consumer
+1233,Consumer
+1234,Corporate
+1235,Consumer
+1236,Small Business
+1237,Corporate
+1238,Consumer
+1239,Corporate
+1240,Consumer
+1241,Consumer
+1242,Consumer
+1243,Consumer
+1244,Small Business
+1245,Small Business
+1246,Consumer
+1247,Small Business
+1248,Consumer
+1249,Consumer
+1250,Corporate
+1251,Corporate
+1252,Consumer
+1253,Consumer
+1254,Consumer
+1255,Consumer
+1256,Consumer
+1257,Small Business
+1258,Small Business
+1259,Consumer
+1260,Consumer
+1261,Corporate
+1262,Consumer
+1263,Small Business
+1264,Consumer
+1265,Small Business
+1266,Consumer
+1267,Consumer
+1268,Small Business
+1269,Small Business
+1270,Small Business
+1271,Corporate
+1272,Corporate
+1273,Consumer
+1274,Corporate
+1275,Small Business
+1276,Consumer
+1277,Consumer
+1278,Consumer
+1279,Consumer
+1280,Consumer
+1281,Consumer
+1282,Corporate
+1283,Consumer
+1284,Consumer
+1285,Consumer
+1286,Consumer
+1287,Consumer
+1288,Consumer
+1289,Consumer
+1290,Corporate
+1291,Small Business
+1292,Small Business
+1293,Small Business
+1294,Consumer
+1295,Consumer
+1296,Consumer
+1297,Small Business
+1298,Consumer
+1299,Consumer
+1300,Consumer
+1301,Consumer
+1302,Small Business
+1303,Consumer
+1304,Small Business
+1305,Consumer
+1306,Consumer
+1307,Small Business
+1308,Small Business
+1309,Small Business
+1310,Consumer
+1311,Consumer
+1312,Consumer
+1313,Consumer
+1314,Small Business
+1315,Consumer
+1316,Consumer
+1317,Consumer
+1318,Consumer
+1319,Small Business
+1320,Consumer
+1321,Consumer
+1322,Consumer
+1323,Small Business
+1324,Small Business
+1325,Consumer
+1326,Consumer
+1327,Consumer
+1328,Small Business
+1329,Consumer
+1330,Consumer
+1331,Small Business
+1332,Small Business
+1333,Consumer
+1334,Small Business
+1335,Consumer
+1336,Consumer
+1337,Consumer
+1338,Consumer
+1339,Consumer
+1340,Consumer
+1341,Consumer
+1342,Consumer
+1343,Consumer
+1344,Consumer
+1345,Corporate
+1346,Corporate
+1347,Small Business
+1348,Small Business
+1349,Consumer
+1350,Consumer
+1351,Small Business
+1352,Consumer
+1353,Small Business
+1354,Consumer
+1355,Small Business
+1356,Consumer
+1357,Consumer
+1358,Consumer
+1359,Consumer
+1360,Consumer
+1361,Consumer
+1362,Small Business
+1363,Consumer
+1364,Consumer
+1365,Consumer
+1366,Consumer
+1367,Consumer
+1368,Small Business
+1369,Consumer
+1370,Small Business
+1371,Consumer
+1372,Consumer
+1373,Consumer
+1374,Consumer
+1375,Consumer
+1376,Consumer
+1377,Small Business
+1378,Consumer
+1379,Consumer
+1380,Consumer
+1381,Consumer
+1382,Consumer
+1383,Consumer
+1384,Consumer
+1385,Consumer
+1386,Consumer
+1387,Small Business
+1388,Small Business
+1389,Consumer
+1390,Consumer
+1391,Consumer
+1392,Consumer
+1393,Small Business
+1394,Small Business
+1395,Consumer
+1396,Small Business
+1397,Consumer
+1398,Consumer
+1399,Consumer
+1400,Corporate
+1401,Consumer
+1402,Small Business
+1403,Consumer
+1404,Consumer
+1405,Consumer
+1406,Corporate
+1407,Consumer
+1408,Consumer
+1409,Consumer
+1410,Small Business
+1411,Consumer
+1412,Consumer
+1413,Consumer
+1414,Consumer
+1415,Consumer
+1416,Consumer
+1417,Consumer
+1418,Consumer
+1419,Consumer
+1420,Consumer
+1421,Consumer
+1422,Small Business
+1423,Consumer
+1424,Consumer
+1425,Consumer
+1426,Small Business
+1427,Small Business
+1428,Consumer
+1429,Corporate
+1430,Small Business
+1431,Small Business
+1432,Consumer
+1433,Corporate
+1434,Consumer
+1435,Consumer
+1436,Consumer
+1437,Consumer
+1438,Small Business
+1439,Small Business
+1440,Small Business
+1441,Small Business
+1442,Consumer
+1443,Consumer
+1444,Consumer
+1445,Consumer
+1446,Consumer
+1447,Small Business
+1448,Consumer
+1449,Small Business
+1450,Consumer
+1451,Consumer
+1452,Consumer
+1453,Consumer
+1454,Corporate
+1455,Consumer
+1456,Consumer
+1457,Corporate
+1458,Consumer
+1459,Consumer
+1460,Consumer
+1461,Consumer
+1462,Consumer
+1463,Consumer
+1464,Small Business
+1465,Consumer
+1466,Consumer
+1467,Consumer
+1468,Consumer
+1469,Consumer
+1470,Consumer
+1471,Consumer
+1472,Consumer
+1473,Consumer
+1474,Consumer
+1475,Consumer
+1476,Consumer
+1477,Consumer
+1478,Corporate
+1479,Consumer
+1480,Consumer
+1481,Small Business
+1482,Consumer
+1483,Consumer
+1484,Consumer
+1485,Consumer
+1486,Consumer
+1487,Consumer
+1488,Consumer
+1489,Small Business
+1490,Corporate
+1491,Consumer
+1492,Small Business
+1493,Consumer
+1494,Consumer
+1495,Consumer
+1496,Small Business
+1497,Small Business
+1498,Consumer
+1499,Consumer
+1500,Consumer
+1501,Consumer
+1502,Consumer
+1503,Corporate
+1504,Small Business
+1505,Consumer
+1506,Consumer
+1507,Consumer
+1508,Small Business
+1509,Consumer
+1510,Consumer
+1511,Small Business
+1512,Consumer
+1513,Small Business
+1514,Corporate
+1515,Consumer
+1516,Consumer
+1517,Consumer
+1518,Consumer
+1519,Small Business
+1520,Consumer
+1521,Small Business
+1522,Small Business
+1523,Consumer
+1524,Consumer
+1525,Small Business
+1526,Consumer
+1527,Consumer
+1528,Small Business
+1529,Consumer
+1530,Small Business
+1531,Small Business
+1532,Small Business
+1533,Consumer
+1534,Consumer
+1535,Consumer
+1536,Consumer
+1537,Consumer
+1538,Small Business
+1539,Small Business
+1540,Consumer
+1541,Consumer
+1542,Small Business
+1543,Consumer
+1544,Consumer
+1545,Small Business
+1546,Consumer
+1547,Consumer
+1548,Consumer
+1549,Consumer
+1550,Corporate
+1551,Small Business
+1552,Corporate
+1553,Consumer
+1554,Small Business
+1555,Consumer
+1556,Consumer
+1557,Small Business
+1558,Small Business
+1559,Consumer
+1560,Consumer
+1561,Consumer
+1562,Consumer
+1563,Small Business
+1564,Consumer
+1565,Consumer
+1566,Consumer
+1567,Consumer
+1568,Consumer
+1569,Consumer
+1570,Small Business
+1571,Consumer
+1572,Consumer
+1573,Consumer
+1574,Consumer
+1575,Consumer
+1576,Small Business
+1577,Consumer
+1578,Small Business
+1579,Consumer
+1580,Consumer
+1581,Consumer
+1582,Small Business
+1583,Consumer
+1584,Consumer
+1585,Consumer
+1586,Consumer
+1587,Consumer
+1588,Consumer
+1589,Consumer
+1590,Consumer
+1591,Consumer
+1592,Small Business
+1593,Corporate
+1594,Corporate
+1595,Consumer
+1596,Corporate
+1597,Consumer
+1598,Consumer
+1599,Consumer
+1600,Small Business
+1601,Consumer
+1602,Consumer
+1603,Consumer
+1604,Small Business
+1605,Corporate
+1606,Corporate
+1607,Small Business
+1608,Small Business
+1609,Consumer
+1610,Consumer
+1611,Consumer
+1612,Corporate
+1613,Small Business
+1614,Small Business
+1615,Consumer
+1616,Small Business
+1617,Consumer
+1618,Consumer
+1619,Small Business
+1620,Consumer
+1621,Consumer
+1622,Small Business
+1623,Consumer
+1624,Consumer
+1625,Consumer
+1626,Small Business
+1627,Consumer
+1628,Consumer
+1629,Consumer
+1630,Consumer
+1631,Small Business
+1632,Consumer
+1633,Consumer
+1634,Consumer
+1635,Consumer
+1636,Consumer
+1637,Consumer
+1638,Consumer
+1639,Consumer
+1640,Consumer
+1641,Small Business
+1642,Small Business
+1643,Consumer
+1644,Consumer
+1645,Consumer
+1646,Consumer
+1647,Consumer
+1648,Corporate
+1649,Corporate
+1650,Consumer
+1651,Consumer
+1652,Small Business
+1653,Small Business
+1654,Consumer
+1655,Consumer
+1656,Consumer
+1657,Consumer
+1658,Corporate
+1659,Consumer
+1660,Corporate
+1661,Consumer
+1662,Consumer
+1663,Corporate
+1664,Consumer
+1665,Consumer
+1666,Small Business
+1667,Consumer
+1668,Consumer
+1669,Consumer
+1670,Consumer
+1671,Consumer
+1672,Consumer
+1673,Consumer
+1674,Consumer
+1675,Consumer
+1676,Small Business
+1677,Small Business
+1678,Consumer
+1679,Consumer
+1680,Consumer
+1681,Consumer
+1682,Consumer
+1683,Small Business
+1684,Consumer
+1685,Consumer
+1686,Consumer
+1687,Consumer
+1688,Consumer
+1689,Consumer
+1690,Consumer
+1691,Small Business
+1692,Corporate
+1693,Consumer
+1694,Small Business
+1695,Corporate
+1696,Small Business
+1697,Consumer
+1698,Consumer
+1699,Consumer
+1700,Consumer
+1701,Consumer
+1702,Consumer
+1703,Small Business
+1704,Small Business
+1705,Small Business
+1706,Small Business
+1707,Consumer
+1708,Consumer
+1709,Consumer
+1710,Small Business
+1711,Small Business
+1712,Small Business
+1713,Small Business
+1714,Consumer
+1715,Small Business
+1716,Consumer
+1717,Consumer
+1718,Consumer
+1719,Consumer
+1720,Consumer
+1721,Small Business
+1722,Consumer
+1723,Consumer
+1724,Corporate
+1725,Consumer
+1726,Consumer
+1727,Consumer
+1728,Consumer
+1729,Consumer
+1730,Consumer
+1731,Corporate
+1732,Consumer
+1733,Consumer
+1734,Corporate
+1735,Consumer
+1736,Small Business
+1737,Consumer
+1738,Small Business
+1739,Small Business
+1740,Small Business
+1741,Consumer
+1742,Small Business
+1743,Small Business
+1744,Small Business
+1745,Consumer
+1746,Consumer
+1747,Consumer
+1748,Consumer
+1749,Consumer
+1750,Consumer
+1751,Consumer
+1752,Consumer
+1753,Consumer
+1754,Small Business
+1755,Consumer
+1756,Consumer
+1757,Consumer
+1758,Consumer
+1759,Consumer
+1760,Corporate
+1761,Small Business
+1762,Consumer
+1763,Small Business
+1764,Consumer
+1765,Consumer
+1766,Corporate
+1767,Consumer
+1768,Consumer
+1769,Consumer
+1770,Small Business
+1771,Small Business
+1772,Small Business
+1773,Consumer
+1774,Consumer
+1775,Consumer
+1776,Consumer
+1777,Consumer
+1778,Consumer
+1779,Small Business
+1780,Consumer
+1781,Consumer
+1782,Corporate
+1783,Corporate
+1784,Consumer
+1785,Small Business
+1786,Consumer
+1787,Consumer
+1788,Consumer
+1789,Consumer
+1790,Corporate
+1791,Consumer
+1792,Consumer
+1793,Small Business
+1794,Corporate
+1795,Consumer
+1796,Corporate
+1797,Small Business
+1798,Corporate
+1799,Consumer
+1800,Consumer
+1801,Consumer
+1802,Consumer
+1803,Small Business
+1804,Consumer
+1805,Small Business
+1806,Consumer
+1807,Small Business
+1808,Consumer
+1809,Consumer
+1810,Small Business
+1811,Consumer
+1812,Consumer
+1813,Consumer
+1814,Consumer
+1815,Small Business
+1816,Consumer
+1817,Small Business
+1818,Consumer
+1819,Consumer
+1820,Corporate
+1821,Small Business
+1822,Small Business
+1823,Consumer
+1824,Consumer
+1825,Corporate
+1826,Small Business
+1827,Small Business
+1828,Consumer
+1829,Consumer
+1830,Small Business
+1831,Consumer
+1832,Corporate
+1833,Consumer
+1834,Consumer
+1835,Consumer
+1836,Small Business
+1837,Consumer
+1838,Small Business
+1839,Small Business
+1840,Consumer
+1841,Corporate
+1842,Consumer
+1843,Corporate
+1844,Consumer
+1845,Consumer
+1846,Consumer
+1847,Consumer
+1848,Consumer
+1849,Small Business
+1850,Small Business
+1851,Consumer
+1852,Consumer
+1853,Small Business
+1854,Small Business
+1855,Small Business
+1856,Consumer
+1857,Consumer
+1858,Consumer
+1859,Consumer
+1860,Consumer
+1861,Consumer
+1862,Consumer
+1863,Consumer
+1864,Consumer
+1865,Consumer
+1866,Consumer
+1867,Consumer
+1868,Consumer
+1869,Consumer
+1870,Consumer
+1871,Consumer
+1872,Consumer
+1873,Small Business
+1874,Small Business
+1875,Consumer
+1876,Consumer
+1877,Consumer
+1878,Consumer
+1879,Small Business
+1880,Consumer
+1881,Consumer
+1882,Corporate
+1883,Consumer
+1884,Consumer
+1885,Consumer
+1886,Consumer
+1887,Consumer
+1888,Consumer
+1889,Consumer
+1890,Small Business
+1891,Consumer
+1892,Consumer
+1893,Consumer
+1894,Consumer
+1895,Consumer
+1896,Consumer
+1897,Consumer
+1898,Consumer
+1899,Consumer
+1900,Small Business
+1901,Consumer
+1902,Consumer
+1903,Consumer
+1904,Consumer
+1905,Consumer
+1906,Consumer
+1907,Corporate
+1908,Small Business
+1909,Small Business
+1910,Consumer
+1911,Corporate
+1912,Consumer
+1913,Consumer
+1914,Consumer
+1915,Consumer
+1916,Consumer
+1917,Corporate
+1918,Consumer
+1919,Small Business
+1920,Consumer
+1921,Consumer
+1922,Corporate
+1923,Consumer
+1924,Corporate
+1925,Consumer
+1926,Corporate
+1927,Small Business
+1928,Consumer
+1929,Consumer
+1930,Consumer
+1931,Consumer
+1932,Small Business
+1933,Consumer
+1934,Consumer
+1935,Small Business
+1936,Consumer
+1937,Small Business
+1938,Consumer
+1939,Consumer
+1940,Consumer
+1941,Consumer
+1942,Small Business
+1943,Consumer
+1944,Small Business
+1945,Small Business
+1946,Consumer
+1947,Consumer
+1948,Consumer
+1949,Small Business
+1950,Small Business
+1951,Consumer
+1952,Consumer
+1953,Small Business
+1954,Consumer
+1955,Consumer
+1956,Consumer
+1957,Consumer
+1958,Consumer
+1959,Consumer
+1960,Consumer
+1961,Consumer
+1962,Consumer
+1963,Small Business
+1964,Consumer
+1965,Consumer
+1966,Corporate
+1967,Consumer
+1968,Small Business
+1969,Consumer
+1970,Consumer
+1971,Corporate
+1972,Consumer
+1973,Consumer
+1974,Consumer
+1975,Consumer
+1976,Consumer
+1977,Consumer
+1978,Small Business
+1979,Small Business
+1980,Consumer
+1981,Consumer
+1982,Small Business
+1983,Small Business
+1984,Consumer
+1985,Corporate
+1986,Corporate
+1987,Small Business
+1988,Small Business
+1989,Consumer
+1990,Consumer
+1991,Consumer
+1992,Consumer
+1993,Corporate
+1994,Small Business
+1995,Consumer
+1996,Consumer
+1997,Consumer
+1998,Consumer
+1999,Small Business
+2000,Consumer
+2001,Small Business
+2002,Consumer
+2003,Consumer
+2004,Consumer
+2005,Small Business
+2006,Corporate
+2007,Consumer
+2008,Consumer
+2009,Consumer
+2010,Consumer
+2011,Small Business
+2012,Consumer
+2013,Consumer
+2014,Consumer
+2015,Consumer
+2016,Small Business
+2017,Corporate
+2018,Small Business
+2019,Small Business
+2020,Consumer
+2021,Consumer
+2022,Consumer
+2023,Small Business
+2024,Small Business
+2025,Consumer
+2026,Consumer
+2027,Consumer
+2028,Consumer
+2029,Small Business
+2030,Corporate
+2031,Consumer
+2032,Consumer
+2033,Small Business
+2034,Small Business
+2035,Consumer
+2036,Consumer
+2037,Consumer
+2038,Consumer
+2039,Consumer
+2040,Small Business
+2041,Consumer
+2042,Consumer
+2043,Consumer
+2044,Small Business
+2045,Small Business
+2046,Corporate
+2047,Consumer
+2048,Small Business
+2049,Consumer
+2050,Consumer
+2051,Consumer
+2052,Corporate
+2053,Consumer
+2054,Consumer
+2055,Consumer
+2056,Small Business
+2057,Small Business
+2058,Consumer
+2059,Consumer
+2060,Consumer
+2061,Consumer
+2062,Consumer
+2063,Small Business
+2064,Consumer
+2065,Consumer
+2066,Consumer
+2067,Small Business
+2068,Consumer
+2069,Small Business
+2070,Consumer
+2071,Consumer
+2072,Corporate
+2073,Consumer
+2074,Consumer
+2075,Consumer
+2076,Consumer
+2077,Small Business
+2078,Small Business
+2079,Small Business
+2080,Consumer
+2081,Consumer
+2082,Consumer
+2083,Corporate
+2084,Consumer
+2085,Small Business
+2086,Consumer
+2087,Consumer
+2088,Consumer
+2089,Consumer
+2090,Consumer
+2091,Consumer
+2092,Consumer
+2093,Consumer
+2094,Consumer
+2095,Consumer
+2096,Consumer
+2097,Consumer
+2098,Small Business
+2099,Consumer
+2100,Consumer
+2101,Small Business
+2102,Consumer
+2103,Consumer
+2104,Small Business
+2105,Consumer
+2106,Consumer
+2107,Consumer
+2108,Consumer
+2109,Consumer
+2110,Small Business
+2111,Consumer
+2112,Consumer
+2113,Consumer
+2114,Corporate
+2115,Consumer
+2116,Corporate
+2117,Consumer
+2118,Consumer
+2119,Small Business
+2120,Consumer
+2121,Consumer
+2122,Consumer
+2123,Corporate
+2124,Consumer
+2125,Consumer
+2126,Consumer
+2127,Consumer
+2128,Consumer
+2129,Small Business
+2130,Consumer
+2131,Consumer
+2132,Consumer
+2133,Corporate
+2134,Small Business
+2135,Small Business
+2136,Consumer
+2137,Small Business
+2138,Small Business
+2139,Corporate
+2140,Consumer
+2141,Corporate
+2142,Consumer
+2143,Consumer
+2144,Consumer
+2145,Small Business
+2146,Consumer
+2147,Consumer
+2148,Consumer
+2149,Corporate
+2150,Consumer
+2151,Consumer
+2152,Corporate
+2153,Small Business
+2154,Consumer
+2155,Consumer
+2156,Consumer
+2157,Small Business
+2158,Consumer
+2159,Consumer
+2160,Consumer
+2161,Consumer
+2162,Corporate
+2163,Consumer
+2164,Small Business
+2165,Consumer
+2166,Consumer
+2167,Small Business
+2168,Consumer
+2169,Consumer
+2170,Consumer
+2171,Consumer
+2172,Consumer
+2173,Consumer
+2174,Consumer
+2175,Consumer
+2176,Corporate
+2177,Consumer
+2178,Consumer
+2179,Small Business
+2180,Consumer
+2181,Small Business
+2182,Consumer
+2183,Consumer
+2184,Consumer
+2185,Small Business
+2186,Corporate
+2187,Consumer
+2188,Consumer
+2189,Corporate
+2190,Small Business
+2191,Consumer
+2192,Small Business
+2193,Consumer
+2194,Small Business
+2195,Consumer
+2196,Consumer
+2197,Consumer
+2198,Consumer
+2199,Consumer
+2200,Consumer
+2201,Corporate
+2202,Consumer
+2203,Consumer
+2204,Consumer
+2205,Consumer
+2206,Small Business
+2207,Corporate
+2208,Consumer
+2209,Consumer
+2210,Consumer
+2211,Consumer
+2212,Consumer
+2213,Consumer
+2214,Consumer
+2215,Consumer
+2216,Consumer
+2217,Small Business
+2218,Small Business
+2219,Consumer
+2220,Consumer
+2221,Small Business
+2222,Consumer
+2223,Consumer
+2224,Corporate
+2225,Small Business
+2226,Consumer
+2227,Consumer
+2228,Small Business
+2229,Small Business
+2230,Consumer
+2231,Consumer
+2232,Consumer
+2233,Consumer
+2234,Small Business
+2235,Small Business
+2236,Consumer
+2237,Consumer
+2238,Consumer
+2239,Small Business
+2240,Consumer
+2241,Consumer
+2242,Consumer
+2243,Consumer
+2244,Corporate
+2245,Consumer
+2246,Consumer
+2247,Consumer
+2248,Consumer
+2249,Consumer
+2250,Consumer
+2251,Consumer
+2252,Consumer
+2253,Corporate
+2254,Small Business
+2255,Consumer
+2256,Consumer
+2257,Consumer
+2258,Consumer
+2259,Corporate
+2260,Consumer
+2261,Corporate
+2262,Consumer
+2263,Consumer
+2264,Consumer
+2265,Small Business
+2266,Consumer
+2267,Consumer
+2268,Consumer
+2269,Consumer
+2270,Consumer
+2271,Consumer
+2272,Consumer
+2273,Small Business
+2274,Small Business
+2275,Consumer
+2276,Consumer
+2277,Corporate
+2278,Small Business
+2279,Consumer
+2280,Consumer
+2281,Corporate
+2282,Consumer
+2283,Consumer
+2284,Small Business
+2285,Consumer
+2286,Consumer
+2287,Consumer
+2288,Corporate
+2289,Small Business
+2290,Consumer
+2291,Consumer
+2292,Corporate
+2293,Corporate
+2294,Consumer
+2295,Small Business
+2296,Consumer
+2297,Corporate
+2298,Consumer
+2299,Consumer
+2300,Consumer
+2301,Consumer
+2302,Consumer
+2303,Small Business
+2304,Consumer
+2305,Small Business
+2306,Consumer
+2307,Consumer
+2308,Consumer
+2309,Corporate
+2310,Small Business
+2311,Consumer
+2312,Consumer
+2313,Consumer
+2314,Corporate
+2315,Corporate
+2316,Consumer
+2317,Consumer
+2318,Consumer
+2319,Corporate
+2320,Consumer
+2321,Consumer
+2322,Consumer
+2323,Small Business
+2324,Consumer
+2325,Small Business
+2326,Consumer
+2327,Consumer
+2328,Consumer
+2329,Consumer
+2330,Consumer
+2331,Consumer
+2332,Consumer
+2333,Small Business
+2334,Small Business
+2335,Consumer
+2336,Consumer
+2337,Consumer
+2338,Consumer
+2339,Consumer
+2340,Consumer
+2341,Consumer
+2342,Consumer
+2343,Consumer
+2344,Corporate
+2345,Consumer
+2346,Consumer
+2347,Consumer
+2348,Consumer
+2349,Consumer
+2350,Corporate
+2351,Consumer
+2352,Small Business
+2353,Small Business
+2354,Small Business
+2355,Small Business
+2356,Consumer
+2357,Consumer
+2358,Consumer
+2359,Consumer
+2360,Consumer
+2361,Small Business
+2362,Small Business
+2363,Consumer
+2364,Consumer
+2365,Consumer
+2366,Corporate
+2367,Corporate
+2368,Consumer
+2369,Corporate
+2370,Corporate
+2371,Consumer
+2372,Consumer
+2373,Small Business
+2374,Consumer
+2375,Consumer
+2376,Consumer
+2377,Corporate
+2378,Consumer
+2379,Consumer
+2380,Corporate
+2381,Consumer
+2382,Consumer
+2383,Consumer
+2384,Consumer
+2385,Consumer
+2386,Corporate
+2387,Consumer
+2388,Consumer
+2389,Consumer
+2390,Small Business
+2391,Consumer
+2392,Small Business
+2393,Consumer
+2394,Consumer
+2395,Consumer
+2396,Small Business
+2397,Consumer
+2398,Small Business
+2399,Corporate
+2400,Consumer
+2401,Small Business
+2402,Consumer
+2403,Consumer
+2404,Consumer
+2405,Consumer
+2406,Consumer
+2407,Consumer
+2408,Consumer
+2409,Small Business
+2410,Consumer
+2411,Consumer
+2412,Consumer
+2413,Consumer
+2414,Consumer
+2415,Corporate
+2416,Consumer
+2417,Consumer
+2418,Consumer
+2419,Consumer
+2420,Consumer
+2421,Consumer
+2422,Consumer
+2423,Small Business
+2424,Consumer
+2425,Consumer
+2426,Corporate
+2427,Consumer
+2428,Consumer
+2429,Consumer
+2430,Small Business
+2431,Consumer
+2432,Small Business
+2433,Consumer
+2434,Consumer
+2435,Corporate
+2436,Small Business
+2437,Consumer
+2438,Small Business
+2439,Small Business
+2440,Consumer
+2441,Consumer
+2442,Consumer
+2443,Consumer
+2444,Consumer
+2445,Consumer
+2446,Consumer
+2447,Consumer
+2448,Consumer
+2449,Consumer
+2450,Consumer
+2451,Small Business
+2452,Consumer
+2453,Small Business
+2454,Consumer
+2455,Consumer
+2456,Consumer
+2457,Consumer
+2458,Consumer
+2459,Consumer
+2460,Small Business
+2461,Consumer
+2462,Consumer
+2463,Consumer
+2464,Consumer
+2465,Consumer
+2466,Consumer
+2467,Consumer
+2468,Consumer
+2469,Corporate
+2470,Consumer
+2471,Corporate
+2472,Consumer
+2473,Consumer
+2474,Corporate
+2475,Small Business
+2476,Corporate
+2477,Small Business
+2478,Consumer
+2479,Consumer
+2480,Consumer
+2481,Consumer
+2482,Consumer
+2483,Corporate
+2484,Small Business
+2485,Consumer
+2486,Small Business
+2487,Consumer
+2488,Consumer
+2489,Consumer
+2490,Corporate
+2491,Small Business
+2492,Consumer
+2493,Consumer
+2494,Consumer
+2495,Consumer
+2496,Consumer
+2497,Consumer
+2498,Consumer
+2499,Consumer
+2500,Consumer
+2501,Consumer
+2502,Consumer
+2503,Consumer
+2504,Consumer
+2505,Small Business
+2506,Consumer
+2507,Consumer
+2508,Small Business
+2509,Consumer
+2510,Consumer
+2511,Corporate
+2512,Consumer
+2513,Consumer
+2514,Consumer
+2515,Consumer
+2516,Consumer
+2517,Consumer
+2518,Consumer
+2519,Small Business
+2520,Consumer
+2521,Small Business
+2522,Consumer
+2523,Consumer
+2524,Consumer
+2525,Small Business
+2526,Small Business
+2527,Consumer
+2528,Consumer
+2529,Consumer
+2530,Small Business
+2531,Small Business
+2532,Consumer
+2533,Consumer
+2534,Consumer
+2535,Consumer
+2536,Small Business
+2537,Corporate
+2538,Consumer
+2539,Small Business
+2540,Small Business
+2541,Small Business
+2542,Consumer
+2543,Small Business
+2544,Consumer
+2545,Corporate
+2546,Consumer
+2547,Consumer
+2548,Consumer
+2549,Corporate
+2550,Consumer
+2551,Consumer
+2552,Consumer
+2553,Consumer
+2554,Consumer
+2555,Small Business
+2556,Small Business
+2557,Consumer
+2558,Consumer
+2559,Consumer
+2560,Consumer
+2561,Consumer
+2562,Consumer
+2563,Corporate
+2564,Consumer
+2565,Consumer
+2566,Consumer
+2567,Consumer
+2568,Consumer
+2569,Consumer
+2570,Consumer
+2571,Corporate
+2572,Small Business
+2573,Consumer
+2574,Consumer
+2575,Consumer
+2576,Small Business
+2577,Small Business
+2578,Consumer
+2579,Corporate
+2580,Consumer
+2581,Consumer
+2582,Small Business
+2583,Consumer
+2584,Consumer
+2585,Small Business
+2586,Consumer
+2587,Consumer
+2588,Small Business
+2589,Consumer
+2590,Consumer
+2591,Consumer
+2592,Consumer
+2593,Small Business
+2594,Small Business
+2595,Small Business
+2596,Consumer
+2597,Consumer
+2598,Consumer
+2599,Consumer
+2600,Consumer
+2601,Consumer
+2602,Consumer
+2603,Consumer
+2604,Small Business
+2605,Corporate
+2606,Consumer
+2607,Consumer
+2608,Corporate
+2609,Consumer
+2610,Small Business
+2611,Consumer
+2612,Small Business
+2613,Consumer
+2614,Consumer
+2615,Consumer
+2616,Consumer
+2617,Small Business
+2618,Consumer
+2619,Consumer
+2620,Consumer
+2621,Consumer
+2622,Consumer
+2623,Consumer
+2624,Small Business
+2625,Small Business
+2626,Consumer
+2627,Consumer
+2628,Consumer
+2629,Consumer
+2630,Small Business
+2631,Consumer
+2632,Small Business
+2633,Consumer
+2634,Small Business
+2635,Consumer
+2636,Consumer
+2637,Consumer
+2638,Consumer
+2639,Consumer
+2640,Consumer
+2641,Small Business
+2642,Small Business
+2643,Consumer
+2644,Consumer
+2645,Small Business
+2646,Consumer
+2647,Consumer
+2648,Consumer
+2649,Small Business
+2650,Consumer
+2651,Consumer
+2652,Consumer
+2653,Corporate
+2654,Corporate
+2655,Corporate
+2656,Small Business
+2657,Consumer
+2658,Consumer
+2659,Corporate
+2660,Consumer
+2661,Consumer
+2662,Consumer
+2663,Small Business
+2664,Consumer
+2665,Small Business
+2666,Small Business
+2667,Consumer
+2668,Consumer
+2669,Consumer
+2670,Consumer
+2671,Consumer
+2672,Consumer
+2673,Consumer
+2674,Small Business
+2675,Consumer
+2676,Consumer
+2677,Small Business
+2678,Consumer
+2679,Corporate
+2680,Consumer
+2681,Consumer
+2682,Consumer
+2683,Consumer
+2684,Consumer
+2685,Consumer
+2686,Consumer
+2687,Consumer
+2688,Corporate
+2689,Consumer
+2690,Consumer
+2691,Consumer
+2692,Small Business
+2693,Consumer
+2694,Consumer
+2695,Consumer
+2696,Consumer
+2697,Small Business
+2698,Consumer
+2699,Corporate
+2700,Consumer
+2701,Consumer
+2702,Corporate
+2703,Consumer
+2704,Consumer
+2705,Consumer
+2706,Consumer
+2707,Consumer
+2708,Consumer
+2709,Consumer
+2710,Corporate
+2711,Small Business
+2712,Small Business
+2713,Consumer
+2714,Consumer
+2715,Consumer
+2716,Consumer
+2717,Consumer
+2718,Corporate
+2719,Consumer
+2720,Consumer
+2721,Consumer
+2722,Consumer
+2723,Consumer
+2724,Consumer
+2725,Consumer
+2726,Consumer
+2727,Consumer
+2728,Corporate
+2729,Consumer
+2730,Consumer
+2731,Corporate
+2732,Consumer
+2733,Consumer
+2734,Consumer
+2735,Consumer
+2736,Consumer
+2737,Consumer
+2738,Consumer
+2739,Consumer
+2740,Consumer
+2741,Consumer
+2742,Consumer
+2743,Consumer
+2744,Corporate
+2745,Small Business
+2746,Consumer
+2747,Consumer
+2748,Consumer
+2749,Consumer
+2750,Consumer
+2751,Consumer
+2752,Consumer
+2753,Consumer
+2754,Consumer
+2755,Small Business
+2756,Small Business
+2757,Consumer
+2758,Consumer
+2759,Consumer
+2760,Consumer
+2761,Small Business
+2762,Small Business
+2763,Consumer
+2764,Small Business
+2765,Small Business
+2766,Consumer
+2767,Consumer
+2768,Consumer
+2769,Consumer
+2770,Small Business
+2771,Consumer
+2772,Small Business
+2773,Consumer
+2774,Consumer
+2775,Small Business
+2776,Consumer
+2777,Consumer
+2778,Consumer
+2779,Small Business
+2780,Consumer
+2781,Consumer
+2782,Consumer
+2783,Consumer
+2784,Consumer
+2785,Corporate
+2786,Consumer
+2787,Corporate
+2788,Consumer
+2789,Consumer
+2790,Corporate
+2791,Consumer
+2792,Consumer
+2793,Consumer
+2794,Small Business
+2795,Consumer
+2796,Small Business
+2797,Consumer
+2798,Consumer
+2799,Consumer
+2800,Corporate
+2801,Consumer
+2802,Consumer
+2803,Consumer
+2804,Consumer
+2805,Consumer
+2806,Consumer
+2807,Consumer
+2808,Consumer
+2809,Small Business
+2810,Consumer
+2811,Consumer
+2812,Consumer
+2813,Small Business
+2814,Corporate
+2815,Consumer
+2816,Consumer
+2817,Consumer
+2818,Small Business
+2819,Consumer
+2820,Consumer
+2821,Consumer
+2822,Consumer
+2823,Consumer
+2824,Consumer
+2825,Consumer
+2826,Consumer
+2827,Small Business
+2828,Consumer
+2829,Consumer
+2830,Corporate
+2831,Consumer
+2832,Small Business
+2833,Consumer
+2834,Consumer
+2835,Consumer
+2836,Consumer
+2837,Consumer
+2838,Consumer
+2839,Consumer
+2840,Consumer
+2841,Consumer
+2842,Consumer
+2843,Consumer
+2844,Consumer
+2845,Small Business
+2846,Consumer
+2847,Consumer
+2848,Consumer
+2849,Consumer
+2850,Consumer
+2851,Small Business
+2852,Small Business
+2853,Consumer
+2854,Consumer
+2855,Consumer
+2856,Consumer
+2857,Consumer
+2858,Consumer
+2859,Consumer
+2860,Consumer
+2861,Consumer
+2862,Consumer
+2863,Consumer
+2864,Consumer
+2865,Consumer
+2866,Small Business
+2867,Corporate
+2868,Corporate
+2869,Corporate
+2870,Consumer
+2871,Consumer
+2872,Consumer
+2873,Consumer
+2874,Small Business
+2875,Small Business
+2876,Consumer
+2877,Consumer
+2878,Consumer
+2879,Consumer
+2880,Consumer
+2881,Consumer
+2882,Small Business
+2883,Small Business
+2884,Small Business
+2885,Consumer
+2886,Consumer
+2887,Small Business
+2888,Consumer
+2889,Small Business
+2890,Consumer
+2891,Consumer
+2892,Corporate
+2893,Small Business
+2894,Consumer
+2895,Consumer
+2896,Consumer
+2897,Corporate
+2898,Small Business
+2899,Consumer
+2900,Consumer
+2901,Consumer
+2902,Consumer
+2903,Small Business
+2904,Consumer
+2905,Consumer
+2906,Consumer
+2907,Consumer
+2908,Consumer
+2909,Consumer
+2910,Consumer
+2911,Consumer
+2912,Corporate
+2913,Consumer
+2914,Corporate
+2915,Consumer
+2916,Small Business
+2917,Consumer
+2918,Consumer
+2919,Consumer
+2920,Small Business
+2921,Consumer
+2922,Small Business
+2923,Consumer
+2924,Consumer
+2925,Corporate
+2926,Consumer
+2927,Consumer
+2928,Consumer
+2929,Consumer
+2930,Consumer
+2931,Small Business
+2932,Consumer
+2933,Consumer
+2934,Consumer
+2935,Consumer
+2936,Corporate
+2937,Consumer
+2938,Small Business
+2939,Consumer
+2940,Consumer
+2941,Small Business
+2942,Consumer
+2943,Consumer
+2944,Corporate
+2945,Consumer
+2946,Small Business
+2947,Consumer
+2948,Consumer
+2949,Small Business
+2950,Small Business
+2951,Consumer
+2952,Small Business
+2953,Consumer
+2954,Small Business
+2955,Consumer
+2956,Consumer
+2957,Consumer
+2958,Consumer
+2959,Small Business
+2960,Consumer
+2961,Consumer
+2962,Consumer
+2963,Consumer
+2964,Consumer
+2965,Small Business
+2966,Consumer
+2967,Corporate
+2968,Consumer
+2969,Consumer
+2970,Small Business
+2971,Small Business
+2972,Small Business
+2973,Consumer
+2974,Consumer
+2975,Consumer
+2976,Consumer
+2977,Small Business
+2978,Small Business
+2979,Consumer
+2980,Consumer
+2981,Consumer
+2982,Small Business
+2983,Small Business
+2984,Consumer
+2985,Consumer
+2986,Small Business
+2987,Consumer
+2988,Corporate
+2989,Small Business
+2990,Consumer
+2991,Small Business
+2992,Consumer
+2993,Consumer
+2994,Consumer
+2995,Consumer
+2996,Consumer
+2997,Consumer
+2998,Consumer
+2999,Consumer
+3000,Small Business
+3001,Consumer
+3002,Corporate
+3003,Small Business
+3004,Consumer
+3005,Consumer
+3006,Consumer
+3007,Consumer
+3008,Consumer
+3009,Consumer
+3010,Consumer
+3011,Consumer
+3012,Corporate
+3013,Corporate
+3014,Consumer
+3015,Consumer
+3016,Small Business
+3017,Small Business
+3018,Small Business
+3019,Small Business
+3020,Small Business
+3021,Consumer
+3022,Consumer
+3023,Small Business
+3024,Consumer
+3025,Consumer
+3026,Consumer
+3027,Consumer
+3028,Consumer
+3029,Small Business
+3030,Consumer
+3031,Consumer
+3032,Consumer
+3033,Consumer
+3034,Small Business
+3035,Consumer
+3036,Small Business
+3037,Consumer
+3038,Consumer
+3039,Small Business
+3040,Consumer
+3041,Small Business
+3042,Consumer
+3043,Consumer
+3044,Consumer
+3045,Consumer
+3046,Consumer
+3047,Consumer
+3048,Consumer
+3049,Consumer
+3050,Corporate
+3051,Consumer
+3052,Consumer
+3053,Consumer
+3054,Small Business
+3055,Small Business
+3056,Small Business
+3057,Small Business
+3058,Consumer
+3059,Consumer
+3060,Consumer
+3061,Consumer
+3062,Consumer
+3063,Consumer
+3064,Consumer
+3065,Consumer
+3066,Consumer
+3067,Small Business
+3068,Consumer
+3069,Consumer
+3070,Consumer
+3071,Consumer
+3072,Small Business
+3073,Consumer
+3074,Corporate
+3075,Consumer
+3076,Consumer
+3077,Corporate
+3078,Small Business
+3079,Consumer
+3080,Consumer
+3081,Consumer
+3082,Consumer
+3083,Consumer
+3084,Consumer
+3085,Corporate
+3086,Corporate
+3087,Small Business
+3088,Consumer
+3089,Consumer
+3090,Consumer
+3091,Consumer
+3092,Consumer
+3093,Consumer
+3094,Consumer
+3095,Consumer
+3096,Consumer
+3097,Consumer
+3098,Corporate
+3099,Consumer
+3100,Corporate
+3101,Consumer
+3102,Consumer
+3103,Small Business
+3104,Consumer
+3105,Consumer
+3106,Consumer
+3107,Consumer
+3108,Consumer
+3109,Consumer
+3110,Corporate
+3111,Consumer
+3112,Consumer
+3113,Consumer
+3114,Consumer
+3115,Consumer
+3116,Consumer
+3117,Consumer
+3118,Small Business
+3119,Consumer
+3120,Consumer
+3121,Corporate
+3122,Consumer
+3123,Consumer
+3124,Consumer
+3125,Consumer
+3126,Consumer
+3127,Small Business
+3128,Corporate
+3129,Corporate
+3130,Consumer
+3131,Consumer
+3132,Small Business
+3133,Consumer
+3134,Consumer
+3135,Consumer
+3136,Consumer
+3137,Small Business
+3138,Small Business
+3139,Consumer
+3140,Consumer
+3141,Consumer
+3142,Corporate
+3143,Corporate
+3144,Consumer
+3145,Small Business
+3146,Consumer
+3147,Small Business
+3148,Small Business
+3149,Consumer
+3150,Consumer
+3151,Small Business
+3152,Small Business
+3153,Consumer
+3154,Consumer
+3155,Corporate
+3156,Small Business
+3157,Small Business
+3158,Small Business
+3159,Small Business
+3160,Consumer
+3161,Corporate
+3162,Consumer
+3163,Small Business
+3164,Consumer
+3165,Consumer
+3166,Small Business
+3167,Consumer
+3168,Consumer
+3169,Consumer
+3170,Consumer
+3171,Consumer
+3172,Consumer
+3173,Consumer
+3174,Consumer
+3175,Consumer
+3176,Small Business
+3177,Consumer
+3178,Small Business
+3179,Consumer
+3180,Consumer
+3181,Consumer
+3182,Consumer
+3183,Consumer
+3184,Small Business
+3185,Small Business
+3186,Consumer
+3187,Consumer
+3188,Consumer
+3189,Consumer
+3190,Small Business
+3191,Consumer
+3192,Consumer
+3193,Consumer
+3194,Consumer
+3195,Small Business
+3196,Consumer
+3197,Consumer
+3198,Consumer
+3199,Consumer
+3200,Corporate
+3201,Corporate
+3202,Consumer
+3203,Small Business
+3204,Corporate
+3205,Small Business
+3206,Small Business
+3207,Consumer
+3208,Consumer
+3209,Corporate
+3210,Consumer
+3211,Consumer
+3212,Corporate
+3213,Consumer
+3214,Consumer
+3215,Consumer
+3216,Consumer
+3217,Consumer
+3218,Consumer
+3219,Small Business
+3220,Consumer
+3221,Consumer
+3222,Consumer
+3223,Consumer
+3224,Consumer
+3225,Consumer
+3226,Consumer
+3227,Consumer
+3228,Consumer
+3229,Consumer
+3230,Consumer
+3231,Consumer
+3232,Consumer
+3233,Small Business
+3234,Small Business
+3235,Corporate
+3236,Consumer
+3237,Consumer
+3238,Consumer
+3239,Consumer
+3240,Corporate
+3241,Small Business
+3242,Consumer
+3243,Small Business
+3244,Consumer
+3245,Small Business
+3246,Consumer
+3247,Corporate
+3248,Consumer
+3249,Consumer
+3250,Consumer
+3251,Consumer
+3252,Consumer
+3253,Consumer
+3254,Consumer
+3255,Consumer
+3256,Small Business
+3257,Consumer
+3258,Consumer
+3259,Consumer
+3260,Consumer
+3261,Consumer
+3262,Consumer
+3263,Consumer
+3264,Consumer
+3265,Consumer
+3266,Consumer
+3267,Consumer
+3268,Consumer
+3269,Small Business
+3270,Corporate
+3271,Small Business
+3272,Consumer
+3273,Consumer
+3274,Consumer
+3275,Consumer
+3276,Consumer
+3277,Consumer
+3278,Consumer
+3279,Consumer
+3280,Small Business
+3281,Consumer
+3282,Consumer
+3283,Consumer
+3284,Consumer
+3285,Consumer
+3286,Consumer
+3287,Small Business
+3288,Consumer
+3289,Small Business
+3290,Consumer
+3291,Consumer
+3292,Consumer
+3293,Consumer
+3294,Consumer
+3295,Consumer
+3296,Small Business
+3297,Consumer
+3298,Consumer
+3299,Consumer
+3300,Corporate
+3301,Consumer
+3302,Consumer
+3303,Consumer
+3304,Small Business
+3305,Consumer
+3306,Small Business
+3307,Small Business
+3308,Consumer
+3309,Corporate
+3310,Consumer
+3311,Consumer
+3312,Consumer
+3313,Consumer
+3314,Consumer
+3315,Corporate
+3316,Consumer
+3317,Consumer
+3318,Small Business
+3319,Small Business
+3320,Consumer
+3321,Small Business
+3322,Small Business
+3323,Consumer
+3324,Consumer
+3325,Small Business
+3326,Small Business
+3327,Consumer
+3328,Consumer
+3329,Small Business
+3330,Corporate
+3331,Corporate
+3332,Small Business
+3333,Consumer
+3334,Corporate
+3335,Small Business
+3336,Corporate
+3337,Consumer
+3338,Consumer
+3339,Consumer
+3340,Small Business
+3341,Consumer
+3342,Small Business
+3343,Small Business
+3344,Consumer
+3345,Consumer
+3346,Small Business
+3347,Consumer
+3348,Small Business
+3349,Consumer
+3350,Consumer
+3351,Consumer
+3352,Consumer
+3353,Consumer
+3354,Small Business
+3355,Consumer
+3356,Small Business
+3357,Consumer
+3358,Consumer
+3359,Consumer
+3360,Small Business
+3361,Consumer
+3362,Consumer
+3363,Consumer
+3364,Consumer
+3365,Small Business
+3366,Consumer
+3367,Consumer
+3368,Consumer
+3369,Small Business
+3370,Consumer
+3371,Small Business
+3372,Consumer
+3373,Small Business
+3374,Small Business
+3375,Consumer
+3376,Consumer
+3377,Corporate
+3378,Consumer
+3379,Consumer
+3380,Small Business
+3381,Consumer
+3382,Small Business
+3383,Consumer
+3384,Corporate
+3385,Consumer
+3386,Consumer
+3387,Corporate
+3388,Consumer
+3389,Consumer
+3390,Consumer
+3391,Consumer
+3392,Consumer
+3393,Consumer
+3394,Small Business
+3395,Small Business
+3396,Consumer
+3397,Consumer
+3398,Small Business
+3399,Corporate
+3400,Corporate
+3401,Consumer
+3402,Consumer
+3403,Consumer
+3404,Small Business
+3405,Small Business
+3406,Consumer
+3407,Consumer
+3408,Corporate
+3409,Corporate
+3410,Small Business
+3411,Corporate
+3412,Consumer
+3413,Consumer
+3414,Consumer
+3415,Consumer
+3416,Corporate
+3417,Consumer
+3418,Small Business
+3419,Consumer
+3420,Small Business
+3421,Consumer
+3422,Corporate
+3423,Consumer
+3424,Consumer
+3425,Corporate
+3426,Consumer
+3427,Consumer
+3428,Corporate
+3429,Corporate
+3430,Corporate
+3431,Consumer
+3432,Consumer
+3433,Small Business
+3434,Corporate
+3435,Consumer
+3436,Small Business
+3437,Consumer
+3438,Consumer
+3439,Consumer
+3440,Consumer
+3441,Small Business
+3442,Consumer
+3443,Consumer
+3444,Consumer
+3445,Small Business
+3446,Consumer
+3447,Consumer
+3448,Consumer
+3449,Consumer
+3450,Corporate
+3451,Small Business
+3452,Consumer
+3453,Consumer
+3454,Small Business
+3455,Small Business
+3456,Consumer
+3457,Consumer
+3458,Consumer
+3459,Consumer
+3460,Small Business
+3461,Small Business
+3462,Small Business
+3463,Consumer
+3464,Consumer
+3465,Consumer
+3466,Consumer
+3467,Corporate
+3468,Consumer
+3469,Consumer
+3470,Corporate
+3471,Small Business
+3472,Corporate
+3473,Consumer
+3474,Consumer
+3475,Consumer
+3476,Consumer
+3477,Consumer
+3478,Consumer
+3479,Consumer
+3480,Consumer
+3481,Consumer
+3482,Small Business
+3483,Consumer
+3484,Corporate
+3485,Consumer
+3486,Small Business
+3487,Small Business
+3488,Consumer
+3489,Consumer
+3490,Consumer
+3491,Consumer
+3492,Small Business
+3493,Small Business
+3494,Corporate
+3495,Consumer
+3496,Small Business
+3497,Consumer
+3498,Consumer
+3499,Consumer
+3500,Small Business
+3501,Consumer
+3502,Consumer
+3503,Consumer
+3504,Small Business
+3505,Corporate
+3506,Consumer
+3507,Consumer
+3508,Consumer
+3509,Consumer
+3510,Consumer
+3511,Small Business
+3512,Small Business
+3513,Consumer
+3514,Consumer
+3515,Consumer
+3516,Consumer
+3517,Consumer
+3518,Consumer
+3519,Corporate
+3520,Consumer
+3521,Consumer
+3522,Consumer
+3523,Consumer
+3524,Consumer
+3525,Corporate
+3526,Consumer
+3527,Consumer
+3528,Consumer
+3529,Consumer
+3530,Consumer
+3531,Small Business
+3532,Consumer
+3533,Small Business
+3534,Small Business
+3535,Consumer
+3536,Consumer
+3537,Consumer
+3538,Consumer
+3539,Consumer
+3540,Consumer
+3541,Consumer
+3542,Consumer
+3543,Small Business
+3544,Consumer
+3545,Consumer
+3546,Small Business
+3547,Consumer
+3548,Small Business
+3549,Consumer
+3550,Consumer
+3551,Corporate
+3552,Small Business
+3553,Corporate
+3554,Consumer
+3555,Consumer
+3556,Consumer
+3557,Consumer
+3558,Consumer
+3559,Consumer
+3560,Consumer
+3561,Consumer
+3562,Small Business
+3563,Consumer
+3564,Consumer
+3565,Corporate
+3566,Consumer
+3567,Small Business
+3568,Consumer
+3569,Consumer
+3570,Consumer
+3571,Corporate
+3572,Consumer
+3573,Consumer
+3574,Consumer
+3575,Consumer
+3576,Small Business
+3577,Consumer
+3578,Small Business
+3579,Consumer
+3580,Corporate
+3581,Small Business
+3582,Corporate
+3583,Consumer
+3584,Consumer
+3585,Corporate
+3586,Small Business
+3587,Consumer
+3588,Consumer
+3589,Consumer
+3590,Small Business
+3591,Consumer
+3592,Consumer
+3593,Consumer
+3594,Consumer
+3595,Small Business
+3596,Corporate
+3597,Small Business
+3598,Consumer
+3599,Consumer
+3600,Consumer
+3601,Consumer
+3602,Consumer
+3603,Consumer
+3604,Consumer
+3605,Consumer
+3606,Small Business
+3607,Small Business
+3608,Consumer
+3609,Consumer
+3610,Consumer
+3611,Consumer
+3612,Consumer
+3613,Consumer
+3614,Consumer
+3615,Consumer
+3616,Corporate
+3617,Small Business
+3618,Consumer
+3619,Consumer
+3620,Consumer
+3621,Consumer
+3622,Consumer
+3623,Consumer
+3624,Consumer
+3625,Consumer
+3626,Small Business
+3627,Small Business
+3628,Corporate
+3629,Consumer
+3630,Consumer
+3631,Small Business
+3632,Consumer
+3633,Consumer
+3634,Corporate
+3635,Consumer
+3636,Corporate
+3637,Small Business
+3638,Consumer
+3639,Corporate
+3640,Consumer
+3641,Consumer
+3642,Consumer
+3643,Consumer
+3644,Consumer
+3645,Consumer
+3646,Consumer
+3647,Corporate
+3648,Consumer
+3649,Consumer
+3650,Consumer
+3651,Consumer
+3652,Consumer
+3653,Consumer
+3654,Consumer
+3655,Corporate
+3656,Consumer
+3657,Consumer
+3658,Small Business
+3659,Consumer
+3660,Corporate
+3661,Consumer
+3662,Corporate
+3663,Consumer
+3664,Small Business
+3665,Small Business
+3666,Small Business
+3667,Consumer
+3668,Consumer
+3669,Consumer
+3670,Consumer
+3671,Consumer
+3672,Consumer
+3673,Consumer
+3674,Consumer
+3675,Small Business
+3676,Corporate
+3677,Consumer
+3678,Small Business
+3679,Small Business
+3680,Consumer
+3681,Consumer
+3682,Consumer
+3683,Consumer
+3684,Corporate
+3685,Consumer
+3686,Consumer
+3687,Consumer
+3688,Consumer
+3689,Consumer
+3690,Consumer
+3691,Consumer
+3692,Consumer
+3693,Consumer
+3694,Small Business
+3695,Consumer
+3696,Corporate
+3697,Consumer
+3698,Consumer
+3699,Consumer
+3700,Consumer
+3701,Small Business
+3702,Consumer
+3703,Consumer
+3704,Consumer
+3705,Small Business
+3706,Consumer
+3707,Small Business
+3708,Consumer
+3709,Corporate
+3710,Consumer
+3711,Consumer
+3712,Consumer
+3713,Consumer
+3714,Consumer
+3715,Consumer
+3716,Consumer
+3717,Consumer
+3718,Consumer
+3719,Corporate
+3720,Corporate
+3721,Consumer
+3722,Consumer
+3723,Consumer
+3724,Small Business
+3725,Small Business
+3726,Consumer
+3727,Consumer
+3728,Consumer
+3729,Consumer
+3730,Corporate
+3731,Consumer
+3732,Small Business
+3733,Small Business
+3734,Consumer
+3735,Consumer
+3736,Consumer
+3737,Consumer
+3738,Consumer
+3739,Corporate
+3740,Consumer
+3741,Consumer
+3742,Consumer
+3743,Consumer
+3744,Consumer
+3745,Corporate
+3746,Small Business
+3747,Corporate
+3748,Consumer
+3749,Consumer
+3750,Small Business
+3751,Consumer
+3752,Consumer
+3753,Consumer
+3754,Consumer
+3755,Consumer
+3756,Consumer
+3757,Consumer
+3758,Consumer
+3759,Corporate
+3760,Consumer
+3761,Consumer
+3762,Consumer
+3763,Consumer
+3764,Consumer
+3765,Consumer
+3766,Corporate
+3767,Consumer
+3768,Consumer
+3769,Consumer
+3770,Consumer
+3771,Consumer
+3772,Small Business
+3773,Small Business
+3774,Consumer
+3775,Consumer
+3776,Consumer
+3777,Consumer
+3778,Consumer
+3779,Consumer
+3780,Consumer
+3781,Consumer
+3782,Corporate
+3783,Corporate
+3784,Consumer
+3785,Consumer
+3786,Consumer
+3787,Small Business
+3788,Small Business
+3789,Consumer
+3790,Consumer
+3791,Consumer
+3792,Consumer
+3793,Consumer
+3794,Consumer
+3795,Small Business
+3796,Consumer
+3797,Small Business
+3798,Consumer
+3799,Consumer
+3800,Consumer
+3801,Consumer
+3802,Consumer
+3803,Consumer
+3804,Small Business
+3805,Consumer
+3806,Consumer
+3807,Consumer
+3808,Consumer
+3809,Consumer
+3810,Consumer
+3811,Consumer
+3812,Consumer
+3813,Small Business
+3814,Consumer
+3815,Corporate
+3816,Consumer
+3817,Consumer
+3818,Consumer
+3819,Corporate
+3820,Consumer
+3821,Consumer
+3822,Small Business
+3823,Consumer
+3824,Consumer
+3825,Corporate
+3826,Consumer
+3827,Consumer
+3828,Consumer
+3829,Consumer
+3830,Consumer
+3831,Consumer
+3832,Consumer
+3833,Consumer
+3834,Consumer
+3835,Small Business
+3836,Consumer
+3837,Consumer
+3838,Consumer
+3839,Consumer
+3840,Consumer
+3841,Corporate
+3842,Small Business
+3843,Consumer
+3844,Corporate
+3845,Consumer
+3846,Consumer
+3847,Small Business
+3848,Consumer
+3849,Consumer
+3850,Consumer
+3851,Consumer
+3852,Consumer
+3853,Consumer
+3854,Consumer
+3855,Consumer
+3856,Consumer
+3857,Consumer
+3858,Small Business
+3859,Consumer
+3860,Consumer
+3861,Small Business
+3862,Small Business
+3863,Consumer
+3864,Consumer
+3865,Small Business
+3866,Corporate
+3867,Consumer
+3868,Consumer
+3869,Consumer
+3870,Consumer
+3871,Consumer
+3872,Corporate
+3873,Small Business
+3874,Corporate
+3875,Consumer
+3876,Consumer
+3877,Consumer
+3878,Consumer
+3879,Small Business
+3880,Small Business
+3881,Corporate
+3882,Consumer
+3883,Consumer
+3884,Consumer
+3885,Consumer
+3886,Small Business
+3887,Consumer
+3888,Consumer
+3889,Consumer
+3890,Small Business
+3891,Consumer
+3892,Consumer
+3893,Consumer
+3894,Consumer
+3895,Consumer
+3896,Consumer
+3897,Consumer
+3898,Consumer
+3899,Consumer
+3900,Consumer
+3901,Consumer
+3902,Consumer
+3903,Consumer
+3904,Consumer
+3905,Consumer
+3906,Consumer
+3907,Consumer
+3908,Consumer
+3909,Consumer
+3910,Consumer
+3911,Consumer
+3912,Consumer
+3913,Consumer
+3914,Consumer
+3915,Corporate
+3916,Consumer
+3917,Consumer
+3918,Consumer
+3919,Consumer
+3920,Consumer
+3921,Small Business
+3922,Consumer
+3923,Consumer
+3924,Small Business
+3925,Consumer
+3926,Consumer
+3927,Consumer
+3928,Consumer
+3929,Consumer
+3930,Consumer
+3931,Consumer
+3932,Small Business
+3933,Consumer
+3934,Consumer
+3935,Consumer
+3936,Small Business
+3937,Consumer
+3938,Consumer
+3939,Consumer
+3940,Small Business
+3941,Consumer
+3942,Consumer
+3943,Consumer
+3944,Consumer
+3945,Small Business
+3946,Corporate
+3947,Small Business
+3948,Consumer
+3949,Corporate
+3950,Consumer
+3951,Small Business
+3952,Consumer
+3953,Consumer
+3954,Consumer
+3955,Small Business
+3956,Consumer
+3957,Consumer
+3958,Consumer
+3959,Small Business
+3960,Consumer
+3961,Consumer
+3962,Small Business
+3963,Small Business
+3964,Small Business
+3965,Small Business
+3966,Consumer
+3967,Small Business
+3968,Small Business
+3969,Consumer
+3970,Consumer
+3971,Small Business
+3972,Consumer
+3973,Small Business
+3974,Small Business
+3975,Consumer
+3976,Consumer
+3977,Small Business
+3978,Consumer
+3979,Consumer
+3980,Consumer
+3981,Consumer
+3982,Consumer
+3983,Consumer
+3984,Consumer
+3985,Consumer
+3986,Consumer
+3987,Consumer
+3988,Small Business
+3989,Consumer
+3990,Small Business
+3991,Consumer
+3992,Consumer
+3993,Consumer
+3994,Consumer
+3995,Small Business
+3996,Consumer
+3997,Consumer
+3998,Small Business
+3999,Consumer
+4000,Consumer
+4001,Consumer
+4002,Consumer
+4003,Consumer
+4004,Consumer
+4005,Consumer
+4006,Consumer
+4007,Consumer
+4008,Consumer
+4009,Corporate
+4010,Corporate
+4011,Consumer
+4012,Consumer
+4013,Small Business
+4014,Small Business
+4015,Small Business
+4016,Consumer
+4017,Consumer
+4018,Consumer
+4019,Consumer
+4020,Consumer
+4021,Small Business
+4022,Small Business
+4023,Consumer
+4024,Small Business
+4025,Consumer
+4026,Consumer
+4027,Consumer
+4028,Consumer
+4029,Small Business
+4030,Small Business
+4031,Consumer
+4032,Consumer
+4033,Consumer
+4034,Consumer
+4035,Small Business
+4036,Consumer
+4037,Consumer
+4038,Small Business
+4039,Small Business
+4040,Consumer
+4041,Consumer
+4042,Corporate
+4043,Consumer
+4044,Consumer
+4045,Consumer
+4046,Consumer
+4047,Consumer
+4048,Consumer
+4049,Consumer
+4050,Small Business
+4051,Small Business
+4052,Consumer
+4053,Consumer
+4054,Consumer
+4055,Consumer
+4056,Consumer
+4057,Small Business
+4058,Consumer
+4059,Small Business
+4060,Small Business
+4061,Consumer
+4062,Small Business
+4063,Small Business
+4064,Consumer
+4065,Corporate
+4066,Corporate
+4067,Consumer
+4068,Consumer
+4069,Consumer
+4070,Small Business
+4071,Small Business
+4072,Consumer
+4073,Consumer
+4074,Consumer
+4075,Small Business
+4076,Consumer
+4077,Small Business
+4078,Consumer
+4079,Consumer
+4080,Consumer
+4081,Consumer
+4082,Consumer
+4083,Consumer
+4084,Small Business
+4085,Consumer
+4086,Small Business
+4087,Consumer
+4088,Consumer
+4089,Consumer
+4090,Consumer
+4091,Corporate
+4092,Small Business
+4093,Consumer
+4094,Consumer
+4095,Consumer
+4096,Consumer
+4097,Consumer
+4098,Corporate
+4099,Consumer
+4100,Consumer
+4101,Consumer
+4102,Consumer
+4103,Consumer
+4104,Consumer
+4105,Consumer
+4106,Consumer
+4107,Consumer
+4108,Consumer
+4109,Consumer
+4110,Consumer
+4111,Consumer
+4112,Small Business
+4113,Consumer
+4114,Small Business
+4115,Consumer
+4116,Consumer
+4117,Consumer
+4118,Consumer
+4119,Small Business
+4120,Corporate
+4121,Consumer
+4122,Consumer
+4123,Consumer
+4124,Small Business
+4125,Consumer
+4126,Consumer
+4127,Small Business
+4128,Small Business
+4129,Corporate
+4130,Consumer
+4131,Consumer
+4132,Consumer
+4133,Consumer
+4134,Consumer
+4135,Consumer
+4136,Consumer
+4137,Consumer
+4138,Small Business
+4139,Consumer
+4140,Consumer
+4141,Small Business
+4142,Consumer
+4143,Consumer
+4144,Consumer
+4145,Consumer
+4146,Small Business
+4147,Consumer
+4148,Small Business
+4149,Corporate
+4150,Consumer
+4151,Corporate
+4152,Consumer
+4153,Consumer
+4154,Corporate
+4155,Consumer
+4156,Small Business
+4157,Consumer
+4158,Consumer
+4159,Corporate
+4160,Consumer
+4161,Consumer
+4162,Consumer
+4163,Small Business
+4164,Consumer
+4165,Consumer
+4166,Consumer
+4167,Small Business
+4168,Small Business
+4169,Consumer
+4170,Small Business
+4171,Small Business
+4172,Small Business
+4173,Consumer
+4174,Corporate
+4175,Consumer
+4176,Small Business
+4177,Small Business
+4178,Consumer
+4179,Consumer
+4180,Consumer
+4181,Consumer
+4182,Corporate
+4183,Consumer
+4184,Small Business
+4185,Small Business
+4186,Small Business
+4187,Consumer
+4188,Consumer
+4189,Consumer
+4190,Consumer
+4191,Consumer
+4192,Consumer
+4193,Small Business
+4194,Corporate
+4195,Corporate
+4196,Consumer
+4197,Consumer
+4198,Consumer
+4199,Consumer
+4200,Corporate
+4201,Consumer
+4202,Consumer
+4203,Consumer
+4204,Consumer
+4205,Consumer
+4206,Small Business
+4207,Small Business
+4208,Consumer
+4209,Corporate
+4210,Consumer
+4211,Consumer
+4212,Corporate
+4213,Small Business
+4214,Small Business
+4215,Consumer
+4216,Consumer
+4217,Small Business
+4218,Small Business
+4219,Small Business
+4220,Consumer
+4221,Consumer
+4222,Small Business
+4223,Small Business
+4224,Consumer
+4225,Consumer
+4226,Consumer
+4227,Corporate
+4228,Consumer
+4229,Small Business
+4230,Small Business
+4231,Consumer
+4232,Small Business
+4233,Small Business
+4234,Consumer
+4235,Consumer
+4236,Small Business
+4237,Consumer
+4238,Consumer
+4239,Consumer
+4240,Small Business
+4241,Consumer
+4242,Consumer
+4243,Small Business
+4244,Corporate
+4245,Consumer
+4246,Small Business
+4247,Consumer
+4248,Consumer
+4249,Small Business
+4250,Small Business
+4251,Small Business
+4252,Consumer
+4253,Consumer
+4254,Consumer
+4255,Consumer
+4256,Consumer
+4257,Small Business
+4258,Consumer
+4259,Consumer
+4260,Corporate
+4261,Consumer
+4262,Corporate
+4263,Consumer
+4264,Consumer
+4265,Consumer
+4266,Consumer
+4267,Consumer
+4268,Corporate
+4269,Consumer
+4270,Consumer
+4271,Consumer
+4272,Consumer
+4273,Consumer
+4274,Consumer
+4275,Consumer
+4276,Small Business
+4277,Consumer
+4278,Small Business
+4279,Corporate
+4280,Consumer
+4281,Consumer
+4282,Corporate
+4283,Consumer
+4284,Consumer
+4285,Consumer
+4286,Consumer
+4287,Consumer
+4288,Small Business
+4289,Consumer
+4290,Consumer
+4291,Small Business
+4292,Consumer
+4293,Consumer
+4294,Small Business
+4295,Small Business
+4296,Corporate
+4297,Consumer
+4298,Small Business
+4299,Consumer
+4300,Small Business
+4301,Small Business
+4302,Consumer
+4303,Small Business
+4304,Consumer
+4305,Small Business
+4306,Consumer
+4307,Consumer
+4308,Consumer
+4309,Small Business
+4310,Consumer
+4311,Consumer
+4312,Corporate
+4313,Consumer
+4314,Consumer
+4315,Consumer
+4316,Small Business
+4317,Corporate
+4318,Small Business
+4319,Consumer
+4320,Consumer
+4321,Small Business
+4322,Small Business
+4323,Small Business
+4324,Consumer
+4325,Consumer
+4326,Small Business
+4327,Consumer
+4328,Consumer
+4329,Corporate
+4330,Consumer
+4331,Small Business
+4332,Small Business
+4333,Consumer
+4334,Consumer
+4335,Small Business
+4336,Consumer
+4337,Consumer
+4338,Consumer
+4339,Consumer
+4340,Consumer
+4341,Consumer
+4342,Corporate
+4343,Consumer
+4344,Consumer
+4345,Consumer
+4346,Consumer
+4347,Consumer
+4348,Consumer
+4349,Small Business
+4350,Consumer
+4351,Corporate
+4352,Small Business
+4353,Consumer
+4354,Small Business
+4355,Consumer
+4356,Consumer
+4357,Small Business
+4358,Consumer
+4359,Small Business
+4360,Consumer
+4361,Consumer
+4362,Consumer
+4363,Consumer
+4364,Consumer
+4365,Consumer
+4366,Small Business
+4367,Consumer
+4368,Small Business
+4369,Consumer
+4370,Consumer
+4371,Small Business
+4372,Consumer
+4373,Consumer
+4374,Consumer
+4375,Consumer
+4376,Consumer
+4377,Consumer
+4378,Small Business
+4379,Consumer
+4380,Consumer
+4381,Small Business
+4382,Small Business
+4383,Consumer
+4384,Corporate
+4385,Consumer
+4386,Corporate
+4387,Consumer
+4388,Small Business
+4389,Consumer
+4390,Small Business
+4391,Small Business
+4392,Consumer
+4393,Consumer
+4394,Corporate
+4395,Consumer
+4396,Small Business
+4397,Small Business
+4398,Small Business
+4399,Consumer
+4400,Small Business
+4401,Consumer
+4402,Consumer
+4403,Small Business
+4404,Small Business
+4405,Small Business
+4406,Consumer
+4407,Small Business
+4408,Corporate
+4409,Consumer
+4410,Small Business
+4411,Consumer
+4412,Corporate
+4413,Small Business
+4414,Consumer
+4415,Consumer
+4416,Consumer
+4417,Consumer
+4418,Consumer
+4419,Consumer
+4420,Consumer
+4421,Consumer
+4422,Consumer
+4423,Small Business
+4424,Consumer
+4425,Small Business
+4426,Small Business
+4427,Corporate
+4428,Small Business
+4429,Consumer
+4430,Consumer
+4431,Consumer
+4432,Small Business
+4433,Small Business
+4434,Consumer
+4435,Small Business
+4436,Consumer
+4437,Consumer
+4438,Consumer
+4439,Corporate
+4440,Small Business
+4441,Consumer
+4442,Corporate
+4443,Consumer
+4444,Small Business
+4445,Consumer
+4446,Consumer
+4447,Consumer
+4448,Consumer
+4449,Small Business
+4450,Consumer
+4451,Corporate
+4452,Small Business
+4453,Consumer
+4454,Consumer
+4455,Consumer
+4456,Consumer
+4457,Consumer
+4458,Consumer
+4459,Consumer
+4460,Consumer
+4461,Consumer
+4462,Small Business
+4463,Consumer
+4464,Consumer
+4465,Consumer
+4466,Consumer
+4467,Consumer
+4468,Small Business
+4469,Consumer
+4470,Consumer
+4471,Corporate
+4472,Consumer
+4473,Corporate
+4474,Consumer
+4475,Consumer
+4476,Consumer
+4477,Consumer
+4478,Small Business
+4479,Consumer
+4480,Consumer
+4481,Consumer
+4482,Consumer
+4483,Small Business
+4484,Small Business
+4485,Small Business
+4486,Consumer
+4487,Small Business
+4488,Corporate
+4489,Consumer
+4490,Consumer
+4491,Consumer
+4492,Corporate
+4493,Consumer
+4494,Small Business
+4495,Consumer
+4496,Consumer
+4497,Consumer
+4498,Corporate
+4499,Small Business
+4500,Consumer
+4501,Consumer
+4502,Consumer
+4503,Small Business
+4504,Consumer
+4505,Corporate
+4506,Consumer
+4507,Corporate
+4508,Consumer
+4509,Consumer
+4510,Consumer
+4511,Corporate
+4512,Consumer
+4513,Consumer
+4514,Small Business
+4515,Consumer
+4516,Consumer
+4517,Corporate
+4518,Consumer
+4519,Consumer
+4520,Consumer
+4521,Consumer
+4522,Consumer
+4523,Corporate
+4524,Small Business
+4525,Consumer
+4526,Consumer
+4527,Small Business
+4528,Small Business
+4529,Consumer
+4530,Consumer
+4531,Consumer
+4532,Small Business
+4533,Consumer
+4534,Corporate
+4535,Consumer
+4536,Corporate
+4537,Consumer
+4538,Consumer
+4539,Small Business
+4540,Consumer
+4541,Corporate
+4542,Consumer
+4543,Consumer
+4544,Consumer
+4545,Small Business
+4546,Consumer
+4547,Consumer
+4548,Consumer
+4549,Small Business
+4550,Consumer
+4551,Consumer
+4552,Consumer
+4553,Consumer
+4554,Consumer
+4555,Consumer
+4556,Consumer
+4557,Consumer
+4558,Small Business
+4559,Consumer
+4560,Consumer
+4561,Small Business
+4562,Consumer
+4563,Consumer
+4564,Consumer
+4565,Consumer
+4566,Small Business
+4567,Consumer
+4568,Consumer
+4569,Consumer
+4570,Corporate
+4571,Consumer
+4572,Small Business
+4573,Consumer
+4574,Consumer
+4575,Consumer
+4576,Consumer
+4577,Consumer
+4578,Consumer
+4579,Consumer
+4580,Consumer
+4581,Consumer
+4582,Corporate
+4583,Consumer
+4584,Consumer
+4585,Consumer
+4586,Consumer
+4587,Corporate
+4588,Consumer
+4589,Consumer
+4590,Corporate
+4591,Consumer
+4592,Small Business
+4593,Consumer
+4594,Consumer
+4595,Consumer
+4596,Corporate
+4597,Consumer
+4598,Consumer
+4599,Consumer
+4600,Consumer
+4601,Consumer
+4602,Consumer
+4603,Consumer
+4604,Small Business
+4605,Consumer
+4606,Small Business
+4607,Consumer
+4608,Small Business
+4609,Small Business
+4610,Consumer
+4611,Corporate
+4612,Small Business
+4613,Consumer
+4614,Corporate
+4615,Consumer
+4616,Consumer
+4617,Consumer
+4618,Consumer
+4619,Consumer
+4620,Consumer
+4621,Small Business
+4622,Consumer
+4623,Consumer
+4624,Consumer
+4625,Consumer
+4626,Corporate
+4627,Small Business
+4628,Consumer
+4629,Consumer
+4630,Consumer
+4631,Consumer
+4632,Consumer
+4633,Consumer
+4634,Consumer
+4635,Small Business
+4636,Corporate
+4637,Small Business
+4638,Small Business
+4639,Consumer
+4640,Consumer
+4641,Consumer
+4642,Small Business
+4643,Small Business
+4644,Consumer
+4645,Consumer
+4646,Corporate
+4647,Consumer
+4648,Consumer
+4649,Consumer
+4650,Consumer
+4651,Small Business
+4652,Consumer
+4653,Corporate
+4654,Consumer
+4655,Consumer
+4656,Consumer
+4657,Consumer
+4658,Corporate
+4659,Small Business
+4660,Consumer
+4661,Small Business
+4662,Consumer
+4663,Consumer
+4664,Consumer
+4665,Corporate
+4666,Consumer
+4667,Consumer
+4668,Corporate
+4669,Small Business
+4670,Small Business
+4671,Consumer
+4672,Small Business
+4673,Consumer
+4674,Consumer
+4675,Consumer
+4676,Consumer
+4677,Consumer
+4678,Corporate
+4679,Consumer
+4680,Corporate
+4681,Consumer
+4682,Consumer
+4683,Corporate
+4684,Consumer
+4685,Consumer
+4686,Consumer
+4687,Consumer
+4688,Small Business
+4689,Small Business
+4690,Consumer
+4691,Consumer
+4692,Consumer
+4693,Consumer
+4694,Consumer
+4695,Corporate
+4696,Consumer
+4697,Small Business
+4698,Consumer
+4699,Small Business
+4700,Consumer
+4701,Consumer
+4702,Consumer
+4703,Consumer
+4704,Consumer
+4705,Consumer
+4706,Consumer
+4707,Consumer
+4708,Consumer
+4709,Consumer
+4710,Consumer
+4711,Corporate
+4712,Consumer
+4713,Corporate
+4714,Consumer
+4715,Consumer
+4716,Consumer
+4717,Consumer
+4718,Small Business
+4719,Consumer
+4720,Consumer
+4721,Small Business
+4722,Consumer
+4723,Small Business
+4724,Consumer
+4725,Consumer
+4726,Consumer
+4727,Corporate
+4728,Consumer
+4729,Small Business
+4730,Small Business
+4731,Corporate
+4732,Consumer
+4733,Small Business
+4734,Consumer
+4735,Consumer
+4736,Small Business
+4737,Consumer
+4738,Consumer
+4739,Consumer
+4740,Consumer
+4741,Consumer
+4742,Consumer
+4743,Small Business
+4744,Consumer
+4745,Consumer
+4746,Consumer
+4747,Consumer
+4748,Consumer
+4749,Consumer
+4750,Small Business
+4751,Consumer
+4752,Consumer
+4753,Small Business
+4754,Small Business
+4755,Consumer
+4756,Consumer
+4757,Consumer
+4758,Consumer
+4759,Small Business
+4760,Consumer
+4761,Consumer
+4762,Consumer
+4763,Consumer
+4764,Small Business
+4765,Consumer
+4766,Consumer
+4767,Consumer
+4768,Consumer
+4769,Consumer
+4770,Small Business
+4771,Consumer
+4772,Corporate
+4773,Consumer
+4774,Consumer
+4775,Consumer
+4776,Consumer
+4777,Small Business
+4778,Consumer
+4779,Corporate
+4780,Corporate
+4781,Consumer
+4782,Corporate
+4783,Small Business
+4784,Consumer
+4785,Consumer
+4786,Small Business
+4787,Consumer
+4788,Consumer
+4789,Small Business
+4790,Consumer
+4791,Consumer
+4792,Consumer
+4793,Small Business
+4794,Consumer
+4795,Consumer
+4796,Consumer
+4797,Consumer
+4798,Small Business
+4799,Consumer
+4800,Small Business
+4801,Consumer
+4802,Consumer
+4803,Consumer
+4804,Consumer
+4805,Small Business
+4806,Consumer
+4807,Consumer
+4808,Small Business
+4809,Consumer
+4810,Consumer
+4811,Consumer
+4812,Small Business
+4813,Consumer
+4814,Consumer
+4815,Consumer
+4816,Consumer
+4817,Consumer
+4818,Small Business
+4819,Consumer
+4820,Consumer
+4821,Small Business
+4822,Consumer
+4823,Small Business
+4824,Small Business
+4825,Consumer
+4826,Consumer
+4827,Consumer
+4828,Corporate
+4829,Consumer
+4830,Consumer
+4831,Consumer
+4832,Consumer
+4833,Consumer
+4834,Small Business
+4835,Consumer
+4836,Consumer
+4837,Small Business
+4838,Consumer
+4839,Consumer
+4840,Consumer
+4841,Small Business
+4842,Small Business
+4843,Consumer
+4844,Consumer
+4845,Consumer
+4846,Consumer
+4847,Consumer
+4848,Consumer
+4849,Small Business
+4850,Consumer
+4851,Consumer
+4852,Consumer
+4853,Consumer
+4854,Consumer
+4855,Consumer
+4856,Consumer
+4857,Consumer
+4858,Consumer
+4859,Consumer
+4860,Consumer
+4861,Small Business
+4862,Consumer
+4863,Consumer
+4864,Small Business
+4865,Small Business
+4866,Consumer
+4867,Small Business
+4868,Consumer
+4869,Consumer
+4870,Consumer
+4871,Consumer
+4872,Small Business
+4873,Corporate
+4874,Small Business
+4875,Consumer
+4876,Consumer
+4877,Small Business
+4878,Consumer
+4879,Consumer
+4880,Corporate
+4881,Small Business
+4882,Small Business
+4883,Consumer
+4884,Consumer
+4885,Consumer
+4886,Consumer
+4887,Small Business
+4888,Consumer
+4889,Consumer
+4890,Corporate
+4891,Small Business
+4892,Consumer
+4893,Consumer
+4894,Consumer
+4895,Consumer
+4896,Consumer
+4897,Small Business
+4898,Consumer
+4899,Consumer
+4900,Corporate
+4901,Consumer
+4902,Consumer
+4903,Small Business
+4904,Small Business
+4905,Consumer
+4906,Consumer
+4907,Small Business
+4908,Corporate
+4909,Consumer
+4910,Small Business
+4911,Corporate
+4912,Consumer
+4913,Consumer
+4914,Consumer
+4915,Corporate
+4916,Small Business
+4917,Consumer
+4918,Small Business
+4919,Consumer
+4920,Consumer
+4921,Consumer
+4922,Consumer
+4923,Consumer
+4924,Consumer
+4925,Consumer
+4926,Consumer
+4927,Consumer
+4928,Consumer
+4929,Small Business
+4930,Small Business
+4931,Consumer
+4932,Consumer
+4933,Consumer
+4934,Consumer
+4935,Consumer
+4936,Small Business
+4937,Small Business
+4938,Consumer
+4939,Consumer
+4940,Consumer
+4941,Consumer
+4942,Consumer
+4943,Small Business
+4944,Consumer
+4945,Consumer
+4946,Consumer
+4947,Corporate
+4948,Consumer
+4949,Consumer
+4950,Consumer
+4951,Consumer
+4952,Consumer
+4953,Consumer
+4954,Small Business
+4955,Consumer
+4956,Small Business
+4957,Consumer
+4958,Corporate
+4959,Consumer
+4960,Consumer
+4961,Corporate
+4962,Corporate
+4963,Consumer
+4964,Consumer
+4965,Consumer
+4966,Consumer
+4967,Consumer
+4968,Consumer
+4969,Consumer
+4970,Consumer
+4971,Consumer
+4972,Corporate
+4973,Consumer
+4974,Consumer
+4975,Small Business
+4976,Consumer
+4977,Consumer
+4978,Small Business
+4979,Consumer
+4980,Corporate
+4981,Consumer
+4982,Consumer
+4983,Consumer
+4984,Consumer
+4985,Consumer
+4986,Consumer
+4987,Consumer
+4988,Consumer
+4989,Consumer
+4990,Consumer
+4991,Consumer
+4992,Consumer
+4993,Consumer
+4994,Consumer
+4995,Small Business
+4996,Consumer
+4997,Small Business
+4998,Consumer
+4999,Consumer
+5000,Consumer
+5001,Consumer
+5002,Consumer
+5003,Small Business
+5004,Small Business
+5005,Small Business
+5006,Consumer
+5007,Consumer
+5008,Consumer
+5009,Small Business
+5010,Consumer
+5011,Consumer
+5012,Consumer
+5013,Small Business
+5014,Consumer
+5015,Corporate
+5016,Consumer
+5017,Small Business
+5018,Consumer
+5019,Small Business
+5020,Consumer
+5021,Consumer
+5022,Corporate
+5023,Corporate
+5024,Consumer
+5025,Consumer
+5026,Consumer
+5027,Corporate
+5028,Corporate
+5029,Consumer
+5030,Consumer
+5031,Consumer
+5032,Consumer
+5033,Consumer
+5034,Consumer
+5035,Small Business
+5036,Small Business
+5037,Consumer
+5038,Consumer
+5039,Consumer
+5040,Consumer
+5041,Corporate
+5042,Consumer
+5043,Consumer
+5044,Consumer
+5045,Consumer
+5046,Consumer
+5047,Small Business
+5048,Consumer
+5049,Consumer
+5050,Consumer
+5051,Small Business
+5052,Consumer
+5053,Small Business
+5054,Consumer
+5055,Consumer
+5056,Consumer
+5057,Consumer
+5058,Consumer
+5059,Consumer
+5060,Consumer
+5061,Corporate
+5062,Small Business
+5063,Small Business
+5064,Consumer
+5065,Consumer
+5066,Corporate
+5067,Small Business
+5068,Small Business
+5069,Consumer
+5070,Consumer
+5071,Consumer
+5072,Corporate
+5073,Consumer
+5074,Consumer
+5075,Consumer
+5076,Consumer
+5077,Consumer
+5078,Consumer
+5079,Consumer
+5080,Small Business
+5081,Consumer
+5082,Small Business
+5083,Consumer
+5084,Consumer
+5085,Consumer
+5086,Consumer
+5087,Corporate
+5088,Consumer
+5089,Consumer
+5090,Consumer
+5091,Small Business
+5092,Consumer
+5093,Consumer
+5094,Consumer
+5095,Corporate
+5096,Consumer
+5097,Consumer
+5098,Consumer
+5099,Consumer
+5100,Consumer
+5101,Consumer
+5102,Consumer
+5103,Consumer
+5104,Consumer
+5105,Small Business
+5106,Consumer
+5107,Consumer
+5108,Consumer
+5109,Consumer
+5110,Consumer
+5111,Consumer
+5112,Consumer
+5113,Small Business
+5114,Consumer
+5115,Corporate
+5116,Consumer
+5117,Consumer
+5118,Small Business
+5119,Small Business
+5120,Small Business
+5121,Consumer
+5122,Consumer
+5123,Small Business
+5124,Small Business
+5125,Consumer
+5126,Consumer
+5127,Consumer
+5128,Small Business
+5129,Consumer
+5130,Consumer
+5131,Corporate
+5132,Consumer
+5133,Consumer
+5134,Small Business
+5135,Consumer
+5136,Consumer
+5137,Consumer
+5138,Corporate
+5139,Consumer
+5140,Small Business
+5141,Consumer
+5142,Consumer
+5143,Consumer
+5144,Consumer
+5145,Small Business
+5146,Consumer
+5147,Consumer
+5148,Consumer
+5149,Consumer
+5150,Small Business
+5151,Small Business
+5152,Consumer
+5153,Consumer
+5154,Consumer
+5155,Consumer
+5156,Small Business
+5157,Small Business
+5158,Consumer
+5159,Small Business
+5160,Consumer
+5161,Small Business
+5162,Small Business
+5163,Consumer
+5164,Consumer
+5165,Small Business
+5166,Consumer
+5167,Consumer
+5168,Consumer
+5169,Small Business
+5170,Small Business
+5171,Consumer
+5172,Consumer
+5173,Consumer
+5174,Small Business
+5175,Consumer
+5176,Consumer
+5177,Consumer
+5178,Consumer
+5179,Consumer
+5180,Small Business
+5181,Small Business
+5182,Consumer
+5183,Small Business
+5184,Consumer
+5185,Corporate
+5186,Consumer
+5187,Consumer
+5188,Consumer
+5189,Small Business
+5190,Consumer
+5191,Consumer
+5192,Consumer
+5193,Small Business
+5194,Consumer
+5195,Consumer
+5196,Consumer
+5197,Consumer
+5198,Consumer
+5199,Consumer
+5200,Consumer
+5201,Consumer
+5202,Consumer
+5203,Consumer
+5204,Small Business
+5205,Consumer
+5206,Consumer
+5207,Small Business
+5208,Small Business
+5209,Corporate
+5210,Consumer
+5211,Small Business
+5212,Consumer
+5213,Corporate
+5214,Consumer
+5215,Small Business
+5216,Small Business
+5217,Consumer
+5218,Consumer
+5219,Consumer
+5220,Consumer
+5221,Small Business
+5222,Consumer
+5223,Consumer
+5224,Consumer
+5225,Consumer
+5226,Consumer
+5227,Consumer
+5228,Corporate
+5229,Corporate
+5230,Consumer
+5231,Consumer
+5232,Consumer
+5233,Corporate
+5234,Consumer
+5235,Small Business
+5236,Consumer
+5237,Consumer
+5238,Consumer
+5239,Consumer
+5240,Corporate
+5241,Consumer
+5242,Consumer
+5243,Consumer
+5244,Consumer
+5245,Consumer
+5246,Consumer
+5247,Consumer
+5248,Consumer
+5249,Consumer
+5250,Consumer
+5251,Consumer
+5252,Consumer
+5253,Consumer
+5254,Corporate
+5255,Consumer
+5256,Consumer
+5257,Small Business
+5258,Consumer
+5259,Consumer
+5260,Corporate
+5261,Consumer
+5262,Consumer
+5263,Consumer
+5264,Small Business
+5265,Small Business
+5266,Small Business
+5267,Corporate
+5268,Consumer
+5269,Consumer
+5270,Small Business
+5271,Consumer
+5272,Corporate
+5273,Consumer
+5274,Small Business
+5275,Consumer
+5276,Small Business
+5277,Consumer
+5278,Small Business
+5279,Consumer
+5280,Consumer
+5281,Small Business
+5282,Consumer
+5283,Small Business
+5284,Consumer
+5285,Small Business
+5286,Consumer
+5287,Consumer
+5288,Consumer
+5289,Consumer
+5290,Consumer
+5291,Consumer
+5292,Consumer
+5293,Consumer
+5294,Corporate
+5295,Consumer
+5296,Consumer
+5297,Consumer
+5298,Consumer
+5299,Small Business
+5300,Consumer
+5301,Corporate
+5302,Consumer
+5303,Consumer
+5304,Consumer
+5305,Consumer
+5306,Small Business
+5307,Consumer
+5308,Consumer
+5309,Consumer
+5310,Consumer
+5311,Corporate
+5312,Consumer
+5313,Consumer
+5314,Small Business
+5315,Consumer
+5316,Small Business
+5317,Small Business
+5318,Small Business
+5319,Small Business
+5320,Small Business
+5321,Consumer
+5322,Consumer
+5323,Consumer
+5324,Consumer
+5325,Small Business
+5326,Consumer
+5327,Consumer
+5328,Consumer
+5329,Consumer
+5330,Consumer
+5331,Small Business
+5332,Consumer
+5333,Consumer
+5334,Consumer
+5335,Consumer
+5336,Consumer
+5337,Consumer
+5338,Small Business
+5339,Consumer
+5340,Small Business
+5341,Small Business
+5342,Consumer
+5343,Small Business
+5344,Small Business
+5345,Consumer
+5346,Small Business
+5347,Consumer
+5348,Consumer
+5349,Consumer
+5350,Corporate
+5351,Consumer
+5352,Consumer
+5353,Consumer
+5354,Small Business
+5355,Corporate
+5356,Small Business
+5357,Consumer
+5358,Consumer
+5359,Consumer
+5360,Corporate
+5361,Consumer
+5362,Small Business
+5363,Consumer
+5364,Consumer
+5365,Consumer
+5366,Small Business
+5367,Consumer
+5368,Small Business
+5369,Small Business
+5370,Small Business
+5371,Consumer
+5372,Small Business
+5373,Small Business
+5374,Consumer
+5375,Consumer
+5376,Consumer
+5377,Corporate
+5378,Small Business
+5379,Small Business
+5380,Consumer
+5381,Corporate
+5382,Consumer
+5383,Consumer
+5384,Consumer
+5385,Consumer
+5386,Consumer
+5387,Consumer
+5388,Small Business
+5389,Small Business
+5390,Consumer
+5391,Small Business
+5392,Consumer
+5393,Small Business
+5394,Consumer
+5395,Small Business
+5396,Corporate
+5397,Consumer
+5398,Consumer
+5399,Small Business
+5400,Consumer
+5401,Corporate
+5402,Consumer
+5403,Consumer
+5404,Consumer
+5405,Consumer
+5406,Small Business
+5407,Consumer
+5408,Consumer
+5409,Consumer
+5410,Corporate
+5411,Small Business
+5412,Consumer
+5413,Small Business
+5414,Corporate
+5415,Small Business
+5416,Consumer
+5417,Consumer
+5418,Consumer
+5419,Consumer
+5420,Consumer
+5421,Consumer
+5422,Consumer
+5423,Corporate
+5424,Small Business
+5425,Consumer
+5426,Consumer
+5427,Corporate
+5428,Consumer
+5429,Consumer
+5430,Small Business
+5431,Consumer
+5432,Corporate
+5433,Corporate
+5434,Small Business
+5435,Consumer
+5436,Consumer
+5437,Small Business
+5438,Consumer
+5439,Consumer
+5440,Small Business
+5441,Consumer
+5442,Consumer
+5443,Consumer
+5444,Consumer
+5445,Small Business
+5446,Small Business
+5447,Corporate
+5448,Consumer
+5449,Consumer
+5450,Consumer
+5451,Consumer
+5452,Corporate
+5453,Consumer
+5454,Consumer
+5455,Consumer
+5456,Consumer
+5457,Consumer
+5458,Consumer
+5459,Consumer
+5460,Consumer
+5461,Small Business
+5462,Consumer
+5463,Consumer
+5464,Consumer
+5465,Consumer
+5466,Consumer
+5467,Consumer
+5468,Consumer
+5469,Consumer
+5470,Consumer
+5471,Small Business
+5472,Small Business
+5473,Consumer
+5474,Consumer
+5475,Small Business
+5476,Consumer
+5477,Consumer
+5478,Small Business
+5479,Consumer
+5480,Consumer
+5481,Consumer
+5482,Consumer
+5483,Corporate
+5484,Small Business
+5485,Consumer
+5486,Consumer
+5487,Consumer
+5488,Consumer
+5489,Consumer
+5490,Consumer
+5491,Corporate
+5492,Consumer
+5493,Consumer
+5494,Corporate
+5495,Consumer
+5496,Corporate
+5497,Consumer
+5498,Consumer
+5499,Corporate
+5500,Corporate
+5501,Consumer
+5502,Corporate
+5503,Consumer
+5504,Small Business
+5505,Consumer
+5506,Consumer
+5507,Corporate
+5508,Consumer
+5509,Small Business
+5510,Corporate
+5511,Consumer
+5512,Consumer
+5513,Corporate
+5514,Consumer
+5515,Consumer
+5516,Consumer
+5517,Consumer
+5518,Consumer
+5519,Corporate
+5520,Consumer
+5521,Consumer
+5522,Consumer
+5523,Corporate
+5524,Consumer
+5525,Consumer
+5526,Consumer
+5527,Consumer
+5528,Consumer
+5529,Consumer
+5530,Consumer
+5531,Corporate
+5532,Consumer
+5533,Small Business
+5534,Consumer
+5535,Consumer
+5536,Small Business
+5537,Consumer
+5538,Consumer
+5539,Consumer
+5540,Consumer
+5541,Small Business
+5542,Small Business
+5543,Consumer
+5544,Consumer
+5545,Corporate
+5546,Consumer
+5547,Consumer
+5548,Consumer
+5549,Small Business
+5550,Consumer
+5551,Consumer
+5552,Corporate
+5553,Consumer
+5554,Consumer
+5555,Consumer
+5556,Consumer
+5557,Consumer
+5558,Corporate
+5559,Consumer
+5560,Corporate
+5561,Consumer
+5562,Consumer
+5563,Corporate
+5564,Consumer
+5565,Consumer
+5566,Corporate
+5567,Consumer
+5568,Small Business
+5569,Consumer
+5570,Consumer
+5571,Consumer
+5572,Small Business
+5573,Consumer
+5574,Consumer
+5575,Consumer
+5576,Consumer
+5577,Consumer
+5578,Consumer
+5579,Consumer
+5580,Consumer
+5581,Consumer
+5582,Small Business
+5583,Consumer
+5584,Small Business
+5585,Small Business
+5586,Consumer
+5587,Consumer
+5588,Consumer
+5589,Consumer
+5590,Consumer
+5591,Consumer
+5592,Consumer
+5593,Consumer
+5594,Small Business
+5595,Consumer
+5596,Corporate
+5597,Consumer
+5598,Consumer
+5599,Small Business
+5600,Small Business
+5601,Small Business
+5602,Consumer
+5603,Consumer
+5604,Consumer
+5605,Consumer
+5606,Corporate
+5607,Small Business
+5608,Consumer
+5609,Consumer
+5610,Consumer
+5611,Corporate
+5612,Consumer
+5613,Consumer
+5614,Consumer
+5615,Consumer
+5616,Small Business
+5617,Consumer
+5618,Corporate
+5619,Consumer
+5620,Consumer
+5621,Consumer
+5622,Consumer
+5623,Consumer
+5624,Consumer
+5625,Consumer
+5626,Consumer
+5627,Small Business
+5628,Consumer
+5629,Consumer
+5630,Consumer
+5631,Consumer
+5632,Consumer
+5633,Corporate
+5634,Corporate
+5635,Consumer
+5636,Small Business
+5637,Small Business
+5638,Consumer
+5639,Consumer
+5640,Consumer
+5641,Consumer
+5642,Consumer
+5643,Consumer
+5644,Corporate
+5645,Consumer
+5646,Corporate
+5647,Small Business
+5648,Small Business
+5649,Consumer
+5650,Consumer
+5651,Consumer
+5652,Consumer
+5653,Consumer
+5654,Small Business
+5655,Consumer
+5656,Consumer
+5657,Consumer
+5658,Consumer
+5659,Consumer
+5660,Consumer
+5661,Consumer
+5662,Consumer
+5663,Corporate
+5664,Consumer
+5665,Corporate
+5666,Consumer
+5667,Consumer
+5668,Consumer
+5669,Consumer
+5670,Corporate
+5671,Consumer
+5672,Small Business
+5673,Consumer
+5674,Consumer
+5675,Consumer
+5676,Consumer
+5677,Corporate
+5678,Consumer
+5679,Consumer
+5680,Small Business
+5681,Consumer
+5682,Corporate
+5683,Consumer
+5684,Small Business
+5685,Corporate
+5686,Consumer
+5687,Consumer
+5688,Consumer
+5689,Consumer
+5690,Consumer
+5691,Consumer
+5692,Consumer
+5693,Consumer
+5694,Consumer
+5695,Consumer
+5696,Consumer
+5697,Consumer
+5698,Consumer
+5699,Consumer
+5700,Consumer
+5701,Consumer
+5702,Small Business
+5703,Small Business
+5704,Small Business
+5705,Corporate
+5706,Consumer
+5707,Corporate
+5708,Consumer
+5709,Consumer
+5710,Small Business
+5711,Consumer
+5712,Consumer
+5713,Corporate
+5714,Small Business
+5715,Small Business
+5716,Consumer
+5717,Consumer
+5718,Small Business
+5719,Small Business
+5720,Small Business
+5721,Corporate
+5722,Consumer
+5723,Consumer
+5724,Consumer
+5725,Consumer
+5726,Small Business
+5727,Corporate
+5728,Consumer
+5729,Consumer
+5730,Consumer
+5731,Consumer
+5732,Corporate
+5733,Consumer
+5734,Consumer
+5735,Consumer
+5736,Consumer
+5737,Consumer
+5738,Consumer
+5739,Consumer
+5740,Consumer
+5741,Small Business
+5742,Corporate
+5743,Consumer
+5744,Corporate
+5745,Consumer
+5746,Consumer
+5747,Small Business
+5748,Consumer
+5749,Small Business
+5750,Consumer
+5751,Consumer
+5752,Consumer
+5753,Consumer
+5754,Consumer
+5755,Consumer
+5756,Consumer
+5757,Consumer
+5758,Consumer
+5759,Consumer
+5760,Consumer
+5761,Consumer
+5762,Consumer
+5763,Small Business
+5764,Small Business
+5765,Consumer
+5766,Corporate
+5767,Small Business
+5768,Consumer
+5769,Consumer
+5770,Corporate
+5771,Consumer
+5772,Small Business
+5773,Small Business
+5774,Consumer
+5775,Consumer
+5776,Small Business
+5777,Small Business
+5778,Consumer
+5779,Small Business
+5780,Consumer
+5781,Small Business
+5782,Consumer
+5783,Consumer
+5784,Consumer
+5785,Consumer
+5786,Small Business
+5787,Consumer
+5788,Consumer
+5789,Corporate
+5790,Consumer
+5791,Consumer
+5792,Small Business
+5793,Corporate
+5794,Consumer
+5795,Consumer
+5796,Consumer
+5797,Consumer
+5798,Small Business
+5799,Corporate
+5800,Consumer
+5801,Consumer
+5802,Consumer
+5803,Consumer
+5804,Consumer
+5805,Small Business
+5806,Consumer
+5807,Consumer
+5808,Consumer
+5809,Consumer
+5810,Consumer
+5811,Small Business
+5812,Consumer
+5813,Consumer
+5814,Small Business
+5815,Consumer
+5816,Consumer
+5817,Corporate
+5818,Consumer
+5819,Small Business
+5820,Consumer
+5821,Corporate
+5822,Consumer
+5823,Consumer
+5824,Consumer
+5825,Consumer
+5826,Consumer
+5827,Consumer
+5828,Consumer
+5829,Consumer
+5830,Corporate
+5831,Consumer
+5832,Small Business
+5833,Consumer
+5834,Consumer
+5835,Small Business
+5836,Consumer
+5837,Consumer
+5838,Small Business
+5839,Small Business
+5840,Consumer
+5841,Consumer
+5842,Consumer
+5843,Consumer
+5844,Small Business
+5845,Consumer
+5846,Small Business
+5847,Consumer
+5848,Consumer
+5849,Consumer
+5850,Consumer
+5851,Consumer
+5852,Corporate
+5853,Consumer
+5854,Consumer
+5855,Small Business
+5856,Consumer
+5857,Consumer
+5858,Consumer
+5859,Consumer
+5860,Consumer
+5861,Consumer
+5862,Consumer
+5863,Consumer
+5864,Consumer
+5865,Consumer
+5866,Consumer
+5867,Consumer
+5868,Consumer
+5869,Corporate
+5870,Consumer
+5871,Consumer
+5872,Consumer
+5873,Small Business
+5874,Consumer
+5875,Corporate
+5876,Consumer
+5877,Consumer
+5878,Consumer
+5879,Consumer
+5880,Consumer
+5881,Consumer
+5882,Consumer
+5883,Consumer
+5884,Corporate
+5885,Consumer
+5886,Small Business
+5887,Corporate
+5888,Consumer
+5889,Small Business
+5890,Consumer
+5891,Corporate
+5892,Consumer
+5893,Consumer
+5894,Consumer
+5895,Consumer
+5896,Consumer
+5897,Consumer
+5898,Consumer
+5899,Consumer
+5900,Small Business
+5901,Corporate
+5902,Corporate
+5903,Consumer
+5904,Corporate
+5905,Consumer
+5906,Consumer
+5907,Consumer
+5908,Consumer
+5909,Consumer
+5910,Small Business
+5911,Consumer
+5912,Corporate
+5913,Consumer
+5914,Small Business
+5915,Consumer
+5916,Consumer
+5917,Consumer
+5918,Consumer
+5919,Consumer
+5920,Consumer
+5921,Consumer
+5922,Corporate
+5923,Consumer
+5924,Consumer
+5925,Consumer
+5926,Consumer
+5927,Consumer
+5928,Consumer
+5929,Consumer
+5930,Consumer
+5931,Consumer
+5932,Corporate
+5933,Corporate
+5934,Consumer
+5935,Consumer
+5936,Consumer
+5937,Consumer
+5938,Consumer
+5939,Consumer
+5940,Small Business
+5941,Consumer
+5942,Small Business
+5943,Consumer
+5944,Corporate
+5945,Corporate
+5946,Small Business
+5947,Consumer
+5948,Corporate
+5949,Small Business
+5950,Small Business
+5951,Small Business
+5952,Consumer
+5953,Consumer
+5954,Consumer
+5955,Small Business
+5956,Consumer
+5957,Corporate
+5958,Consumer
+5959,Consumer
+5960,Consumer
+5961,Consumer
+5962,Small Business
+5963,Corporate
+5964,Consumer
+5965,Consumer
+5966,Consumer
+5967,Consumer
+5968,Consumer
+5969,Small Business
+5970,Small Business
+5971,Consumer
+5972,Consumer
+5973,Consumer
+5974,Consumer
+5975,Consumer
+5976,Consumer
+5977,Consumer
+5978,Consumer
+5979,Consumer
+5980,Consumer
+5981,Consumer
+5982,Corporate
+5983,Consumer
+5984,Consumer
+5985,Corporate
+5986,Corporate
+5987,Consumer
+5988,Consumer
+5989,Consumer
+5990,Small Business
+5991,Small Business
+5992,Corporate
+5993,Consumer
+5994,Corporate
+5995,Consumer
+5996,Consumer
+5997,Small Business
+5998,Small Business
+5999,Consumer
+6000,Small Business
+6001,Consumer
+6002,Consumer
+6003,Consumer
+6004,Consumer
+6005,Corporate
+6006,Consumer
+6007,Consumer
+6008,Small Business
+6009,Small Business
+6010,Consumer
+6011,Consumer
+6012,Consumer
+6013,Consumer
+6014,Consumer
+6015,Consumer
+6016,Small Business
+6017,Consumer
+6018,Consumer
+6019,Consumer
+6020,Corporate
+6021,Consumer
+6022,Consumer
+6023,Consumer
+6024,Corporate
+6025,Consumer
+6026,Consumer
+6027,Consumer
+6028,Consumer
+6029,Consumer
+6030,Consumer
+6031,Small Business
+6032,Consumer
+6033,Consumer
+6034,Consumer
+6035,Small Business
+6036,Consumer
+6037,Consumer
+6038,Small Business
+6039,Consumer
+6040,Corporate
+6041,Consumer
+6042,Small Business
+6043,Small Business
+6044,Consumer
+6045,Corporate
+6046,Consumer
+6047,Small Business
+6048,Consumer
+6049,Small Business
+6050,Consumer
+6051,Consumer
+6052,Consumer
+6053,Consumer
+6054,Consumer
+6055,Consumer
+6056,Consumer
+6057,Consumer
+6058,Corporate
+6059,Corporate
+6060,Small Business
+6061,Consumer
+6062,Consumer
+6063,Consumer
+6064,Consumer
+6065,Consumer
+6066,Consumer
+6067,Consumer
+6068,Consumer
+6069,Small Business
+6070,Consumer
+6071,Consumer
+6072,Consumer
+6073,Consumer
+6074,Consumer
+6075,Corporate
+6076,Consumer
+6077,Consumer
+6078,Consumer
+6079,Corporate
+6080,Consumer
+6081,Consumer
+6082,Consumer
+6083,Consumer
+6084,Consumer
+6085,Small Business
+6086,Consumer
+6087,Small Business
+6088,Consumer
+6089,Small Business
+6090,Consumer
+6091,Corporate
+6092,Corporate
+6093,Consumer
+6094,Consumer
+6095,Small Business
+6096,Consumer
+6097,Small Business
+6098,Corporate
+6099,Corporate
+6100,Consumer
+6101,Consumer
+6102,Consumer
+6103,Consumer
+6104,Small Business
+6105,Consumer
+6106,Small Business
+6107,Consumer
+6108,Consumer
+6109,Corporate
+6110,Consumer
+6111,Consumer
+6112,Small Business
+6113,Consumer
+6114,Consumer
+6115,Consumer
+6116,Small Business
+6117,Consumer
+6118,Consumer
+6119,Corporate
+6120,Small Business
+6121,Consumer
+6122,Consumer
+6123,Consumer
+6124,Consumer
+6125,Consumer
+6126,Consumer
+6127,Small Business
+6128,Consumer
+6129,Consumer
+6130,Consumer
+6131,Small Business
+6132,Consumer
+6133,Consumer
+6134,Consumer
+6135,Small Business
+6136,Consumer
+6137,Consumer
+6138,Consumer
+6139,Consumer
+6140,Small Business
+6141,Consumer
+6142,Consumer
+6143,Corporate
+6144,Consumer
+6145,Consumer
+6146,Corporate
+6147,Consumer
+6148,Consumer
+6149,Consumer
+6150,Corporate
+6151,Small Business
+6152,Consumer
+6153,Consumer
+6154,Small Business
+6155,Small Business
+6156,Consumer
+6157,Consumer
+6158,Consumer
+6159,Consumer
+6160,Small Business
+6161,Small Business
+6162,Consumer
+6163,Small Business
+6164,Small Business
+6165,Consumer
+6166,Consumer
+6167,Consumer
+6168,Consumer
+6169,Consumer
+6170,Consumer
+6171,Consumer
+6172,Consumer
+6173,Consumer
+6174,Small Business
+6175,Consumer
+6176,Consumer
+6177,Consumer
+6178,Consumer
+6179,Consumer
+6180,Corporate
+6181,Small Business
+6182,Consumer
+6183,Small Business
+6184,Corporate
+6185,Small Business
+6186,Consumer
+6187,Consumer
+6188,Small Business
+6189,Consumer
+6190,Small Business
+6191,Small Business
+6192,Corporate
+6193,Consumer
+6194,Consumer
+6195,Consumer
+6196,Corporate
+6197,Consumer
+6198,Consumer
+6199,Small Business
+6200,Consumer
+6201,Consumer
+6202,Corporate
+6203,Consumer
+6204,Consumer
+6205,Consumer
+6206,Corporate
+6207,Corporate
+6208,Consumer
+6209,Consumer
+6210,Consumer
+6211,Consumer
+6212,Corporate
+6213,Small Business
+6214,Consumer
+6215,Consumer
+6216,Consumer
+6217,Consumer
+6218,Consumer
+6219,Consumer
+6220,Corporate
+6221,Consumer
+6222,Small Business
+6223,Consumer
+6224,Small Business
+6225,Consumer
+6226,Consumer
+6227,Consumer
+6228,Consumer
+6229,Consumer
+6230,Corporate
+6231,Consumer
+6232,Consumer
+6233,Consumer
+6234,Consumer
+6235,Consumer
+6236,Consumer
+6237,Consumer
+6238,Consumer
+6239,Consumer
+6240,Consumer
+6241,Consumer
+6242,Small Business
+6243,Consumer
+6244,Consumer
+6245,Small Business
+6246,Consumer
+6247,Corporate
+6248,Corporate
+6249,Consumer
+6250,Consumer
+6251,Consumer
+6252,Consumer
+6253,Corporate
+6254,Consumer
+6255,Small Business
+6256,Small Business
+6257,Small Business
+6258,Consumer
+6259,Consumer
+6260,Consumer
+6261,Small Business
+6262,Consumer
+6263,Corporate
+6264,Corporate
+6265,Small Business
+6266,Small Business
+6267,Consumer
+6268,Small Business
+6269,Consumer
+6270,Consumer
+6271,Small Business
+6272,Consumer
+6273,Corporate
+6274,Small Business
+6275,Consumer
+6276,Small Business
+6277,Consumer
+6278,Small Business
+6279,Consumer
+6280,Small Business
+6281,Consumer
+6282,Consumer
+6283,Small Business
+6284,Consumer
+6285,Consumer
+6286,Consumer
+6287,Consumer
+6288,Consumer
+6289,Consumer
+6290,Consumer
+6291,Consumer
+6292,Consumer
+6293,Consumer
+6294,Consumer
+6295,Small Business
+6296,Consumer
+6297,Consumer
+6298,Consumer
+6299,Consumer
+6300,Consumer
+6301,Consumer
+6302,Consumer
+6303,Consumer
+6304,Small Business
+6305,Corporate
+6306,Consumer
+6307,Consumer
+6308,Corporate
+6309,Small Business
+6310,Consumer
+6311,Consumer
+6312,Consumer
+6313,Consumer
+6314,Consumer
+6315,Small Business
+6316,Consumer
+6317,Small Business
+6318,Consumer
+6319,Consumer
+6320,Small Business
+6321,Consumer
+6322,Small Business
+6323,Consumer
+6324,Small Business
+6325,Corporate
+6326,Corporate
+6327,Small Business
+6328,Consumer
+6329,Consumer
+6330,Consumer
+6331,Consumer
+6332,Consumer
+6333,Consumer
+6334,Small Business
+6335,Consumer
+6336,Consumer
+6337,Consumer
+6338,Small Business
+6339,Small Business
+6340,Consumer
+6341,Consumer
+6342,Consumer
+6343,Consumer
+6344,Small Business
+6345,Consumer
+6346,Small Business
+6347,Consumer
+6348,Consumer
+6349,Small Business
+6350,Small Business
+6351,Corporate
+6352,Consumer
+6353,Corporate
+6354,Consumer
+6355,Consumer
+6356,Consumer
+6357,Small Business
+6358,Small Business
+6359,Consumer
+6360,Corporate
+6361,Consumer
+6362,Consumer
+6363,Corporate
+6364,Small Business
+6365,Consumer
+6366,Consumer
+6367,Small Business
+6368,Small Business
+6369,Consumer
+6370,Small Business
+6371,Consumer
+6372,Consumer
+6373,Consumer
+6374,Corporate
+6375,Consumer
+6376,Consumer
+6377,Small Business
+6378,Small Business
+6379,Consumer
+6380,Small Business
+6381,Small Business
+6382,Consumer
+6383,Consumer
+6384,Small Business
+6385,Consumer
+6386,Consumer
+6387,Consumer
+6388,Small Business
+6389,Small Business
+6390,Small Business
+6391,Consumer
+6392,Small Business
+6393,Consumer
+6394,Small Business
+6395,Consumer
+6396,Small Business
+6397,Consumer
+6398,Small Business
+6399,Consumer
+6400,Consumer
+6401,Consumer
+6402,Consumer
+6403,Small Business
+6404,Consumer
+6405,Consumer
+6406,Consumer
+6407,Small Business
+6408,Consumer
+6409,Small Business
+6410,Small Business
+6411,Corporate
+6412,Consumer
+6413,Consumer
+6414,Consumer
+6415,Consumer
+6416,Consumer
+6417,Consumer
+6418,Consumer
+6419,Consumer
+6420,Consumer
+6421,Consumer
+6422,Consumer
+6423,Consumer
+6424,Consumer
+6425,Corporate
+6426,Small Business
+6427,Consumer
+6428,Consumer
+6429,Consumer
+6430,Small Business
+6431,Small Business
+6432,Consumer
+6433,Small Business
+6434,Corporate
+6435,Consumer
+6436,Corporate
+6437,Consumer
+6438,Consumer
+6439,Consumer
+6440,Consumer
+6441,Consumer
+6442,Consumer
+6443,Small Business
+6444,Consumer
+6445,Consumer
+6446,Consumer
+6447,Corporate
+6448,Consumer
+6449,Small Business
+6450,Corporate
+6451,Consumer
+6452,Small Business
+6453,Consumer
+6454,Consumer
+6455,Small Business
+6456,Consumer
+6457,Consumer
+6458,Corporate
+6459,Consumer
+6460,Consumer
+6461,Consumer
+6462,Consumer
+6463,Consumer
+6464,Small Business
+6465,Consumer
+6466,Corporate
+6467,Consumer
+6468,Consumer
+6469,Consumer
+6470,Consumer
+6471,Consumer
+6472,Small Business
+6473,Consumer
+6474,Consumer
+6475,Consumer
+6476,Small Business
+6477,Consumer
+6478,Small Business
+6479,Corporate
+6480,Consumer
+6481,Consumer
+6482,Consumer
+6483,Consumer
+6484,Consumer
+6485,Consumer
+6486,Consumer
+6487,Small Business
+6488,Consumer
+6489,Small Business
+6490,Consumer
+6491,Consumer
+6492,Consumer
+6493,Small Business
+6494,Consumer
+6495,Consumer
+6496,Consumer
+6497,Consumer
+6498,Consumer
+6499,Consumer
+6500,Consumer
+6501,Consumer
+6502,Consumer
+6503,Consumer
+6504,Consumer
+6505,Small Business
+6506,Consumer
+6507,Consumer
+6508,Consumer
+6509,Consumer
+6510,Small Business
+6511,Small Business
+6512,Consumer
+6513,Consumer
+6514,Small Business
+6515,Corporate
+6516,Consumer
+6517,Small Business
+6518,Corporate
+6519,Consumer
+6520,Consumer
+6521,Consumer
+6522,Consumer
+6523,Small Business
+6524,Small Business
+6525,Small Business
+6526,Consumer
+6527,Small Business
+6528,Small Business
+6529,Consumer
+6530,Consumer
+6531,Consumer
+6532,Consumer
+6533,Small Business
+6534,Corporate
+6535,Corporate
+6536,Small Business
+6537,Consumer
+6538,Consumer
+6539,Consumer
+6540,Consumer
+6541,Consumer
+6542,Consumer
+6543,Corporate
+6544,Consumer
+6545,Corporate
+6546,Consumer
+6547,Small Business
+6548,Small Business
+6549,Consumer
+6550,Consumer
+6551,Corporate
+6552,Consumer
+6553,Consumer
+6554,Consumer
+6555,Consumer
+6556,Consumer
+6557,Consumer
+6558,Consumer
+6559,Consumer
+6560,Consumer
+6561,Consumer
+6562,Consumer
+6563,Consumer
+6564,Corporate
+6565,Consumer
+6566,Consumer
+6567,Consumer
+6568,Consumer
+6569,Small Business
+6570,Consumer
+6571,Small Business
+6572,Consumer
+6573,Consumer
+6574,Small Business
+6575,Consumer
+6576,Small Business
+6577,Consumer
+6578,Consumer
+6579,Consumer
+6580,Consumer
+6581,Consumer
+6582,Small Business
+6583,Consumer
+6584,Consumer
+6585,Corporate
+6586,Small Business
+6587,Consumer
+6588,Consumer
+6589,Consumer
+6590,Consumer
+6591,Consumer
+6592,Consumer
+6593,Consumer
+6594,Corporate
+6595,Corporate
+6596,Corporate
+6597,Small Business
+6598,Consumer
+6599,Corporate
+6600,Corporate
+6601,Consumer
+6602,Consumer
+6603,Consumer
+6604,Consumer
+6605,Small Business
+6606,Consumer
+6607,Consumer
+6608,Consumer
+6609,Small Business
+6610,Small Business
+6611,Consumer
+6612,Consumer
+6613,Consumer
+6614,Small Business
+6615,Small Business
+6616,Small Business
+6617,Consumer
+6618,Small Business
+6619,Consumer
+6620,Consumer
+6621,Small Business
+6622,Consumer
+6623,Consumer
+6624,Consumer
+6625,Corporate
+6626,Small Business
+6627,Small Business
+6628,Consumer
+6629,Consumer
+6630,Small Business
+6631,Consumer
+6632,Consumer
+6633,Consumer
+6634,Consumer
+6635,Consumer
+6636,Consumer
+6637,Consumer
+6638,Consumer
+6639,Corporate
+6640,Consumer
+6641,Consumer
+6642,Consumer
+6643,Consumer
+6644,Consumer
+6645,Consumer
+6646,Consumer
+6647,Consumer
+6648,Consumer
+6649,Consumer
+6650,Small Business
+6651,Consumer
+6652,Consumer
+6653,Consumer
+6654,Corporate
+6655,Small Business
+6656,Corporate
+6657,Small Business
+6658,Consumer
+6659,Small Business
+6660,Consumer
+6661,Consumer
+6662,Consumer
+6663,Consumer
+6664,Small Business
+6665,Small Business
+6666,Consumer
+6667,Consumer
+6668,Consumer
+6669,Small Business
+6670,Consumer
+6671,Consumer
+6672,Consumer
+6673,Consumer
+6674,Consumer
+6675,Small Business
+6676,Consumer
+6677,Consumer
+6678,Small Business
+6679,Corporate
+6680,Consumer
+6681,Consumer
+6682,Consumer
+6683,Consumer
+6684,Consumer
+6685,Small Business
+6686,Small Business
+6687,Consumer
+6688,Consumer
+6689,Consumer
+6690,Consumer
+6691,Consumer
+6692,Consumer
+6693,Small Business
+6694,Small Business
+6695,Consumer
+6696,Consumer
+6697,Consumer
+6698,Consumer
+6699,Consumer
+6700,Small Business
+6701,Consumer
+6702,Small Business
+6703,Small Business
+6704,Small Business
+6705,Small Business
+6706,Consumer
+6707,Consumer
+6708,Small Business
+6709,Consumer
+6710,Consumer
+6711,Corporate
+6712,Corporate
+6713,Consumer
+6714,Small Business
+6715,Consumer
+6716,Consumer
+6717,Consumer
+6718,Consumer
+6719,Consumer
+6720,Small Business
+6721,Small Business
+6722,Consumer
+6723,Consumer
+6724,Consumer
+6725,Consumer
+6726,Small Business
+6727,Corporate
+6728,Small Business
+6729,Consumer
+6730,Consumer
+6731,Corporate
+6732,Consumer
+6733,Small Business
+6734,Consumer
+6735,Consumer
+6736,Small Business
+6737,Consumer
+6738,Consumer
+6739,Consumer
+6740,Consumer
+6741,Consumer
+6742,Consumer
+6743,Consumer
+6744,Consumer
+6745,Corporate
+6746,Consumer
+6747,Small Business
+6748,Small Business
+6749,Consumer
+6750,Consumer
+6751,Consumer
+6752,Small Business
+6753,Small Business
+6754,Small Business
+6755,Consumer
+6756,Consumer
+6757,Small Business
+6758,Consumer
+6759,Small Business
+6760,Small Business
+6761,Consumer
+6762,Corporate
+6763,Consumer
+6764,Small Business
+6765,Consumer
+6766,Consumer
+6767,Small Business
+6768,Consumer
+6769,Small Business
+6770,Consumer
+6771,Corporate
+6772,Corporate
+6773,Small Business
+6774,Consumer
+6775,Consumer
+6776,Consumer
+6777,Small Business
+6778,Small Business
+6779,Consumer
+6780,Consumer
+6781,Consumer
+6782,Corporate
+6783,Consumer
+6784,Consumer
+6785,Consumer
+6786,Consumer
+6787,Consumer
+6788,Consumer
+6789,Consumer
+6790,Consumer
+6791,Small Business
+6792,Consumer
+6793,Consumer
+6794,Consumer
+6795,Consumer
+6796,Consumer
+6797,Consumer
+6798,Consumer
+6799,Consumer
+6800,Consumer
+6801,Corporate
+6802,Consumer
+6803,Consumer
+6804,Consumer
+6805,Small Business
+6806,Consumer
+6807,Small Business
+6808,Corporate
+6809,Consumer
+6810,Small Business
+6811,Consumer
+6812,Small Business
+6813,Consumer
+6814,Corporate
+6815,Consumer
+6816,Consumer
+6817,Corporate
+6818,Consumer
+6819,Consumer
+6820,Consumer
+6821,Consumer
+6822,Small Business
+6823,Corporate
+6824,Consumer
+6825,Consumer
+6826,Consumer
+6827,Consumer
+6828,Consumer
+6829,Consumer
+6830,Corporate
+6831,Consumer
+6832,Consumer
+6833,Corporate
+6834,Consumer
+6835,Consumer
+6836,Consumer
+6837,Small Business
+6838,Consumer
+6839,Consumer
+6840,Consumer
+6841,Consumer
+6842,Small Business
+6843,Consumer
+6844,Consumer
+6845,Small Business
+6846,Consumer
+6847,Consumer
+6848,Consumer
+6849,Consumer
+6850,Consumer
+6851,Consumer
+6852,Small Business
+6853,Small Business
+6854,Consumer
+6855,Consumer
+6856,Consumer
+6857,Consumer
+6858,Corporate
+6859,Consumer
+6860,Consumer
+6861,Consumer
+6862,Consumer
+6863,Consumer
+6864,Consumer
+6865,Consumer
+6866,Small Business
+6867,Consumer
+6868,Consumer
+6869,Consumer
+6870,Consumer
+6871,Small Business
+6872,Consumer
+6873,Consumer
+6874,Consumer
+6875,Small Business
+6876,Consumer
+6877,Consumer
+6878,Small Business
+6879,Consumer
+6880,Consumer
+6881,Consumer
+6882,Consumer
+6883,Consumer
+6884,Corporate
+6885,Small Business
+6886,Consumer
+6887,Consumer
+6888,Consumer
+6889,Consumer
+6890,Consumer
+6891,Small Business
+6892,Corporate
+6893,Consumer
+6894,Consumer
+6895,Consumer
+6896,Small Business
+6897,Consumer
+6898,Consumer
+6899,Small Business
+6900,Consumer
+6901,Consumer
+6902,Consumer
+6903,Consumer
+6904,Consumer
+6905,Consumer
+6906,Small Business
+6907,Consumer
+6908,Consumer
+6909,Consumer
+6910,Small Business
+6911,Consumer
+6912,Consumer
+6913,Consumer
+6914,Consumer
+6915,Corporate
+6916,Consumer
+6917,Consumer
+6918,Corporate
+6919,Consumer
+6920,Consumer
+6921,Consumer
+6922,Small Business
+6923,Consumer
+6924,Corporate
+6925,Consumer
+6926,Consumer
+6927,Corporate
+6928,Consumer
+6929,Consumer
+6930,Consumer
+6931,Consumer
+6932,Consumer
+6933,Small Business
+6934,Small Business
+6935,Small Business
+6936,Consumer
+6937,Consumer
+6938,Consumer
+6939,Small Business
+6940,Small Business
+6941,Consumer
+6942,Small Business
+6943,Small Business
+6944,Consumer
+6945,Consumer
+6946,Consumer
+6947,Small Business
+6948,Consumer
+6949,Consumer
+6950,Consumer
+6951,Consumer
+6952,Consumer
+6953,Consumer
+6954,Consumer
+6955,Consumer
+6956,Consumer
+6957,Consumer
+6958,Consumer
+6959,Consumer
+6960,Consumer
+6961,Consumer
+6962,Corporate
+6963,Consumer
+6964,Consumer
+6965,Consumer
+6966,Consumer
+6967,Consumer
+6968,Small Business
+6969,Corporate
+6970,Consumer
+6971,Consumer
+6972,Consumer
+6973,Consumer
+6974,Consumer
+6975,Consumer
+6976,Consumer
+6977,Corporate
+6978,Consumer
+6979,Consumer
+6980,Consumer
+6981,Consumer
+6982,Small Business
+6983,Consumer
+6984,Consumer
+6985,Corporate
+6986,Consumer
+6987,Consumer
+6988,Consumer
+6989,Small Business
+6990,Consumer
+6991,Consumer
+6992,Consumer
+6993,Small Business
+6994,Consumer
+6995,Consumer
+6996,Consumer
+6997,Small Business
+6998,Corporate
+6999,Consumer
+7000,Consumer
+7001,Small Business
+7002,Corporate
+7003,Consumer
+7004,Consumer
+7005,Consumer
+7006,Small Business
+7007,Consumer
+7008,Small Business
+7009,Consumer
+7010,Consumer
+7011,Consumer
+7012,Consumer
+7013,Consumer
+7014,Consumer
+7015,Consumer
+7016,Consumer
+7017,Consumer
+7018,Corporate
+7019,Consumer
+7020,Consumer
+7021,Small Business
+7022,Consumer
+7023,Consumer
+7024,Consumer
+7025,Consumer
+7026,Small Business
+7027,Small Business
+7028,Small Business
+7029,Consumer
+7030,Consumer
+7031,Consumer
+7032,Small Business
+7033,Consumer
+7034,Consumer
+7035,Small Business
+7036,Consumer
+7037,Consumer
+7038,Corporate
+7039,Consumer
+7040,Consumer
+7041,Consumer
+7042,Small Business
+7043,Consumer
+7044,Consumer
+7045,Small Business
+7046,Consumer
+7047,Consumer
+7048,Small Business
+7049,Small Business
+7050,Consumer
+7051,Corporate
+7052,Consumer
+7053,Consumer
+7054,Consumer
+7055,Consumer
+7056,Small Business
+7057,Small Business
+7058,Small Business
+7059,Consumer
+7060,Consumer
+7061,Corporate
+7062,Consumer
+7063,Small Business
+7064,Small Business
+7065,Consumer
+7066,Consumer
+7067,Corporate
+7068,Small Business
+7069,Consumer
+7070,Consumer
+7071,Corporate
+7072,Small Business
+7073,Corporate
+7074,Consumer
+7075,Consumer
+7076,Consumer
+7077,Consumer
+7078,Small Business
+7079,Consumer
+7080,Consumer
+7081,Consumer
+7082,Consumer
+7083,Corporate
+7084,Small Business
+7085,Corporate
+7086,Consumer
+7087,Consumer
+7088,Small Business
+7089,Consumer
+7090,Consumer
+7091,Consumer
+7092,Consumer
+7093,Small Business
+7094,Consumer
+7095,Consumer
+7096,Consumer
+7097,Consumer
+7098,Consumer
+7099,Consumer
+7100,Consumer
+7101,Consumer
+7102,Small Business
+7103,Small Business
+7104,Consumer
+7105,Consumer
+7106,Consumer
+7107,Consumer
+7108,Small Business
+7109,Consumer
+7110,Small Business
+7111,Consumer
+7112,Consumer
+7113,Consumer
+7114,Small Business
+7115,Small Business
+7116,Consumer
+7117,Consumer
+7118,Consumer
+7119,Consumer
+7120,Consumer
+7121,Consumer
+7122,Consumer
+7123,Consumer
+7124,Corporate
+7125,Consumer
+7126,Consumer
+7127,Consumer
+7128,Consumer
+7129,Corporate
+7130,Consumer
+7131,Consumer
+7132,Consumer
+7133,Consumer
+7134,Consumer
+7135,Consumer
+7136,Consumer
+7137,Consumer
+7138,Consumer
+7139,Consumer
+7140,Consumer
+7141,Small Business
+7142,Consumer
+7143,Consumer
+7144,Consumer
+7145,Consumer
+7146,Consumer
+7147,Consumer
+7148,Consumer
+7149,Consumer
+7150,Consumer
+7151,Consumer
+7152,Small Business
+7153,Consumer
+7154,Consumer
+7155,Consumer
+7156,Small Business
+7157,Consumer
+7158,Consumer
+7159,Consumer
+7160,Small Business
+7161,Consumer
+7162,Corporate
+7163,Small Business
+7164,Consumer
+7165,Small Business
+7166,Consumer
+7167,Consumer
+7168,Corporate
+7169,Consumer
+7170,Small Business
+7171,Consumer
+7172,Consumer
+7173,Consumer
+7174,Small Business
+7175,Consumer
+7176,Consumer
+7177,Consumer
+7178,Small Business
+7179,Corporate
+7180,Consumer
+7181,Consumer
+7182,Consumer
+7183,Consumer
+7184,Corporate
+7185,Consumer
+7186,Corporate
+7187,Small Business
+7188,Small Business
+7189,Consumer
+7190,Small Business
+7191,Small Business
+7192,Consumer
+7193,Consumer
+7194,Consumer
+7195,Small Business
+7196,Small Business
+7197,Corporate
+7198,Consumer
+7199,Consumer
+7200,Small Business
+7201,Corporate
+7202,Consumer
+7203,Consumer
+7204,Consumer
+7205,Consumer
+7206,Consumer
+7207,Corporate
+7208,Small Business
+7209,Consumer
+7210,Consumer
+7211,Small Business
+7212,Consumer
+7213,Consumer
+7214,Small Business
+7215,Consumer
+7216,Corporate
+7217,Corporate
+7218,Consumer
+7219,Small Business
+7220,Consumer
+7221,Consumer
+7222,Consumer
+7223,Consumer
+7224,Consumer
+7225,Consumer
+7226,Consumer
+7227,Small Business
+7228,Consumer
+7229,Small Business
+7230,Consumer
+7231,Consumer
+7232,Small Business
+7233,Small Business
+7234,Consumer
+7235,Corporate
+7236,Consumer
+7237,Consumer
+7238,Consumer
+7239,Small Business
+7240,Consumer
+7241,Consumer
+7242,Consumer
+7243,Corporate
+7244,Consumer
+7245,Consumer
+7246,Small Business
+7247,Consumer
+7248,Consumer
+7249,Consumer
+7250,Small Business
+7251,Consumer
+7252,Consumer
+7253,Small Business
+7254,Consumer
+7255,Consumer
+7256,Corporate
+7257,Small Business
+7258,Consumer
+7259,Consumer
+7260,Consumer
+7261,Consumer
+7262,Consumer
+7263,Consumer
+7264,Consumer
+7265,Corporate
+7266,Consumer
+7267,Corporate
+7268,Small Business
+7269,Consumer
+7270,Consumer
+7271,Consumer
+7272,Small Business
+7273,Consumer
+7274,Consumer
+7275,Small Business
+7276,Consumer
+7277,Consumer
+7278,Consumer
+7279,Consumer
+7280,Consumer
+7281,Consumer
+7282,Consumer
+7283,Small Business
+7284,Consumer
+7285,Consumer
+7286,Small Business
+7287,Corporate
+7288,Consumer
+7289,Consumer
+7290,Consumer
+7291,Corporate
+7292,Corporate
+7293,Consumer
+7294,Small Business
+7295,Small Business
+7296,Consumer
+7297,Consumer
+7298,Consumer
+7299,Small Business
+7300,Consumer
+7301,Small Business
+7302,Consumer
+7303,Small Business
+7304,Consumer
+7305,Small Business
+7306,Consumer
+7307,Small Business
+7308,Consumer
+7309,Consumer
+7310,Consumer
+7311,Consumer
+7312,Small Business
+7313,Consumer
+7314,Consumer
+7315,Consumer
+7316,Consumer
+7317,Corporate
+7318,Small Business
+7319,Consumer
+7320,Consumer
+7321,Consumer
+7322,Consumer
+7323,Consumer
+7324,Small Business
+7325,Consumer
+7326,Consumer
+7327,Consumer
+7328,Consumer
+7329,Consumer
+7330,Consumer
+7331,Small Business
+7332,Small Business
+7333,Small Business
+7334,Consumer
+7335,Corporate
+7336,Small Business
+7337,Small Business
+7338,Consumer
+7339,Small Business
+7340,Consumer
+7341,Small Business
+7342,Small Business
+7343,Consumer
+7344,Consumer
+7345,Consumer
+7346,Small Business
+7347,Consumer
+7348,Consumer
+7349,Consumer
+7350,Consumer
+7351,Consumer
+7352,Corporate
+7353,Consumer
+7354,Small Business
+7355,Consumer
+7356,Consumer
+7357,Consumer
+7358,Small Business
+7359,Corporate
+7360,Corporate
+7361,Consumer
+7362,Small Business
+7363,Consumer
+7364,Consumer
+7365,Consumer
+7366,Consumer
+7367,Consumer
+7368,Consumer
+7369,Corporate
+7370,Consumer
+7371,Consumer
+7372,Small Business
+7373,Consumer
+7374,Small Business
+7375,Small Business
+7376,Small Business
+7377,Consumer
+7378,Consumer
+7379,Consumer
+7380,Consumer
+7381,Consumer
+7382,Consumer
+7383,Small Business
+7384,Consumer
+7385,Consumer
+7386,Consumer
+7387,Small Business
+7388,Small Business
+7389,Consumer
+7390,Consumer
+7391,Consumer
+7392,Small Business
+7393,Consumer
+7394,Small Business
+7395,Consumer
+7396,Consumer
+7397,Corporate
+7398,Consumer
+7399,Consumer
+7400,Small Business
+7401,Consumer
+7402,Consumer
+7403,Small Business
+7404,Corporate
+7405,Consumer
+7406,Consumer
+7407,Consumer
+7408,Consumer
+7409,Consumer
+7410,Consumer
+7411,Consumer
+7412,Corporate
+7413,Consumer
+7414,Small Business
+7415,Small Business
+7416,Consumer
+7417,Consumer
+7418,Consumer
+7419,Small Business
+7420,Small Business
+7421,Small Business
+7422,Small Business
+7423,Consumer
+7424,Consumer
+7425,Consumer
+7426,Consumer
+7427,Consumer
+7428,Small Business
+7429,Corporate
+7430,Consumer
+7431,Consumer
+7432,Small Business
+7433,Small Business
+7434,Small Business
+7435,Small Business
+7436,Small Business
+7437,Corporate
+7438,Small Business
+7439,Consumer
+7440,Consumer
+7441,Consumer
+7442,Consumer
+7443,Consumer
+7444,Consumer
+7445,Consumer
+7446,Consumer
+7447,Consumer
+7448,Consumer
+7449,Consumer
+7450,Consumer
+7451,Consumer
+7452,Small Business
+7453,Consumer
+7454,Corporate
+7455,Consumer
+7456,Consumer
+7457,Small Business
+7458,Consumer
+7459,Consumer
+7460,Consumer
+7461,Consumer
+7462,Consumer
+7463,Consumer
+7464,Consumer
+7465,Consumer
+7466,Small Business
+7467,Consumer
+7468,Consumer
+7469,Consumer
+7470,Consumer
+7471,Consumer
+7472,Consumer
+7473,Consumer
+7474,Consumer
+7475,Consumer
+7476,Consumer
+7477,Consumer
+7478,Small Business
+7479,Consumer
+7480,Consumer
+7481,Consumer
+7482,Consumer
+7483,Small Business
+7484,Consumer
+7485,Consumer
+7486,Small Business
+7487,Corporate
+7488,Small Business
+7489,Corporate
+7490,Consumer
+7491,Consumer
+7492,Small Business
+7493,Small Business
+7494,Consumer
+7495,Small Business
+7496,Consumer
+7497,Consumer
+7498,Corporate
+7499,Small Business
+7500,Consumer
+7501,Consumer
+7502,Consumer
+7503,Small Business
+7504,Corporate
+7505,Consumer
+7506,Small Business
+7507,Small Business
+7508,Corporate
+7509,Consumer
+7510,Small Business
+7511,Small Business
+7512,Small Business
+7513,Small Business
+7514,Consumer
+7515,Consumer
+7516,Corporate
+7517,Small Business
+7518,Consumer
+7519,Small Business
+7520,Consumer
+7521,Small Business
+7522,Consumer
+7523,Corporate
+7524,Consumer
+7525,Consumer
+7526,Small Business
+7527,Consumer
+7528,Small Business
+7529,Corporate
+7530,Consumer
+7531,Consumer
+7532,Consumer
+7533,Consumer
+7534,Consumer
+7535,Consumer
+7536,Small Business
+7537,Consumer
+7538,Consumer
+7539,Small Business
+7540,Corporate
+7541,Consumer
+7542,Small Business
+7543,Corporate
+7544,Small Business
+7545,Consumer
+7546,Small Business
+7547,Corporate
+7548,Consumer
+7549,Small Business
+7550,Small Business
+7551,Consumer
+7552,Corporate
+7553,Small Business
+7554,Consumer
+7555,Consumer
+7556,Consumer
+7557,Consumer
+7558,Consumer
+7559,Consumer
+7560,Small Business
+7561,Consumer
+7562,Consumer
+7563,Small Business
+7564,Consumer
+7565,Corporate
+7566,Consumer
+7567,Consumer
+7568,Consumer
+7569,Consumer
+7570,Corporate
+7571,Consumer
+7572,Consumer
+7573,Consumer
+7574,Consumer
+7575,Consumer
+7576,Consumer
+7577,Consumer
+7578,Corporate
+7579,Consumer
+7580,Corporate
+7581,Small Business
+7582,Consumer
+7583,Small Business
+7584,Consumer
+7585,Consumer
+7586,Small Business
+7587,Consumer
+7588,Consumer
+7589,Consumer
+7590,Consumer
+7591,Corporate
+7592,Consumer
+7593,Consumer
+7594,Consumer
+7595,Consumer
+7596,Consumer
+7597,Small Business
+7598,Consumer
+7599,Consumer
+7600,Consumer
+7601,Consumer
+7602,Consumer
+7603,Consumer
+7604,Small Business
+7605,Consumer
+7606,Corporate
+7607,Consumer
+7608,Consumer
+7609,Consumer
+7610,Small Business
+7611,Small Business
+7612,Consumer
+7613,Consumer
+7614,Consumer
+7615,Consumer
+7616,Small Business
+7617,Corporate
+7618,Consumer
+7619,Consumer
+7620,Consumer
+7621,Consumer
+7622,Consumer
+7623,Consumer
+7624,Consumer
+7625,Consumer
+7626,Consumer
+7627,Consumer
+7628,Consumer
+7629,Consumer
+7630,Consumer
+7631,Consumer
+7632,Consumer
+7633,Consumer
+7634,Consumer
+7635,Small Business
+7636,Consumer
+7637,Small Business
+7638,Consumer
+7639,Consumer
+7640,Corporate
+7641,Consumer
+7642,Corporate
+7643,Consumer
+7644,Corporate
+7645,Small Business
+7646,Small Business
+7647,Small Business
+7648,Consumer
+7649,Consumer
+7650,Consumer
+7651,Corporate
+7652,Consumer
+7653,Small Business
+7654,Consumer
+7655,Corporate
+7656,Consumer
+7657,Consumer
+7658,Consumer
+7659,Consumer
+7660,Consumer
+7661,Small Business
+7662,Consumer
+7663,Consumer
+7664,Consumer
+7665,Consumer
+7666,Consumer
+7667,Consumer
+7668,Consumer
+7669,Small Business
+7670,Consumer
+7671,Consumer
+7672,Small Business
+7673,Small Business
+7674,Corporate
+7675,Small Business
+7676,Consumer
+7677,Small Business
+7678,Small Business
+7679,Consumer
+7680,Small Business
+7681,Small Business
+7682,Consumer
+7683,Corporate
+7684,Consumer
+7685,Consumer
+7686,Small Business
+7687,Small Business
+7688,Consumer
+7689,Consumer
+7690,Consumer
+7691,Consumer
+7692,Consumer
+7693,Consumer
+7694,Consumer
+7695,Consumer
+7696,Consumer
+7697,Consumer
+7698,Consumer
+7699,Consumer
+7700,Consumer
+7701,Consumer
+7702,Consumer
+7703,Consumer
+7704,Consumer
+7705,Small Business
+7706,Consumer
+7707,Consumer
+7708,Small Business
+7709,Corporate
+7710,Consumer
+7711,Small Business
+7712,Consumer
+7713,Consumer
+7714,Consumer
+7715,Consumer
+7716,Corporate
+7717,Consumer
+7718,Consumer
+7719,Consumer
+7720,Consumer
+7721,Consumer
+7722,Consumer
+7723,Consumer
+7724,Consumer
+7725,Consumer
+7726,Consumer
+7727,Corporate
+7728,Consumer
+7729,Consumer
+7730,Consumer
+7731,Consumer
+7732,Consumer
+7733,Small Business
+7734,Corporate
+7735,Small Business
+7736,Consumer
+7737,Consumer
+7738,Consumer
+7739,Small Business
+7740,Consumer
+7741,Consumer
+7742,Consumer
+7743,Consumer
+7744,Small Business
+7745,Corporate
+7746,Consumer
+7747,Consumer
+7748,Consumer
+7749,Small Business
+7750,Consumer
+7751,Consumer
+7752,Small Business
+7753,Consumer
+7754,Consumer
+7755,Consumer
+7756,Consumer
+7757,Corporate
+7758,Consumer
+7759,Consumer
+7760,Consumer
+7761,Small Business
+7762,Consumer
+7763,Corporate
+7764,Consumer
+7765,Consumer
+7766,Small Business
+7767,Small Business
+7768,Consumer
+7769,Consumer
+7770,Small Business
+7771,Consumer
+7772,Consumer
+7773,Consumer
+7774,Small Business
+7775,Consumer
+7776,Consumer
+7777,Consumer
+7778,Consumer
+7779,Small Business
+7780,Consumer
+7781,Consumer
+7782,Consumer
+7783,Small Business
+7784,Consumer
+7785,Consumer
+7786,Consumer
+7787,Corporate
+7788,Consumer
+7789,Small Business
+7790,Consumer
+7791,Small Business
+7792,Consumer
+7793,Small Business
+7794,Consumer
+7795,Consumer
+7796,Consumer
+7797,Consumer
+7798,Consumer
+7799,Consumer
+7800,Consumer
+7801,Consumer
+7802,Small Business
+7803,Consumer
+7804,Small Business
+7805,Consumer
+7806,Consumer
+7807,Small Business
+7808,Consumer
+7809,Consumer
+7810,Corporate
+7811,Consumer
+7812,Consumer
+7813,Small Business
+7814,Corporate
+7815,Small Business
+7816,Consumer
+7817,Small Business
+7818,Consumer
+7819,Small Business
+7820,Consumer
+7821,Consumer
+7822,Consumer
+7823,Corporate
+7824,Small Business
+7825,Consumer
+7826,Consumer
+7827,Consumer
+7828,Consumer
+7829,Consumer
+7830,Small Business
+7831,Consumer
+7832,Consumer
+7833,Small Business
+7834,Small Business
+7835,Small Business
+7836,Consumer
+7837,Small Business
+7838,Consumer
+7839,Consumer
+7840,Consumer
+7841,Small Business
+7842,Consumer
+7843,Consumer
+7844,Corporate
+7845,Consumer
+7846,Consumer
+7847,Consumer
+7848,Consumer
+7849,Small Business
+7850,Consumer
+7851,Consumer
+7852,Corporate
+7853,Consumer
+7854,Corporate
+7855,Corporate
+7856,Consumer
+7857,Consumer
+7858,Consumer
+7859,Small Business
+7860,Consumer
+7861,Small Business
+7862,Small Business
+7863,Consumer
+7864,Consumer
+7865,Small Business
+7866,Small Business
+7867,Consumer
+7868,Consumer
+7869,Small Business
+7870,Consumer
+7871,Consumer
+7872,Consumer
+7873,Consumer
+7874,Consumer
+7875,Small Business
+7876,Consumer
+7877,Consumer
+7878,Small Business
+7879,Consumer
+7880,Small Business
+7881,Consumer
+7882,Consumer
+7883,Consumer
+7884,Consumer
+7885,Corporate
+7886,Consumer
+7887,Consumer
+7888,Small Business
+7889,Corporate
+7890,Corporate
+7891,Consumer
+7892,Corporate
+7893,Consumer
+7894,Consumer
+7895,Consumer
+7896,Consumer
+7897,Small Business
+7898,Consumer
+7899,Consumer
+7900,Small Business
+7901,Small Business
+7902,Corporate
+7903,Small Business
+7904,Consumer
+7905,Consumer
+7906,Consumer
+7907,Consumer
+7908,Consumer
+7909,Consumer
+7910,Small Business
+7911,Consumer
+7912,Consumer
+7913,Small Business
+7914,Small Business
+7915,Corporate
+7916,Consumer
+7917,Consumer
+7918,Consumer
+7919,Small Business
+7920,Consumer
+7921,Consumer
+7922,Small Business
+7923,Consumer
+7924,Small Business
+7925,Small Business
+7926,Consumer
+7927,Consumer
+7928,Consumer
+7929,Consumer
+7930,Consumer
+7931,Small Business
+7932,Small Business
+7933,Small Business
+7934,Small Business
+7935,Consumer
+7936,Corporate
+7937,Corporate
+7938,Small Business
+7939,Consumer
+7940,Consumer
+7941,Consumer
+7942,Consumer
+7943,Small Business
+7944,Consumer
+7945,Consumer
+7946,Consumer
+7947,Corporate
+7948,Small Business
+7949,Consumer
+7950,Consumer
+7951,Consumer
+7952,Corporate
+7953,Consumer
+7954,Small Business
+7955,Consumer
+7956,Consumer
+7957,Small Business
+7958,Consumer
+7959,Consumer
+7960,Consumer
+7961,Consumer
+7962,Consumer
+7963,Consumer
+7964,Consumer
+7965,Corporate
+7966,Small Business
+7967,Corporate
+7968,Small Business
+7969,Consumer
+7970,Consumer
+7971,Small Business
+7972,Small Business
+7973,Consumer
+7974,Small Business
+7975,Small Business
+7976,Consumer
+7977,Corporate
+7978,Consumer
+7979,Consumer
+7980,Small Business
+7981,Consumer
+7982,Corporate
+7983,Consumer
+7984,Corporate
+7985,Corporate
+7986,Consumer
+7987,Consumer
+7988,Consumer
+7989,Consumer
+7990,Small Business
+7991,Consumer
+7992,Consumer
+7993,Consumer
+7994,Consumer
+7995,Small Business
+7996,Consumer
+7997,Consumer
+7998,Consumer
+7999,Consumer
+8000,Corporate

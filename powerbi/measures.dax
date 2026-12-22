@@ -1,0 +1,167 @@
+// Finance
+Gross Sales = SUM(fact_sales[gross_sales])
+
+// Finance
+Discounts = SUM(fact_sales[discount_amount])
+
+// Finance
+Refunds = SUM(fact_sales[refund_amount])
+
+// Finance
+Net Revenue = SUM(fact_sales[net_sales])
+
+// Finance
+COGS = SUM(fact_sales[cogs])
+
+// Finance
+Gross Profit = [Net Revenue] - [COGS]
+
+// Finance
+Revenue Budget = IF(NOT [Invalid Finance Grain], SUM(fact_finance[revenue_budget]))
+
+// Finance
+Operating Expenses = IF(NOT [Invalid Finance Grain], SUM(fact_finance[opex]))
+
+// Finance
+Operating Profit = IF(NOT [Invalid Finance Grain], [Gross Profit] - [Operating Expenses])
+
+// Finance
+Profit Budget = IF(NOT [Invalid Finance Grain], SUM(fact_finance[profit_budget]))
+
+// Finance
+Revenue Variance = IF(NOT ISBLANK([Revenue Budget]), [Net Revenue] - [Revenue Budget])
+
+// Finance
+Profit Variance = IF(NOT ISBLANK([Profit Budget]), [Operating Profit] - [Profit Budget])
+
+// Finance
+Average Order Value = DIVIDE([Net Revenue], [Orders])
+
+// Diagnostics
+Invalid Finance Grain = ISCROSSFILTERED(dim_product) || ISCROSSFILTERED(dim_customer) || ISFILTERED(dim_date[date])
+
+// Finance
+Gross Margin % = DIVIDE([Gross Profit], [Net Revenue])
+
+// Finance
+Operating Margin % = DIVIDE([Operating Profit], [Net Revenue])
+
+// Finance
+Discount Rate % = DIVIDE([Discounts], [Gross Sales])
+
+// Finance
+Refund Rate % = DIVIDE([Refunds], [Gross Sales] - [Discounts])
+
+// Finance
+Revenue Variance % = DIVIDE([Revenue Variance], [Revenue Budget])
+
+// Finance
+Budget Attainment % = DIVIDE([Net Revenue], [Revenue Budget])
+
+// Finance
+Profit Variance % = DIVIDE([Profit Variance], [Profit Budget])
+
+// Sales
+Orders = COUNTROWS(fact_sales)
+
+// Sales
+Units Sold = SUM(fact_sales[quantity])
+
+// Sales
+Returned Units = SUM(fact_sales[returned_units])
+
+// Sales
+Net Units = [Units Sold] - [Returned Units]
+
+// Sales
+Active Customers = DISTINCTCOUNT(fact_sales[customer_id])
+
+// Sales
+Repeat Customers = COUNTROWS(FILTER(VALUES(fact_sales[customer_id]), CALCULATE([Orders]) > 1))
+
+// Sales
+Active Branches = DISTINCTCOUNT(fact_sales[branch_id])
+
+// Sales
+Active Products = DISTINCTCOUNT(fact_sales[product_id])
+
+// Sales
+Repeat Customer % = DIVIDE([Repeat Customers], [Active Customers])
+
+// Sales
+Return Unit Rate % = DIVIDE([Returned Units], [Units Sold])
+
+// Customer
+Revenue per Customer = DIVIDE([Net Revenue], [Active Customers])
+
+// Customer
+Gross Profit per Customer = DIVIDE([Gross Profit], [Active Customers])
+
+// Customer
+Orders per Customer = DIVIDE([Orders], [Active Customers])
+
+// Time
+Revenue PY = CALCULATE([Net Revenue], DATEADD(dim_date[date], -1, YEAR))
+
+// Time
+Revenue PM = CALCULATE([Net Revenue], DATEADD(dim_date[date], -1, MONTH))
+
+// Time
+Gross Profit PY = CALCULATE([Gross Profit], DATEADD(dim_date[date], -1, YEAR))
+
+// Time
+Orders PY = CALCULATE([Orders], DATEADD(dim_date[date], -1, YEAR))
+
+// Time
+Revenue YoY % = DIVIDE([Net Revenue] - [Revenue PY], [Revenue PY])
+
+// Time
+Revenue MoM % = DIVIDE([Net Revenue] - [Revenue PM], [Revenue PM])
+
+// Time
+Gross Profit YoY % = DIVIDE([Gross Profit] - [Gross Profit PY], [Gross Profit PY])
+
+// Time
+Orders YoY % = DIVIDE([Orders] - [Orders PY], [Orders PY])
+
+// Time
+Revenue YTD = TOTALYTD([Net Revenue], dim_date[date])
+
+// Time
+Gross Profit YTD = TOTALYTD([Gross Profit], dim_date[date])
+
+// Inventory
+Latest Stock Date = MAX(fact_inventory[date])
+
+// Inventory
+Ending Stock Units = IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = MAX(fact_inventory[date]) RETURN CALCULATE(SUM(fact_inventory[ending_units]), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))
+
+// Inventory
+Ending Stock Value = IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = MAX(fact_inventory[date]) RETURN CALCULATE(SUM(fact_inventory[ending_value]), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))
+
+// Inventory
+Opening Stock Value = IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = MIN(fact_inventory[date]) RETURN CALCULATE(SUM(fact_inventory[opening_value]), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))
+
+// Inventory
+Low Stock Positions = IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = [Latest Stock Date] RETURN CALCULATE(COUNTROWS(FILTER(fact_inventory, fact_inventory[ending_units] <= fact_inventory[reorder_point])), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))
+
+// Inventory
+Zero Stock Positions = IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = [Latest Stock Date] RETURN CALCULATE(COUNTROWS(FILTER(fact_inventory, fact_inventory[ending_units] = 0)), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))
+
+// Inventory
+Average Inventory Value = IF(NOT ISBLANK([Ending Stock Value]), DIVIDE([Opening Stock Value] + [Ending Stock Value], 2))
+
+// Inventory
+Inventory Turnover = DIVIDE([COGS], [Average Inventory Value])
+
+// Inventory
+Inventory Days = DIVIDE(COUNTROWS(VALUES(dim_date[date])), [Inventory Turnover])
+
+// Scenario
+Trailing 3M Revenue Baseline = VAR LastMonth = MAX(dim_date[month_start]) VAR RangeStart = EDATE(LastMonth, -2) VAR Period = FILTER(ALL(dim_date), dim_date[date] >= RangeStart && dim_date[date] <= EOMONTH(LastMonth, 0)) RETURN IF(COUNTROWS(SUMMARIZE(Period, dim_date[month_start])) = 3, DIVIDE(CALCULATE([Net Revenue], Period), 3))
+
+// Scenario
+Scenario Revenue = [Trailing 3M Revenue Baseline] * (1 + SELECTEDVALUE(scenario[change], 0))
+
+// Scenario
+Scenario Revenue Delta = [Scenario Revenue] - [Trailing 3M Revenue Baseline]

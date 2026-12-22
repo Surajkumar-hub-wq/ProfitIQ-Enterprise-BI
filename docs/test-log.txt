@@ -1,0 +1,10 @@
+test_corrupt_net (test_validation.TestQuality.test_corrupt_net) ... ok
+test_duplicate (test_validation.TestQuality.test_duplicate) ... ok
+test_orphan (test_validation.TestQuality.test_orphan) ... ok
+test_stock (test_validation.TestQuality.test_stock) ... ok
+test_valid (test_validation.TestQuality.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.427s
+
+OK

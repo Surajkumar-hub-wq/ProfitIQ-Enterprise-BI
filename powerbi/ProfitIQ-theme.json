@@ -1,0 +1,14 @@
+{
+  "name": "ProfitIQ | Teal & Ink",
+  "dataColors": [
+    "#087F8C",
+    "#2B59C3",
+    "#F59E0B",
+    "#DA4167",
+    "#6B7280",
+    "#21A179"
+  ],
+  "background": "#F5F7FA",
+  "foreground": "#182B49",
+  "tableAccent": "#087F8C"
+}

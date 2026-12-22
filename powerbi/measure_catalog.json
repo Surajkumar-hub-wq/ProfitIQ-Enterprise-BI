@@ -1,0 +1,338 @@
+[
+  {
+    "name": "Gross Sales",
+    "expression": "SUM(fact_sales[gross_sales])",
+    "folder": "Finance",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Discounts",
+    "expression": "SUM(fact_sales[discount_amount])",
+    "folder": "Finance",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Refunds",
+    "expression": "SUM(fact_sales[refund_amount])",
+    "folder": "Finance",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Net Revenue",
+    "expression": "SUM(fact_sales[net_sales])",
+    "folder": "Finance",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "COGS",
+    "expression": "SUM(fact_sales[cogs])",
+    "folder": "Finance",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Gross Profit",
+    "expression": "[Net Revenue] - [COGS]",
+    "folder": "Finance",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Revenue Budget",
+    "expression": "IF(NOT [Invalid Finance Grain], SUM(fact_finance[revenue_budget]))",
+    "folder": "Finance",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Operating Expenses",
+    "expression": "IF(NOT [Invalid Finance Grain], SUM(fact_finance[opex]))",
+    "folder": "Finance",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Operating Profit",
+    "expression": "IF(NOT [Invalid Finance Grain], [Gross Profit] - [Operating Expenses])",
+    "folder": "Finance",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Profit Budget",
+    "expression": "IF(NOT [Invalid Finance Grain], SUM(fact_finance[profit_budget]))",
+    "folder": "Finance",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Revenue Variance",
+    "expression": "IF(NOT ISBLANK([Revenue Budget]), [Net Revenue] - [Revenue Budget])",
+    "folder": "Finance",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Profit Variance",
+    "expression": "IF(NOT ISBLANK([Profit Budget]), [Operating Profit] - [Profit Budget])",
+    "folder": "Finance",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Average Order Value",
+    "expression": "DIVIDE([Net Revenue], [Orders])",
+    "folder": "Finance",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Invalid Finance Grain",
+    "expression": "ISCROSSFILTERED(dim_product) || ISCROSSFILTERED(dim_customer) || ISFILTERED(dim_date[date])",
+    "folder": "Diagnostics",
+    "format": "General"
+  },
+  {
+    "name": "Gross Margin %",
+    "expression": "DIVIDE([Gross Profit], [Net Revenue])",
+    "folder": "Finance",
+    "format": "0.0%"
+  },
+  {
+    "name": "Operating Margin %",
+    "expression": "DIVIDE([Operating Profit], [Net Revenue])",
+    "folder": "Finance",
+    "format": "0.0%"
+  },
+  {
+    "name": "Discount Rate %",
+    "expression": "DIVIDE([Discounts], [Gross Sales])",
+    "folder": "Finance",
+    "format": "0.0%"
+  },
+  {
+    "name": "Refund Rate %",
+    "expression": "DIVIDE([Refunds], [Gross Sales] - [Discounts])",
+    "folder": "Finance",
+    "format": "0.0%"
+  },
+  {
+    "name": "Revenue Variance %",
+    "expression": "DIVIDE([Revenue Variance], [Revenue Budget])",
+    "folder": "Finance",
+    "format": "0.0%"
+  },
+  {
+    "name": "Budget Attainment %",
+    "expression": "DIVIDE([Net Revenue], [Revenue Budget])",
+    "folder": "Finance",
+    "format": "0.0%"
+  },
+  {
+    "name": "Profit Variance %",
+    "expression": "DIVIDE([Profit Variance], [Profit Budget])",
+    "folder": "Finance",
+    "format": "0.0%"
+  },
+  {
+    "name": "Orders",
+    "expression": "COUNTROWS(fact_sales)",
+    "folder": "Sales",
+    "format": "#,##0"
+  },
+  {
+    "name": "Units Sold",
+    "expression": "SUM(fact_sales[quantity])",
+    "folder": "Sales",
+    "format": "#,##0"
+  },
+  {
+    "name": "Returned Units",
+    "expression": "SUM(fact_sales[returned_units])",
+    "folder": "Sales",
+    "format": "#,##0"
+  },
+  {
+    "name": "Net Units",
+    "expression": "[Units Sold] - [Returned Units]",
+    "folder": "Sales",
+    "format": "#,##0"
+  },
+  {
+    "name": "Active Customers",
+    "expression": "DISTINCTCOUNT(fact_sales[customer_id])",
+    "folder": "Sales",
+    "format": "#,##0"
+  },
+  {
+    "name": "Repeat Customers",
+    "expression": "COUNTROWS(FILTER(VALUES(fact_sales[customer_id]), CALCULATE([Orders]) > 1))",
+    "folder": "Sales",
+    "format": "#,##0"
+  },
+  {
+    "name": "Active Branches",
+    "expression": "DISTINCTCOUNT(fact_sales[branch_id])",
+    "folder": "Sales",
+    "format": "#,##0"
+  },
+  {
+    "name": "Active Products",
+    "expression": "DISTINCTCOUNT(fact_sales[product_id])",
+    "folder": "Sales",
+    "format": "#,##0"
+  },
+  {
+    "name": "Repeat Customer %",
+    "expression": "DIVIDE([Repeat Customers], [Active Customers])",
+    "folder": "Sales",
+    "format": "0.0%"
+  },
+  {
+    "name": "Return Unit Rate %",
+    "expression": "DIVIDE([Returned Units], [Units Sold])",
+    "folder": "Sales",
+    "format": "0.0%"
+  },
+  {
+    "name": "Revenue per Customer",
+    "expression": "DIVIDE([Net Revenue], [Active Customers])",
+    "folder": "Customer",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Gross Profit per Customer",
+    "expression": "DIVIDE([Gross Profit], [Active Customers])",
+    "folder": "Customer",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Orders per Customer",
+    "expression": "DIVIDE([Orders], [Active Customers])",
+    "folder": "Customer",
+    "format": "#,##0.00"
+  },
+  {
+    "name": "Revenue PY",
+    "expression": "CALCULATE([Net Revenue], DATEADD(dim_date[date], -1, YEAR))",
+    "folder": "Time",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Revenue PM",
+    "expression": "CALCULATE([Net Revenue], DATEADD(dim_date[date], -1, MONTH))",
+    "folder": "Time",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Gross Profit PY",
+    "expression": "CALCULATE([Gross Profit], DATEADD(dim_date[date], -1, YEAR))",
+    "folder": "Time",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Orders PY",
+    "expression": "CALCULATE([Orders], DATEADD(dim_date[date], -1, YEAR))",
+    "folder": "Time",
+    "format": "#,##0"
+  },
+  {
+    "name": "Revenue YoY %",
+    "expression": "DIVIDE([Net Revenue] - [Revenue PY], [Revenue PY])",
+    "folder": "Time",
+    "format": "0.0%"
+  },
+  {
+    "name": "Revenue MoM %",
+    "expression": "DIVIDE([Net Revenue] - [Revenue PM], [Revenue PM])",
+    "folder": "Time",
+    "format": "0.0%"
+  },
+  {
+    "name": "Gross Profit YoY %",
+    "expression": "DIVIDE([Gross Profit] - [Gross Profit PY], [Gross Profit PY])",
+    "folder": "Time",
+    "format": "0.0%"
+  },
+  {
+    "name": "Orders YoY %",
+    "expression": "DIVIDE([Orders] - [Orders PY], [Orders PY])",
+    "folder": "Time",
+    "format": "0.0%"
+  },
+  {
+    "name": "Revenue YTD",
+    "expression": "TOTALYTD([Net Revenue], dim_date[date])",
+    "folder": "Time",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Gross Profit YTD",
+    "expression": "TOTALYTD([Gross Profit], dim_date[date])",
+    "folder": "Time",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Latest Stock Date",
+    "expression": "MAX(fact_inventory[date])",
+    "folder": "Inventory",
+    "format": "yyyy-mm-dd"
+  },
+  {
+    "name": "Ending Stock Units",
+    "expression": "IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = MAX(fact_inventory[date]) RETURN CALCULATE(SUM(fact_inventory[ending_units]), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))",
+    "folder": "Inventory",
+    "format": "#,##0"
+  },
+  {
+    "name": "Ending Stock Value",
+    "expression": "IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = MAX(fact_inventory[date]) RETURN CALCULATE(SUM(fact_inventory[ending_value]), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))",
+    "folder": "Inventory",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Opening Stock Value",
+    "expression": "IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = MIN(fact_inventory[date]) RETURN CALCULATE(SUM(fact_inventory[opening_value]), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))",
+    "folder": "Inventory",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Low Stock Positions",
+    "expression": "IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = [Latest Stock Date] RETURN CALCULATE(COUNTROWS(FILTER(fact_inventory, fact_inventory[ending_units] <= fact_inventory[reorder_point])), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))",
+    "folder": "Inventory",
+    "format": "#,##0"
+  },
+  {
+    "name": "Zero Stock Positions",
+    "expression": "IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = [Latest Stock Date] RETURN CALCULATE(COUNTROWS(FILTER(fact_inventory, fact_inventory[ending_units] = 0)), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))",
+    "folder": "Inventory",
+    "format": "#,##0"
+  },
+  {
+    "name": "Average Inventory Value",
+    "expression": "IF(NOT ISBLANK([Ending Stock Value]), DIVIDE([Opening Stock Value] + [Ending Stock Value], 2))",
+    "folder": "Inventory",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Inventory Turnover",
+    "expression": "DIVIDE([COGS], [Average Inventory Value])",
+    "folder": "Inventory",
+    "format": "0.00"
+  },
+  {
+    "name": "Inventory Days",
+    "expression": "DIVIDE(COUNTROWS(VALUES(dim_date[date])), [Inventory Turnover])",
+    "folder": "Inventory",
+    "format": "0.0"
+  },
+  {
+    "name": "Trailing 3M Revenue Baseline",
+    "expression": "VAR LastMonth = MAX(dim_date[month_start]) VAR RangeStart = EDATE(LastMonth, -2) VAR Period = FILTER(ALL(dim_date), dim_date[date] >= RangeStart && dim_date[date] <= EOMONTH(LastMonth, 0)) RETURN IF(COUNTROWS(SUMMARIZE(Period, dim_date[month_start])) = 3, DIVIDE(CALCULATE([Net Revenue], Period), 3))",
+    "folder": "Scenario",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Scenario Revenue",
+    "expression": "[Trailing 3M Revenue Baseline] * (1 + SELECTEDVALUE(scenario[change], 0))",
+    "folder": "Scenario",
+    "format": "\u20b9#,##0.00"
+  },
+  {
+    "name": "Scenario Revenue Delta",
+    "expression": "[Scenario Revenue] - [Trailing 3M Revenue Baseline]",
+    "folder": "Scenario",
+    "format": "\u20b9#,##0.00"
+  }
+]

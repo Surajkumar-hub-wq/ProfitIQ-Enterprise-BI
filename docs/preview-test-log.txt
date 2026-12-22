@@ -1,0 +1,1 @@
+NOT RUN: Playwright Chromium failed to launch because /usr/lib/chromium/chromium is missing. No visual or browser interaction test result claimed. See preview-logic-log.txt for JavaScript DOM-stub test.

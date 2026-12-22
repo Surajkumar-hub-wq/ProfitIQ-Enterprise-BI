@@ -1,0 +1,583 @@
+createOrReplace
+
+	expression DataFolder = "C:/ProfitIQ/data"
+
+	table dim_date
+
+		column date
+			dataType: dateTime
+			summarizeBy: none
+			sourceColumn: date
+			formatString: yyyy-mm-dd
+
+		column year
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: year
+
+		column quarter
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: quarter
+
+		column month_number
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: month_number
+
+		column month
+			dataType: string
+			summarizeBy: none
+			sourceColumn: month
+
+		column month_start
+			dataType: dateTime
+			summarizeBy: none
+			sourceColumn: month_start
+			formatString: yyyy-mm-dd
+
+		partition dim_date = m
+			mode: import
+			source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "/dim_date.csv"), [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"date", type date}, {"year", Int64.Type}, {"quarter", Int64.Type}, {"month_number", Int64.Type}, {"month", type text}, {"month_start", type date}}, "en-US")
+				in
+				    Typed
+
+	table dim_branch
+
+		column branch_id
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: branch_id
+
+		column branch
+			dataType: string
+			summarizeBy: none
+			sourceColumn: branch
+
+		column region
+			dataType: string
+			summarizeBy: none
+			sourceColumn: region
+
+		partition dim_branch = m
+			mode: import
+			source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "/dim_branch.csv"), [Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"branch_id", Int64.Type}, {"branch", type text}, {"region", type text}}, "en-US")
+				in
+				    Typed
+
+	table dim_product
+
+		column product_id
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: product_id
+
+		column product
+			dataType: string
+			summarizeBy: none
+			sourceColumn: product
+
+		column category
+			dataType: string
+			summarizeBy: none
+			sourceColumn: category
+
+		column list_price
+			dataType: decimal
+			summarizeBy: none
+			sourceColumn: list_price
+
+		column unit_cost
+			dataType: decimal
+			summarizeBy: none
+			sourceColumn: unit_cost
+
+		partition dim_product = m
+			mode: import
+			source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "/dim_product.csv"), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"product_id", Int64.Type}, {"product", type text}, {"category", type text}, {"list_price", Currency.Type}, {"unit_cost", Currency.Type}}, "en-US")
+				in
+				    Typed
+
+	table dim_customer
+
+		column customer_id
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: customer_id
+
+		column segment
+			dataType: string
+			summarizeBy: none
+			sourceColumn: segment
+
+		partition dim_customer = m
+			mode: import
+			source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "/dim_customer.csv"), [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"customer_id", Int64.Type}, {"segment", type text}}, "en-US")
+				in
+				    Typed
+
+	table fact_sales
+
+		measure 'Gross Sales' = SUM(fact_sales[gross_sales])
+			formatString: ₹#,##0.00
+			displayFolder: Finance
+
+		measure 'Discounts' = SUM(fact_sales[discount_amount])
+			formatString: ₹#,##0.00
+			displayFolder: Finance
+
+		measure 'Refunds' = SUM(fact_sales[refund_amount])
+			formatString: ₹#,##0.00
+			displayFolder: Finance
+
+		measure 'Net Revenue' = SUM(fact_sales[net_sales])
+			formatString: ₹#,##0.00
+			displayFolder: Finance
+
+		measure 'COGS' = SUM(fact_sales[cogs])
+			formatString: ₹#,##0.00
+			displayFolder: Finance
+
+		measure 'Gross Profit' = [Net Revenue] - [COGS]
+			formatString: ₹#,##0.00
+			displayFolder: Finance
+
+		measure 'Revenue Budget' = IF(NOT [Invalid Finance Grain], SUM(fact_finance[revenue_budget]))
+			formatString: ₹#,##0.00
+			displayFolder: Finance
+
+		measure 'Operating Expenses' = IF(NOT [Invalid Finance Grain], SUM(fact_finance[opex]))
+			formatString: ₹#,##0.00
+			displayFolder: Finance
+
+		measure 'Operating Profit' = IF(NOT [Invalid Finance Grain], [Gross Profit] - [Operating Expenses])
+			formatString: ₹#,##0.00
+			displayFolder: Finance
+
+		measure 'Profit Budget' = IF(NOT [Invalid Finance Grain], SUM(fact_finance[profit_budget]))
+			formatString: ₹#,##0.00
+			displayFolder: Finance
+
+		measure 'Revenue Variance' = IF(NOT ISBLANK([Revenue Budget]), [Net Revenue] - [Revenue Budget])
+			formatString: ₹#,##0.00
+			displayFolder: Finance
+
+		measure 'Profit Variance' = IF(NOT ISBLANK([Profit Budget]), [Operating Profit] - [Profit Budget])
+			formatString: ₹#,##0.00
+			displayFolder: Finance
+
+		measure 'Average Order Value' = DIVIDE([Net Revenue], [Orders])
+			formatString: ₹#,##0.00
+			displayFolder: Finance
+
+		measure 'Invalid Finance Grain' = ISCROSSFILTERED(dim_product) || ISCROSSFILTERED(dim_customer) || ISFILTERED(dim_date[date])
+			formatString: General
+			displayFolder: Diagnostics
+
+		measure 'Gross Margin %' = DIVIDE([Gross Profit], [Net Revenue])
+			formatString: 0.0%
+			displayFolder: Finance
+
+		measure 'Operating Margin %' = DIVIDE([Operating Profit], [Net Revenue])
+			formatString: 0.0%
+			displayFolder: Finance
+
+		measure 'Discount Rate %' = DIVIDE([Discounts], [Gross Sales])
+			formatString: 0.0%
+			displayFolder: Finance
+
+		measure 'Refund Rate %' = DIVIDE([Refunds], [Gross Sales] - [Discounts])
+			formatString: 0.0%
+			displayFolder: Finance
+
+		measure 'Revenue Variance %' = DIVIDE([Revenue Variance], [Revenue Budget])
+			formatString: 0.0%
+			displayFolder: Finance
+
+		measure 'Budget Attainment %' = DIVIDE([Net Revenue], [Revenue Budget])
+			formatString: 0.0%
+			displayFolder: Finance
+
+		measure 'Profit Variance %' = DIVIDE([Profit Variance], [Profit Budget])
+			formatString: 0.0%
+			displayFolder: Finance
+
+		measure 'Orders' = COUNTROWS(fact_sales)
+			formatString: #,##0
+			displayFolder: Sales
+
+		measure 'Units Sold' = SUM(fact_sales[quantity])
+			formatString: #,##0
+			displayFolder: Sales
+
+		measure 'Returned Units' = SUM(fact_sales[returned_units])
+			formatString: #,##0
+			displayFolder: Sales
+
+		measure 'Net Units' = [Units Sold] - [Returned Units]
+			formatString: #,##0
+			displayFolder: Sales
+
+		measure 'Active Customers' = DISTINCTCOUNT(fact_sales[customer_id])
+			formatString: #,##0
+			displayFolder: Sales
+
+		measure 'Repeat Customers' = COUNTROWS(FILTER(VALUES(fact_sales[customer_id]), CALCULATE([Orders]) > 1))
+			formatString: #,##0
+			displayFolder: Sales
+
+		measure 'Active Branches' = DISTINCTCOUNT(fact_sales[branch_id])
+			formatString: #,##0
+			displayFolder: Sales
+
+		measure 'Active Products' = DISTINCTCOUNT(fact_sales[product_id])
+			formatString: #,##0
+			displayFolder: Sales
+
+		measure 'Repeat Customer %' = DIVIDE([Repeat Customers], [Active Customers])
+			formatString: 0.0%
+			displayFolder: Sales
+
+		measure 'Return Unit Rate %' = DIVIDE([Returned Units], [Units Sold])
+			formatString: 0.0%
+			displayFolder: Sales
+
+		measure 'Revenue per Customer' = DIVIDE([Net Revenue], [Active Customers])
+			formatString: ₹#,##0.00
+			displayFolder: Customer
+
+		measure 'Gross Profit per Customer' = DIVIDE([Gross Profit], [Active Customers])
+			formatString: ₹#,##0.00
+			displayFolder: Customer
+
+		measure 'Orders per Customer' = DIVIDE([Orders], [Active Customers])
+			formatString: #,##0.00
+			displayFolder: Customer
+
+		measure 'Revenue PY' = CALCULATE([Net Revenue], DATEADD(dim_date[date], -1, YEAR))
+			formatString: ₹#,##0.00
+			displayFolder: Time
+
+		measure 'Revenue PM' = CALCULATE([Net Revenue], DATEADD(dim_date[date], -1, MONTH))
+			formatString: ₹#,##0.00
+			displayFolder: Time
+
+		measure 'Gross Profit PY' = CALCULATE([Gross Profit], DATEADD(dim_date[date], -1, YEAR))
+			formatString: ₹#,##0.00
+			displayFolder: Time
+
+		measure 'Orders PY' = CALCULATE([Orders], DATEADD(dim_date[date], -1, YEAR))
+			formatString: #,##0
+			displayFolder: Time
+
+		measure 'Revenue YoY %' = DIVIDE([Net Revenue] - [Revenue PY], [Revenue PY])
+			formatString: 0.0%
+			displayFolder: Time
+
+		measure 'Revenue MoM %' = DIVIDE([Net Revenue] - [Revenue PM], [Revenue PM])
+			formatString: 0.0%
+			displayFolder: Time
+
+		measure 'Gross Profit YoY %' = DIVIDE([Gross Profit] - [Gross Profit PY], [Gross Profit PY])
+			formatString: 0.0%
+			displayFolder: Time
+
+		measure 'Orders YoY %' = DIVIDE([Orders] - [Orders PY], [Orders PY])
+			formatString: 0.0%
+			displayFolder: Time
+
+		measure 'Revenue YTD' = TOTALYTD([Net Revenue], dim_date[date])
+			formatString: ₹#,##0.00
+			displayFolder: Time
+
+		measure 'Gross Profit YTD' = TOTALYTD([Gross Profit], dim_date[date])
+			formatString: ₹#,##0.00
+			displayFolder: Time
+
+		measure 'Latest Stock Date' = MAX(fact_inventory[date])
+			formatString: yyyy-mm-dd
+			displayFolder: Inventory
+
+		measure 'Ending Stock Units' = IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = MAX(fact_inventory[date]) RETURN CALCULATE(SUM(fact_inventory[ending_units]), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))
+			formatString: #,##0
+			displayFolder: Inventory
+
+		measure 'Ending Stock Value' = IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = MAX(fact_inventory[date]) RETURN CALCULATE(SUM(fact_inventory[ending_value]), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))
+			formatString: ₹#,##0.00
+			displayFolder: Inventory
+
+		measure 'Opening Stock Value' = IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = MIN(fact_inventory[date]) RETURN CALCULATE(SUM(fact_inventory[opening_value]), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))
+			formatString: ₹#,##0.00
+			displayFolder: Inventory
+
+		measure 'Low Stock Positions' = IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = [Latest Stock Date] RETURN CALCULATE(COUNTROWS(FILTER(fact_inventory, fact_inventory[ending_units] <= fact_inventory[reorder_point])), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))
+			formatString: #,##0
+			displayFolder: Inventory
+
+		measure 'Zero Stock Positions' = IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = [Latest Stock Date] RETURN CALCULATE(COUNTROWS(FILTER(fact_inventory, fact_inventory[ending_units] = 0)), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))
+			formatString: #,##0
+			displayFolder: Inventory
+
+		measure 'Average Inventory Value' = IF(NOT ISBLANK([Ending Stock Value]), DIVIDE([Opening Stock Value] + [Ending Stock Value], 2))
+			formatString: ₹#,##0.00
+			displayFolder: Inventory
+
+		measure 'Inventory Turnover' = DIVIDE([COGS], [Average Inventory Value])
+			formatString: 0.00
+			displayFolder: Inventory
+
+		measure 'Inventory Days' = DIVIDE(COUNTROWS(VALUES(dim_date[date])), [Inventory Turnover])
+			formatString: 0.0
+			displayFolder: Inventory
+
+		measure 'Trailing 3M Revenue Baseline' = VAR LastMonth = MAX(dim_date[month_start]) VAR RangeStart = EDATE(LastMonth, -2) VAR Period = FILTER(ALL(dim_date), dim_date[date] >= RangeStart && dim_date[date] <= EOMONTH(LastMonth, 0)) RETURN IF(COUNTROWS(SUMMARIZE(Period, dim_date[month_start])) = 3, DIVIDE(CALCULATE([Net Revenue], Period), 3))
+			formatString: ₹#,##0.00
+			displayFolder: Scenario
+
+		measure 'Scenario Revenue' = [Trailing 3M Revenue Baseline] * (1 + SELECTEDVALUE(scenario[change], 0))
+			formatString: ₹#,##0.00
+			displayFolder: Scenario
+
+		measure 'Scenario Revenue Delta' = [Scenario Revenue] - [Trailing 3M Revenue Baseline]
+			formatString: ₹#,##0.00
+			displayFolder: Scenario
+
+		column sale_id
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: sale_id
+
+		column date
+			dataType: dateTime
+			summarizeBy: none
+			sourceColumn: date
+			formatString: yyyy-mm-dd
+
+		column branch_id
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: branch_id
+
+		column product_id
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: product_id
+
+		column customer_id
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: customer_id
+
+		column quantity
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: quantity
+
+		column returned_units
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: returned_units
+
+		column gross_sales
+			dataType: decimal
+			summarizeBy: none
+			sourceColumn: gross_sales
+
+		column discount_amount
+			dataType: decimal
+			summarizeBy: none
+			sourceColumn: discount_amount
+
+		column refund_amount
+			dataType: decimal
+			summarizeBy: none
+			sourceColumn: refund_amount
+
+		column net_sales
+			dataType: decimal
+			summarizeBy: none
+			sourceColumn: net_sales
+
+		column cogs
+			dataType: decimal
+			summarizeBy: none
+			sourceColumn: cogs
+
+		partition fact_sales = m
+			mode: import
+			source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "/fact_sales.csv"), [Delimiter=",", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"sale_id", Int64.Type}, {"date", type date}, {"branch_id", Int64.Type}, {"product_id", Int64.Type}, {"customer_id", Int64.Type}, {"quantity", Int64.Type}, {"returned_units", Int64.Type}, {"gross_sales", Currency.Type}, {"discount_amount", Currency.Type}, {"refund_amount", Currency.Type}, {"net_sales", Currency.Type}, {"cogs", Currency.Type}}, "en-US")
+				in
+				    Typed
+
+	table fact_finance
+
+		column date
+			dataType: dateTime
+			summarizeBy: none
+			sourceColumn: date
+			formatString: yyyy-mm-dd
+
+		column branch_id
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: branch_id
+
+		column revenue_budget
+			dataType: decimal
+			summarizeBy: none
+			sourceColumn: revenue_budget
+
+		column profit_budget
+			dataType: decimal
+			summarizeBy: none
+			sourceColumn: profit_budget
+
+		column opex
+			dataType: decimal
+			summarizeBy: none
+			sourceColumn: opex
+
+		partition fact_finance = m
+			mode: import
+			source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "/fact_finance.csv"), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"date", type date}, {"branch_id", Int64.Type}, {"revenue_budget", Currency.Type}, {"profit_budget", Currency.Type}, {"opex", Currency.Type}}, "en-US")
+				in
+				    Typed
+
+	table fact_inventory
+
+		column date
+			dataType: dateTime
+			summarizeBy: none
+			sourceColumn: date
+			formatString: yyyy-mm-dd
+
+		column branch_id
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: branch_id
+
+		column product_id
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: product_id
+
+		column opening_units
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: opening_units
+
+		column receipts_units
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: receipts_units
+
+		column net_units_sold
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: net_units_sold
+
+		column ending_units
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: ending_units
+
+		column unit_cost
+			dataType: decimal
+			summarizeBy: none
+			sourceColumn: unit_cost
+
+		column opening_value
+			dataType: decimal
+			summarizeBy: none
+			sourceColumn: opening_value
+
+		column ending_value
+			dataType: decimal
+			summarizeBy: none
+			sourceColumn: ending_value
+
+		column reorder_point
+			dataType: int64
+			summarizeBy: none
+			sourceColumn: reorder_point
+
+		partition fact_inventory = m
+			mode: import
+			source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "/fact_inventory.csv"), [Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"date", type date}, {"branch_id", Int64.Type}, {"product_id", Int64.Type}, {"opening_units", Int64.Type}, {"receipts_units", Int64.Type}, {"net_units_sold", Int64.Type}, {"ending_units", Int64.Type}, {"unit_cost", Currency.Type}, {"opening_value", Currency.Type}, {"ending_value", Currency.Type}, {"reorder_point", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	table scenario
+		column change
+			dataType: decimal
+			formatString: 0%
+			summarizeBy: none
+			sourceColumn: change
+		partition scenario = m
+			mode: import
+			source = #table(type table [change=number], {{-0.2},{-0.1},{0},{0.1},{0.2}})
+
+	relationship fact_sales_dim_date
+		fromColumn: fact_sales.date
+		toColumn: dim_date.date
+
+	relationship fact_sales_dim_branch
+		fromColumn: fact_sales.branch_id
+		toColumn: dim_branch.branch_id
+
+	relationship fact_sales_dim_product
+		fromColumn: fact_sales.product_id
+		toColumn: dim_product.product_id
+
+	relationship fact_sales_dim_customer
+		fromColumn: fact_sales.customer_id
+		toColumn: dim_customer.customer_id
+
+	relationship fact_finance_dim_date
+		fromColumn: fact_finance.date
+		toColumn: dim_date.date
+
+	relationship fact_finance_dim_branch
+		fromColumn: fact_finance.branch_id
+		toColumn: dim_branch.branch_id
+
+	relationship fact_inventory_dim_date
+		fromColumn: fact_inventory.date
+		toColumn: dim_date.date
+
+	relationship fact_inventory_dim_branch
+		fromColumn: fact_inventory.branch_id
+		toColumn: dim_branch.branch_id
+
+	relationship fact_inventory_dim_product
+		fromColumn: fact_inventory.product_id
+		toColumn: dim_product.product_id
+

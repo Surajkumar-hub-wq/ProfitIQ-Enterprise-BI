@@ -1,0 +1,51 @@
+# Power BI Desktop implementation guide
+
+The downloadable package includes a native **TMDL view script**, M queries and an importable theme, not a PBIX or prebuilt Power BI report. The offline HTML report is a separate working preview, not a substitute for native Power BI.
+
+## 1. Build semantic model
+1. Extract the project to a permanent folder. Install Power BI Desktop on Windows.
+2. Start a new blank Power BI file. Disable Auto date/time for this file. Open TMDL view (upgrade model compatibility if prompted).
+3. Open `powerbi/ProfitIQ-model.tmdl`, replace the literal `C:/ProfitIQ/data` with the extracted data folder (use forward slashes). Paste the full script in a new TMDL script tab. Preview and Apply; refresh the model. This script is intended for a **blank** model; createOrReplace can replace matching names in an existing model. Native execution is not verified in this environment.
+4. If your Desktop version rejects the script, use each individual `.pq` file in Power Query Advanced Editor. Create a text parameter named DataFolder first. Name tables exactly as filenames (without .pq). Create the scenario table via Enter data: one decimal column `change` with -0.2, -0.1, 0, 0.1, 0.2. Use Model view for the relationships below and New measure for the DAX in measures.dax (one expression at a time). 
+5. Mark dim_date as a date table using date. Verify continuous unique dates. Relationships must be many-to-one, single direction from dimensions to facts; do not join facts directly. 
+6. View > Themes > Browse for themes > ProfitIQ-theme.json.
+7. Build the eight pages from the field mapping below, sync Year/Month/Region/Branch slicers as appropriate, save as ProfitIQ.pbix. Use month/year slicers (not date-day selection) for budget/stock/opex. Avoid product/customer filters on finance pages.
+
+## 2. Relationship map
+| Dimension | Key | Fact tables |
+|---|---|---|
+| dim_date | date | fact_sales, fact_finance, fact_inventory |
+| dim_branch | branch_id | all facts |
+| dim_product | product_id | fact_sales, fact_inventory |
+| dim_customer | customer_id | fact_sales |
+| scenario | change | disconnected |
+
+Finance is monthly/branch; inventory is monthly/branch/product; sales are transaction-line (one row represents one fictional order). The monthly facts store month start in date. Monthly-level finance/inventory measures cannot be meaningfully allocated to individual product/customer or partial months. Use whole-month selections. Disable inappropriate slicer interactions. Operating expenses are branch-level and operating profit is not attributed to SKUs.
+
+## 3. Eight native report pages to build
+| Page | KPI cards | Main visual fields |
+|---|---|---|
+| Executive Overview | Net Revenue, Gross Profit, Operating Profit, Gross Margin % | Line: dim_date[month] and Net Revenue; bar: dim_product[category] and Net Revenue; branch table revenue + operating profit |
+| Financial Analytics | Gross Sales, Discounts, Refunds, COGS, Operating Expenses | Matrix of measures; monthly gross/operating profit line; category gross profit bar |
+| Sales Intelligence | Orders, Average Order Value, Net Units, Return Unit Rate % | Category bar, product matrix sorted by Gross Profit, branch/region breakdown |
+| Budget vs Actual | Revenue Budget, Net Revenue, Revenue Variance, Budget Attainment % | Clustered columns by month: Net Revenue/Revenue Budget; branch matrix; variance conditional format |
+| Inventory Intelligence | Ending Stock Value, Low Stock Positions, Inventory Turnover, Zero Stock Positions | Category stock value; branch/product matrix; conditional format reorder positions |
+| Customer Analytics | Active Customers, Repeat Customers, Repeat Customer %, Revenue per Customer | Segment bar, month revenue trend, customers table with Orders/Net Revenue |
+| Forecasting & Scenarios | Trailing 3M Revenue Baseline, Scenario Revenue, Scenario Revenue Delta | Monthly Net Revenue line, scenario[change] single-select slicer |
+| Business Insights | Revenue Variance, Gross Margin %, Operating Profit, Low Stock Positions | Top products by Gross Profit, monthly variance, explanatory text; optional drillthrough on branch |
+
+Use 16:9 canvases, teal primary / amber exceptions, title above chart, clear currency and period labels. Configure drillthrough from branch visuals with dim_branch[branch], and tooltips showing orders, net revenue, margin. Bookmarks may store default filters and navigation; test before sharing. Use report page navigation buttons. On forecasting page the baseline ends at the latest selected calendar month; require three months history. It is descriptive sensitivity, not a machine-learning forecast.
+
+## 4. RLS (optional manual setup)
+In Manage Roles, create a role NorthView with filter on dim_branch: `[region] = "North"`. Test using View as. It filters related facts through one-way relationships; model owners are not restricted by Desktop role simulation. Production dynamic identity mapping and service publishing are not implemented.
+
+## 5. Validation in Desktop
+- Run refresh and verify fact rows and totals against docs/reconciliation.json.
+- Filter to one branch and one whole month; reconcile with SQL monthly_branch.
+- Test product/customer filters do not display unsupported budget/opex measures.
+- Check same month prior year, first year BLANK, low stock latest month, and scenario ±10%.
+- Test native visuals, bookmarks, drillthrough, navigation, RLS role and Performance Analyzer locally. Record screenshots and timings; don't claim results until executed.
+
+Official references:
+- https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-tmdl-view
+- https://learn.microsoft.com/en-us/power-bi/transform-model/dax-query-view/

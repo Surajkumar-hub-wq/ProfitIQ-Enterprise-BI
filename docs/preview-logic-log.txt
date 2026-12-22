@@ -1,0 +1,1 @@
+PASS: 288 page/filter render combinations; scenario change; no non-finite outputs. DOM stub only, not browser visual testing.

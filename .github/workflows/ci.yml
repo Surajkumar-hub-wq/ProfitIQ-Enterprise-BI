@@ -1,0 +1,33 @@
+name: Data quality and PostgreSQL checks
+on: [push, pull_request]
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: profitiq_local
+          POSTGRES_DB: profitiq
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 10s --health-timeout 5s --health-retries 5
+    env:
+      PGHOST: localhost
+      PGPORT: 5432
+      PGUSER: postgres
+      PGPASSWORD: profitiq_local
+      PGDATABASE: profitiq
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m src.generate
+      - run: python -m unittest discover -s tests -v
+      - run: python -m src.validate
+      - run: psql -v ON_ERROR_STOP=1 -f sql/schema.sql
+      - run: psql -v ON_ERROR_STOP=1 -f sql/load.psql
+      - run: psql -v ON_ERROR_STOP=1 -f sql/analytics.sql

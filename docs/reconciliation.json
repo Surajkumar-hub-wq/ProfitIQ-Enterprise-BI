@@ -1,0 +1,18 @@
+{
+  "rows": {
+    "dim_date": 1096,
+    "dim_branch": 8,
+    "dim_product": 120,
+    "dim_customer": 8000,
+    "fact_sales": 120000,
+    "fact_finance": 288,
+    "fact_inventory": 34560
+  },
+  "net_sales": 652984992.69,
+  "gross_profit": 193930689.26,
+  "opex": 69214758.86,
+  "operating_profit": 124715930.4,
+  "revenue_budget": 418447202.16,
+  "distinct_customers": 8000,
+  "status": "PASS"
+}
