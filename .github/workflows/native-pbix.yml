@@ -50,7 +50,7 @@ jobs:
           "PBI_EXE=$exe" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
       - name: Open native project, refresh, save PBIX, reopen and reconcile DAX
         shell: powershell
-        run: python -u scripts/export-desktop-pbix.py
+        run: python -u scripts/export-desktop-pbix.py # v3: current Desktop title and Refresh now
       - name: Preserve diagnostic evidence
         if: always()
         uses: actions/upload-artifact@v4

@@ -41,7 +41,7 @@ def window(timeout=120):
     while time.monotonic()<until:
         for w in DESKTOP.windows():
             name=w.window_text().lower()
-            if "power bi" in name:
+            if "power bi" in name or "profitiq" in name:
                 try:
                     issues=[d for d in w.descendants(control_type="Window") if d.window_text().strip().lower()=="issues were found"]
                 except Exception:
@@ -49,7 +49,7 @@ def window(timeout=120):
                 if issues:
                     capture("desktop_model_error")
                     raise RuntimeError("Power BI Desktop reported model/project issues; see screenshot and UI diagnostic text.")
-            if "profitiq" in name and "power bi" in name:
+            if "profitiq" in name and (name.strip()=="profitiq" or "power bi" in name):
                 return w
         time.sleep(3)
     capture("missing_report_window")
@@ -84,6 +84,8 @@ def wait_for_dax(name, seconds=180):
     while time.monotonic()<until:
         result=subprocess.run(["powershell.exe","-NoProfile","-File",str(ROOT/"scripts"/"verify-desktop-model.ps1")],capture_output=True,text=True,timeout=45)
         last=result.stdout+"\n"+result.stderr
+        if result.returncode!=0:
+            print("DAX being retried:",last[-1000:],flush=True)
         if result.returncode==0:
             (DIAG/f"{name}.json").write_text(result.stdout,encoding="utf-8")
             print(result.stdout,flush=True)
@@ -114,7 +116,7 @@ def main():
     # The first-open screen may offer Apply changes; choose only exact named controls.
     click(w,["Apply changes"],required=False)
     time.sleep(5)
-    if not click(w,["Refresh"],required=False):
+    if not click(w,["Refresh now"],required=False) and not click(w,["Refresh"],required=False):
         click(w,["Home"],required=False)
         time.sleep(2)
         click(w,["Refresh"])
@@ -178,7 +180,14 @@ def main():
     # Close the report; wait for its local Analysis Services process to exit fully.
     w=window()
     w.close()
-    time.sleep(15)
+    until=time.monotonic()+60
+    while time.monotonic()<until:
+        if not any("profitiq" in w.window_text().lower() for w in DESKTOP.windows()):
+            break
+        time.sleep(2)
+    else:
+        raise RuntimeError("Original report window did not close; cannot independently verify reopen")
+    time.sleep(5)
     # Re-open saved PBIX and independently repeat DAX checks.
     subprocess.Popen([str(EXE),str(OUT)])
     window()
