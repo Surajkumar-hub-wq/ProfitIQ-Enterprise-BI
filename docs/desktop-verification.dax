@@ -1,0 +1,19 @@
+// Run in Power BI Desktop DAX Query View after successful refresh.
+// No filters; values derived from the repository's Python reconciliation.
+EVALUATE
+UNION(
+    ROW("Check", "Sales rows", "Actual", COUNTROWS(fact_sales), "Expected", 120000),
+    ROW("Check", "Finance rows", "Actual", COUNTROWS(fact_finance), "Expected", 288),
+    ROW("Check", "Inventory rows", "Actual", COUNTROWS(fact_inventory), "Expected", 34560),
+    ROW("Check", "Date rows", "Actual", COUNTROWS(dim_date), "Expected", 1096),
+    ROW("Check", "Branch rows", "Actual", COUNTROWS(dim_branch), "Expected", 8),
+    ROW("Check", "Product rows", "Actual", COUNTROWS(dim_product), "Expected", 120),
+    ROW("Check", "Customer dimension rows", "Actual", COUNTROWS(dim_customer), "Expected", 8000),
+    ROW("Check", "Active customers", "Actual", [Active Customers], "Expected", 8000),
+    ROW("Check", "Net revenue", "Actual", ROUND([Net Revenue], 2), "Expected", 652984992.69),
+    ROW("Check", "Gross profit", "Actual", ROUND([Gross Profit], 2), "Expected", 193930689.26),
+    ROW("Check", "Operating expenses", "Actual", ROUND([Operating Expenses], 2), "Expected", 69214758.86),
+    ROW("Check", "Operating profit", "Actual", ROUND([Operating Profit], 2), "Expected", 124715930.40),
+    ROW("Check", "Revenue budget", "Actual", ROUND([Revenue Budget], 2), "Expected", 418447202.16)
+)
+ORDER BY [Check]
