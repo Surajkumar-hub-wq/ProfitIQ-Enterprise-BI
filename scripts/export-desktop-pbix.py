@@ -116,10 +116,16 @@ def main():
     # The first-open screen may offer Apply changes; choose only exact named controls.
     click(w,["Apply changes"],required=False)
     time.sleep(5)
-    if not click(w,["Refresh now"],required=False) and not click(w,["Refresh"],required=False):
-        click(w,["Home"],required=False)
-        time.sleep(2)
-        click(w,["Refresh"])
+    if click(w,["Refresh now"],required=False):
+        # Desktop can display separate relationship and data-refresh banners.
+        time.sleep(15)
+        if click(w,["Refresh now"],required=False):
+            time.sleep(20)
+    else:
+        if not click(w,["Refresh"],required=False):
+            click(w,["Home"],required=False)
+            time.sleep(2)
+            click(w,["Refresh"])
     time.sleep(12)
     capture("refresh_requested")
     wait_for_dax("before_save",240)
