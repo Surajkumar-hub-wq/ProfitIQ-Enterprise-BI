@@ -24,14 +24,14 @@
     "format": "\u20b9#,##0.00"
   },
   {
-    "name": "COGS",
+    "name": "Cost of Goods Sold",
     "expression": "SUM(fact_sales[cogs])",
     "folder": "Finance",
     "format": "\u20b9#,##0.00"
   },
   {
     "name": "Gross Profit",
-    "expression": "[Net Revenue] - [COGS]",
+    "expression": "[Net Revenue] - [Cost of Goods Sold]",
     "folder": "Finance",
     "format": "\u20b9#,##0.00"
   },
@@ -307,7 +307,7 @@
   },
   {
     "name": "Inventory Turnover",
-    "expression": "DIVIDE([COGS], [Average Inventory Value])",
+    "expression": "DIVIDE([Cost of Goods Sold], [Average Inventory Value])",
     "folder": "Inventory",
     "format": "0.00"
   },

@@ -11,10 +11,10 @@ Refunds = SUM(fact_sales[refund_amount])
 Net Revenue = SUM(fact_sales[net_sales])
 
 // Finance
-COGS = SUM(fact_sales[cogs])
+Cost of Goods Sold = SUM(fact_sales[cogs])
 
 // Finance
-Gross Profit = [Net Revenue] - [COGS]
+Gross Profit = [Net Revenue] - [Cost of Goods Sold]
 
 // Finance
 Revenue Budget = IF(NOT [Invalid Finance Grain], SUM(fact_finance[revenue_budget]))
@@ -152,7 +152,7 @@ Zero Stock Positions = IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(di
 Average Inventory Value = IF(NOT ISBLANK([Ending Stock Value]), DIVIDE([Opening Stock Value] + [Ending Stock Value], 2))
 
 // Inventory
-Inventory Turnover = DIVIDE([COGS], [Average Inventory Value])
+Inventory Turnover = DIVIDE([Cost of Goods Sold], [Average Inventory Value])
 
 // Inventory
 Inventory Days = DIVIDE(COUNTROWS(VALUES(dim_date[date])), [Inventory Turnover])

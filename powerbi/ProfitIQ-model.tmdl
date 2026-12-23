@@ -150,11 +150,11 @@ createOrReplace
 			formatString: ₹#,##0.00
 			displayFolder: Finance
 
-		measure 'COGS' = SUM(fact_sales[cogs])
+		measure 'Cost of Goods Sold' = SUM(fact_sales[cogs])
 			formatString: ₹#,##0.00
 			displayFolder: Finance
 
-		measure 'Gross Profit' = [Net Revenue] - [COGS]
+		measure 'Gross Profit' = [Net Revenue] - [Cost of Goods Sold]
 			formatString: ₹#,##0.00
 			displayFolder: Finance
 
@@ -338,7 +338,7 @@ createOrReplace
 			formatString: ₹#,##0.00
 			displayFolder: Inventory
 
-		measure 'Inventory Turnover' = DIVIDE([COGS], [Average Inventory Value])
+		measure 'Inventory Turnover' = DIVIDE([Cost of Goods Sold], [Average Inventory Value])
 			formatString: 0.00
 			displayFolder: Inventory
 

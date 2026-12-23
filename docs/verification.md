@@ -8,3 +8,5 @@
 - GitHub Actions: [successful quality run](https://github.com/Surajkumar-hub-wq/ProfitIQ-Enterprise-BI/actions/runs/51021671577) verified Python generation, unit tests, validation, and all three PostgreSQL script execution steps. This is integration evidence, not a production deployment.
 - No PBIX, PBIT, published Power BI Service report or paid service is represented as completed.
 - JavaScript render logic was tested in Node with a DOM stub over all 288 page/filter combinations and a scenario change. Chromium launch failed (missing binary), so actual browser visual/interaction testing is not claimed.
+
+- First experimental Windows runner: Microsoft Desktop version 2.161.851.0 installed and launched successfully, but reported a case-insensitive COGS measure/column collision. [Failed run](https://github.com/Surajkumar-hub-wq/ProfitIQ-Enterprise-BI/actions/runs/51251656695). Renamed measure to `Cost of Goods Sold`, updated its DAX references and added a static case-insensitive duplicate check; all six Python tests passed again. Subsequent Desktop export must still be verified.

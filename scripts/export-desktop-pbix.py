@@ -41,6 +41,14 @@ def window(timeout=120):
     while time.monotonic()<until:
         for w in DESKTOP.windows():
             name=w.window_text().lower()
+            if "power bi" in name:
+                try:
+                    issues=[d for d in w.descendants(control_type="Window") if d.window_text().strip().lower()=="issues were found"]
+                except Exception:
+                    issues=[]
+                if issues:
+                    capture("desktop_model_error")
+                    raise RuntimeError("Power BI Desktop reported model/project issues; see screenshot and UI diagnostic text.")
             if "profitiq" in name and "power bi" in name:
                 return w
         time.sleep(3)

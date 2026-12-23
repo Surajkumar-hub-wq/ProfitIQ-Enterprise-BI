@@ -36,7 +36,7 @@ Finance is monthly/branch; inventory is monthly/branch/product; sales are transa
 | Page | KPI cards | Main visual fields |
 |---|---|---|
 | Executive Overview | Net Revenue, Gross Profit, Operating Profit, Gross Margin % | Line: dim_date[month] and Net Revenue; bar: dim_product[category] and Net Revenue; branch table revenue + operating profit |
-| Financial Analytics | Gross Sales, Discounts, Refunds, COGS, Operating Expenses | Matrix of measures; monthly gross/operating profit line; category gross profit bar |
+| Financial Analytics | Gross Sales, Discounts, Refunds, Cost of Goods Sold, Operating Expenses | Matrix of measures; monthly gross/operating profit line; category gross profit bar |
 | Sales Intelligence | Orders, Average Order Value, Net Units, Return Unit Rate % | Category bar, product matrix sorted by Gross Profit, branch/region breakdown |
 | Budget vs Actual | Revenue Budget, Net Revenue, Revenue Variance, Budget Attainment % | Clustered columns by month: Net Revenue/Revenue Budget; branch matrix; variance conditional format |
 | Inventory Intelligence | Ending Stock Value, Low Stock Positions, Inventory Turnover, Zero Stock Positions | Category stock value; branch/product matrix; conditional format reorder positions |

@@ -314,14 +314,14 @@
             "displayFolder": "Finance"
           },
           {
-            "name": "COGS",
+            "name": "Cost of Goods Sold",
             "expression": "SUM(fact_sales[cogs])",
             "formatString": "₹#,##0.00",
             "displayFolder": "Finance"
           },
           {
             "name": "Gross Profit",
-            "expression": "[Net Revenue] - [COGS]",
+            "expression": "[Net Revenue] - [Cost of Goods Sold]",
             "formatString": "₹#,##0.00",
             "displayFolder": "Finance"
           },
@@ -597,7 +597,7 @@
           },
           {
             "name": "Inventory Turnover",
-            "expression": "DIVIDE([COGS], [Average Inventory Value])",
+            "expression": "DIVIDE([Cost of Goods Sold], [Average Inventory Value])",
             "formatString": "0.00",
             "displayFolder": "Inventory"
           },

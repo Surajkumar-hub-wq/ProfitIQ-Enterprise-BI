@@ -20,6 +20,9 @@ class PBIPTest(unittest.TestCase):
             self.assertEqual(len(tables), 8)
             self.assertEqual(len(model["relationships"]), 9)
             self.assertEqual(len(tables["fact_sales"]["measures"]), 56)
+            for table in tables.values():
+                names = [v["name"].casefold() for v in table["columns"] + table.get("measures", [])]
+                self.assertEqual(len(names), len(set(names)), f"Duplicate case-insensitive model names in {table['name']}")
             for r in model["relationships"]:
                 for direction in ("from","to"):
                     self.assertIn(r[direction+"Column"], {c["name"] for c in tables[r[direction+"Table"]]["columns"]})

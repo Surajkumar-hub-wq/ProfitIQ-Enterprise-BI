@@ -11,6 +11,8 @@ jobs:
     if: github.event.repository.private == false
     runs-on: windows-2022
     timeout-minutes: 20
+    env:
+      PYTHONUTF8: '1'
     steps:
       - uses: actions/checkout@v4
       - name: Inspect interactive Windows session (fail closed)
@@ -48,7 +50,7 @@ jobs:
           "PBI_EXE=$exe" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
       - name: Open native project, refresh, save PBIX, reopen and reconcile DAX
         shell: powershell
-        run: python scripts/export-desktop-pbix.py
+        run: python -u scripts/export-desktop-pbix.py
       - name: Preserve diagnostic evidence
         if: always()
         uses: actions/upload-artifact@v4
