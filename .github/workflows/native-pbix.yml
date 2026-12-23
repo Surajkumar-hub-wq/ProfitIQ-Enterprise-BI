@@ -10,7 +10,7 @@ jobs:
   desktop-export:
     if: github.event.repository.private == false
     runs-on: windows-2022
-    timeout-minutes: 20
+    timeout-minutes: 25
     env:
       PYTHONUTF8: '1'
     steps:
@@ -43,6 +43,25 @@ jobs:
           [void][System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path 'scripts/verify-desktop-model.ps1').Path, [ref]$tokens, [ref]$errors)
           if ($errors.Count -gt 0) { $errors | Format-List | Out-String | Write-Host; throw 'PowerShell script syntax check failed' }
           Write-Host 'PowerShell and Python syntax checks passed'
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: Build and probe official Microsoft ADOMD.NET verification client
+        shell: powershell
+        run: |
+          $client = Join-Path $env:RUNNER_TEMP 'ProfitIQVerifier'
+          dotnet new console --framework net8.0 --output $client --no-restore
+          if ($LASTEXITCODE -ne 0) { throw 'Verifier project creation failed' }
+          Copy-Item scripts/DesktopModelVerifier.cs (Join-Path $client 'Program.cs') -Force
+          $project = Join-Path $client 'ProfitIQVerifier.csproj'
+          dotnet add $project package Microsoft.AnalysisServices.AdomdClient --version 19.120.4
+          if ($LASTEXITCODE -ne 0) { throw 'Official ADOMD dependency restore failed' }
+          dotnet build $project --configuration Release
+          if ($LASTEXITCODE -ne 0) { throw 'Verifier build failed' }
+          $verifier = Join-Path $client 'bin/Release/net8.0/ProfitIQVerifier.dll'
+          dotnet $verifier --probe
+          if ($LASTEXITCODE -ne 0) { throw 'ADOMD client preflight failed' }
+          "PBI_ADOMD_VERIFIER=$verifier" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
       - name: Download official Microsoft installer and verify signature
         shell: powershell
         run: |
@@ -60,7 +79,7 @@ jobs:
           "PBI_EXE=$exe" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
       - name: Open native project, refresh, save PBIX, reopen and reconcile DAX
         shell: powershell
-        run: python -u scripts/export-desktop-pbix.py # v3: current Desktop title and Refresh now
+        run: python -u scripts/export-desktop-pbix.py # native export with independent ADOMD.NET client
       - name: Preserve diagnostic evidence
         if: always()
         uses: actions/upload-artifact@v4
