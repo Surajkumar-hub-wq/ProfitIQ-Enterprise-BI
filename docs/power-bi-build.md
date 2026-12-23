@@ -4,10 +4,12 @@ The repository includes an editable **PBIP project** (eight pages and 72 visual 
 
 ## Quick path: open the generated PBIP project
 
+**Windows shortcut (no Python required):** Extract the complete repository ZIP, close any open ProfitIQ Desktop project, and run the reviewed root-level `Open-ProfitIQ.cmd`. It locates the seven CSV files, rewrites only the DataFolder value in the native model, and requests Power BI Desktop to open the PBIP. If file association is missing, open `native/ProfitIQ.pbip` from Desktop manually. The launcher is provided as a convenience and has not been executed on Windows in this environment. Alternatively use the Python generator steps below.
+
 1. Clone or download the full repository into a permanent Windows folder; install free Power BI Desktop.
 2. In a terminal at the repo root, install requirements and run `python -m src.build_pbip --data-folder "C:/path/to/ProfitIQ/data"`. This regenerates `native/` with your absolute data path. Do this before manually customizing the native pages; regeneration overwrites generated definitions.
 3. Open `native/ProfitIQ.pbip` in Desktop. If prompted, enable the Power BI project and enhanced report format options. Refresh data. Choose the theme from `powerbi/ProfitIQ-theme.json` if desired.
-4. Check the date table, visual fields, slicer behavior (scenario select one change), whole-month finance measures, and reconciliation checks below. Save As `ProfitIQ.pbix` only after verification.
+4. After a successful refresh, open DAX Query View and paste/run [desktop-verification.dax](desktop-verification.dax). Compare every Actual and Expected value. Check the date table, eight report pages, visual fields, slicer behavior (scenario select one change), whole-month finance measures, and reconciliation checks below. Save As `ProfitIQ.pbix` only after verification.
 5. If Desktop rejects the source, use the manual TMDL/M path below. The project is authored offline and passed static checks, not verified to open/render in Desktop. Do not claim otherwise.
 
 ## 1. Build semantic model (fallback manual path)
