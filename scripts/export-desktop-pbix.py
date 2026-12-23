@@ -82,7 +82,7 @@ def wait_for_dax(name, seconds=180):
     until=time.monotonic()+seconds
     last=""
     while time.monotonic()<until:
-        result=subprocess.run(["powershell.exe","-NoProfile","-File",str(ROOT/"scripts"/"verify-desktop-model.ps1")],capture_output=True,text=True,timeout=45)
+        result=subprocess.run(["powershell.exe","-NoProfile","-File",str(ROOT/"scripts"/"verify-desktop-model.ps1")],capture_output=True,text=True,encoding="utf-8",errors="replace",timeout=75)
         last=result.stdout+"\n"+result.stderr
         if result.returncode!=0:
             print("DAX being retried:",last[-1000:],flush=True)
@@ -127,6 +127,9 @@ def main():
             time.sleep(2)
             click(w,["Refresh"])
     time.sleep(12)
+    # The data/relationship refresh can leave a separate pending-query banner.
+    if click(window(),["Apply changes"],required=False):
+        time.sleep(25)
     capture("refresh_requested")
     wait_for_dax("before_save",240)
     w=window()
