@@ -1,0 +1,79 @@
+name: Experimental native PBIX export (Windows)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/native-pbix.yml'
+permissions:
+  contents: write
+jobs:
+  desktop-export:
+    if: github.event.repository.private == false
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect interactive Windows session (fail closed)
+        shell: powershell
+        run: |
+          $session = (Get-Process -Id $PID).SessionId
+          $interactive = [Environment]::UserInteractive
+          Write-Host "Windows session $session; UserInteractive=$interactive"
+          if ($session -eq 0 -or -not $interactive) { throw 'Runner does not expose an interactive Windows user desktop; native export cannot proceed safely.' }
+          Add-Type -AssemblyName System.Windows.Forms
+          $bounds = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+          Write-Host "Primary screen: $($bounds.Width)x$($bounds.Height)"
+          if ($bounds.Width -lt 1024 -or $bounds.Height -lt 768) { throw 'Insufficient graphical desktop dimensions for unattended Desktop export' }
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install GUI automation dependencies and verify screen capture
+        run: |
+          python -m pip install pywinauto pyautogui pillow
+          python -c "import pyautogui; print(pyautogui.size()); pyautogui.screenshot().save('runner-screen-probe.png')"
+      - name: Download official Microsoft installer and verify signature
+        shell: powershell
+        run: |
+          $installer = Join-Path $env:RUNNER_TEMP 'PBIDesktopSetup_x64.exe'
+          $ProgressPreference = 'SilentlyContinue'
+          Invoke-WebRequest -UseBasicParsing -Uri 'https://download.microsoft.com/download/8/8/0/880bca75-79dd-466a-927d-1abf1f5454b0/PBIDesktopSetup_x64.exe' -OutFile $installer
+          $signature = Get-AuthenticodeSignature -FilePath $installer
+          Write-Host "Installer signature: $($signature.Status) $($signature.SignerCertificate.Subject)"
+          if ($signature.Status -ne 'Valid' -or $signature.SignerCertificate.Subject -notmatch 'Microsoft Corporation') { throw 'Installer authenticity check failed' }
+          $proc = Start-Process -FilePath $installer -ArgumentList '-quiet','ACCEPT_EULA=1','ENABLECXP=0','DISABLE_UPDATE_NOTIFICATION=1','LANGUAGE=en-US' -PassThru -Wait
+          if ($proc.ExitCode -notin @(0,3010)) { throw "Power BI Desktop installation failed: $($proc.ExitCode)" }
+          $exe = Join-Path $env:ProgramFiles 'Microsoft Power BI Desktop\bin\PBIDesktop.exe'
+          if (-not (Test-Path -LiteralPath $exe)) { throw 'Desktop executable not found after installation' }
+          Write-Host "Desktop version: $((Get-Item -LiteralPath $exe).VersionInfo.FileVersion)"
+          "PBI_EXE=$exe" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+      - name: Open native project, refresh, save PBIX, reopen and reconcile DAX
+        shell: powershell
+        run: python scripts/export-desktop-pbix.py
+      - name: Preserve diagnostic evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: native-desktop-evidence
+          path: |
+            desktop-evidence/
+            runner-screen-probe.png
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Publish only verified native PBIX and reconciliation evidence
+        shell: powershell
+        run: |
+          $file = Get-Item -LiteralPath native/ProfitIQ.pbix
+          if ($file.Length -ge 95MB) { throw 'PBIX exceeds safe GitHub commit size; no push' }
+          if (-not (Test-Path desktop-evidence/after_reopen.json)) { throw 'Re-open verification evidence missing' }
+          $evidence = Get-Content desktop-evidence/after_reopen.json -Raw | ConvertFrom-Json
+          if ($evidence.status -ne 'PASS' -or $evidence.checks.Count -ne 13) { throw 'Verification did not pass' }
+          Copy-Item desktop-evidence/before_save.json docs/native-before-save.json
+          Copy-Item desktop-evidence/after_reopen.json docs/native-after-reopen.json
+          $hash = (Get-FileHash -LiteralPath $file.FullName -Algorithm SHA256).Hash
+          @("Verified native PBIX SHA256: $hash", "Run: https://github.com/$env:GITHUB_REPOSITORY/actions/runs/$env:GITHUB_RUN_ID") | Out-File docs/native-pbix-evidence.txt -Encoding utf8
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f native/ProfitIQ.pbix
+          git add docs/native-before-save.json docs/native-after-reopen.json docs/native-pbix-evidence.txt
+          git commit -m "Add native Power BI Desktop PBIX with reopen reconciliation evidence"
+          git push origin HEAD:main
