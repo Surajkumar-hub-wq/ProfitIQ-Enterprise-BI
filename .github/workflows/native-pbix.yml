@@ -33,6 +33,16 @@ jobs:
         run: |
           python -m pip install pywinauto pyautogui pillow
           python -c "import pyautogui; print(pyautogui.size()); pyautogui.screenshot().save('runner-screen-probe.png')"
+      - name: Validate scripts before installing Desktop
+        shell: powershell
+        run: |
+          python -m py_compile scripts/export-desktop-pbix.py
+          if ($LASTEXITCODE -ne 0) { throw 'Python script syntax check failed' }
+          $tokens = $null
+          $errors = $null
+          [void][System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path 'scripts/verify-desktop-model.ps1').Path, [ref]$tokens, [ref]$errors)
+          if ($errors.Count -gt 0) { $errors | Format-List | Out-String | Write-Host; throw 'PowerShell script syntax check failed' }
+          Write-Host 'PowerShell and Python syntax checks passed'
       - name: Download official Microsoft installer and verify signature
         shell: powershell
         run: |
