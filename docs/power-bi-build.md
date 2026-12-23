@@ -1,8 +1,16 @@
 # Power BI Desktop implementation guide
 
-The downloadable package includes a native **TMDL view script**, M queries and an importable theme, not a PBIX or prebuilt Power BI report. The offline HTML report is a separate working preview, not a substitute for native Power BI.
+The repository includes an editable **PBIP project** (eight pages and 72 visual definitions), a TMSL semantic model, TMDL view script, M queries and an importable theme. A verified PBIX is not included. The offline HTML report is a separate working preview, not a substitute for native Power BI.
 
-## 1. Build semantic model
+## Quick path: open the generated PBIP project
+
+1. Clone or download the full repository into a permanent Windows folder; install free Power BI Desktop.
+2. In a terminal at the repo root, install requirements and run `python -m src.build_pbip --data-folder "C:/path/to/ProfitIQ/data"`. This regenerates `native/` with your absolute data path. Do this before manually customizing the native pages; regeneration overwrites generated definitions.
+3. Open `native/ProfitIQ.pbip` in Desktop. If prompted, enable the Power BI project and enhanced report format options. Refresh data. Choose the theme from `powerbi/ProfitIQ-theme.json` if desired.
+4. Check the date table, visual fields, slicer behavior (scenario select one change), whole-month finance measures, and reconciliation checks below. Save As `ProfitIQ.pbix` only after verification.
+5. If Desktop rejects the source, use the manual TMDL/M path below. The project is authored offline and passed static checks, not verified to open/render in Desktop. Do not claim otherwise.
+
+## 1. Build semantic model (fallback manual path)
 1. Extract the project to a permanent folder. Install Power BI Desktop on Windows.
 2. Start a new blank Power BI file. Disable Auto date/time for this file. Open TMDL view (upgrade model compatibility if prompted).
 3. Open `powerbi/ProfitIQ-model.tmdl`, replace the literal `C:/ProfitIQ/data` with the extracted data folder (use forward slashes). Paste the full script in a new TMDL script tab. Preview and Apply; refresh the model. This script is intended for a **blank** model; createOrReplace can replace matching names in an existing model. Native execution is not verified in this environment.
@@ -22,7 +30,7 @@ The downloadable package includes a native **TMDL view script**, M queries and a
 
 Finance is monthly/branch; inventory is monthly/branch/product; sales are transaction-line (one row represents one fictional order). The monthly facts store month start in date. Monthly-level finance/inventory measures cannot be meaningfully allocated to individual product/customer or partial months. Use whole-month selections. Disable inappropriate slicer interactions. Operating expenses are branch-level and operating profit is not attributed to SKUs.
 
-## 3. Eight native report pages to build
+## 3. Eight native report pages and optional enhancements
 | Page | KPI cards | Main visual fields |
 |---|---|---|
 | Executive Overview | Net Revenue, Gross Profit, Operating Profit, Gross Margin % | Line: dim_date[month] and Net Revenue; bar: dim_product[category] and Net Revenue; branch table revenue + operating profit |

@@ -7,7 +7,7 @@ ProfitIQ is a synthetic multi-branch retail decision-support project: reconcile 
 [![Python and PostgreSQL CI](https://github.com/Surajkumar-hub-wq/ProfitIQ-Enterprise-BI/actions/workflows/ci.yml/badge.svg)](https://github.com/Surajkumar-hub-wq/ProfitIQ-Enterprise-BI/actions/workflows/ci.yml)
 
 ## Explore
-Open `preview/ProfitIQ.html` in your browser. Eight pages, year and branch selectors, a scenario slider and computed metrics use packaged synthetic data. The preview is not a Power BI file. For native implementation use [Power BI setup](docs/power-bi-build.md). The included TMDL script, Power Query M and theme are source deliverables; a verified PBIX is not included.
+Open `preview/ProfitIQ.html` in your browser. Eight pages, year and branch selectors, a scenario slider and computed metrics use packaged synthetic data. The preview is not a Power BI file. For native implementation use [Power BI setup](docs/power-bi-build.md). The repository now includes an editable [Power BI Project (PBIP)](native/ProfitIQ.pbip) with eight PBIR pages and a TMSL semantic model, plus TMDL, M and theme source. Native Desktop opening and refresh are not verified; a PBIX is not included.
 
 | Business question | Report page |
 |---|---|
@@ -58,6 +58,8 @@ psql -v ON_ERROR_STOP=1 -f sql/analytics.sql
 The loader is single-run into empty tables; a rerun rolls back on conflicts. Use a fresh database to regenerate rather than deleting production data. Docker local credentials are demo-only. AWS or paid services are not needed.
 
 ### Native Power BI
+Open the generated project via [native/ProfitIQ.pbip](native/ProfitIQ.pbip) after cloning or downloading the entire repository. Set the local DataFolder by running `python -m src.build_pbip --data-folder "C:/path/to/ProfitIQ/data"` before opening in Desktop. Eight pages, 72 visual definitions, 56 DAX measures and nine model relationships are included. All 86 schema-bearing JSON files passed Microsoft JSON-schema validation; this is not Desktop runtime validation. See the detailed guide below.
+
 [Step-by-step model setup and report page mapping](docs/power-bi-build.md). Use TMDL view in a blank Desktop model to apply ProfitIQ-model.tmdl with your local data folder. Alternatively use the seven typed M queries, manually define relationships and add measures. Mark date table, import theme, verify and save PBIX. Power BI Desktop execution and native visual creation must be completed on Windows; no PBIX is simulated. Use the provided DAX as source; native formula/runtime verification is pending.
 
 ## Repository map
@@ -66,7 +68,8 @@ The loader is single-run into empty tables; a rerun rolls back on conflicts. Use
 | data/ | synthetic CSVs, ready to import |
 | src/ | generator, validation, TMDL and report preview builders |
 | sql/ | PostgreSQL schema, transactional loading and analytic queries |
-| powerbi/ | TMDL source script, 40+ measures, M queries, theme |
+| powerbi/ | TMDL source script, 56 measures, M queries, theme |
+| native/ | editable PBIP/PBIR and TMSL model source; Desktop validation pending |
 | preview/ | eight-page standalone HTML report and template |
 | tests/ | Python integrity and negative-case tests |
 | docs/ | Power BI guide, data contract, reconciliation & verification |

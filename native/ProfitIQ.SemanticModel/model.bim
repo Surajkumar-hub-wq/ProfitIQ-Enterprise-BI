@@ -1,0 +1,901 @@
+{
+  "name": "ProfitIQ",
+  "compatibilityLevel": 1600,
+  "model": {
+    "name": "Model",
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "dim_date",
+        "columns": [
+          {
+            "name": "date",
+            "dataType": "dateTime",
+            "sourceColumn": "date",
+            "summarizeBy": "none",
+            "formatString": "yyyy-MM-dd",
+            "isKey": true
+          },
+          {
+            "name": "year",
+            "dataType": "int64",
+            "sourceColumn": "year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "quarter",
+            "dataType": "int64",
+            "sourceColumn": "quarter",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_number",
+            "dataType": "int64",
+            "sourceColumn": "month_number",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month",
+            "dataType": "string",
+            "sourceColumn": "month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_start",
+            "dataType": "dateTime",
+            "sourceColumn": "month_start",
+            "summarizeBy": "none",
+            "formatString": "yyyy-MM-dd"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_date",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"/dim_date.csv\"), [Delimiter=\",\", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"date\", type date}, {\"year\", Int64.Type}, {\"quarter\", Int64.Type}, {\"month_number\", Int64.Type}, {\"month\", type text}, {\"month_start\", type date}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "dataCategory": "Time"
+      },
+      {
+        "name": "dim_branch",
+        "columns": [
+          {
+            "name": "branch_id",
+            "dataType": "int64",
+            "sourceColumn": "branch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "branch",
+            "dataType": "string",
+            "sourceColumn": "branch",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "region",
+            "dataType": "string",
+            "sourceColumn": "region",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_branch",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"/dim_branch.csv\"), [Delimiter=\",\", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"branch_id\", Int64.Type}, {\"branch\", type text}, {\"region\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_product",
+        "columns": [
+          {
+            "name": "product_id",
+            "dataType": "int64",
+            "sourceColumn": "product_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "product",
+            "dataType": "string",
+            "sourceColumn": "product",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "category",
+            "dataType": "string",
+            "sourceColumn": "category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "list_price",
+            "dataType": "decimal",
+            "sourceColumn": "list_price",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "unit_cost",
+            "dataType": "decimal",
+            "sourceColumn": "unit_cost",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_product",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"/dim_product.csv\"), [Delimiter=\",\", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"product_id\", Int64.Type}, {\"product\", type text}, {\"category\", type text}, {\"list_price\", Currency.Type}, {\"unit_cost\", Currency.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_customer",
+        "columns": [
+          {
+            "name": "customer_id",
+            "dataType": "int64",
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "segment",
+            "dataType": "string",
+            "sourceColumn": "segment",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_customer",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"/dim_customer.csv\"), [Delimiter=\",\", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"customer_id\", Int64.Type}, {\"segment\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_sales",
+        "columns": [
+          {
+            "name": "sale_id",
+            "dataType": "int64",
+            "sourceColumn": "sale_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "date",
+            "dataType": "dateTime",
+            "sourceColumn": "date",
+            "summarizeBy": "none",
+            "formatString": "yyyy-MM-dd"
+          },
+          {
+            "name": "branch_id",
+            "dataType": "int64",
+            "sourceColumn": "branch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "product_id",
+            "dataType": "int64",
+            "sourceColumn": "product_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_id",
+            "dataType": "int64",
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "quantity",
+            "dataType": "int64",
+            "sourceColumn": "quantity",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "returned_units",
+            "dataType": "int64",
+            "sourceColumn": "returned_units",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "gross_sales",
+            "dataType": "decimal",
+            "sourceColumn": "gross_sales",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "discount_amount",
+            "dataType": "decimal",
+            "sourceColumn": "discount_amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "refund_amount",
+            "dataType": "decimal",
+            "sourceColumn": "refund_amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "net_sales",
+            "dataType": "decimal",
+            "sourceColumn": "net_sales",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "cogs",
+            "dataType": "decimal",
+            "sourceColumn": "cogs",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_sales",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"/fact_sales.csv\"), [Delimiter=\",\", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"sale_id\", Int64.Type}, {\"date\", type date}, {\"branch_id\", Int64.Type}, {\"product_id\", Int64.Type}, {\"customer_id\", Int64.Type}, {\"quantity\", Int64.Type}, {\"returned_units\", Int64.Type}, {\"gross_sales\", Currency.Type}, {\"discount_amount\", Currency.Type}, {\"refund_amount\", Currency.Type}, {\"net_sales\", Currency.Type}, {\"cogs\", Currency.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Gross Sales",
+            "expression": "SUM(fact_sales[gross_sales])",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Discounts",
+            "expression": "SUM(fact_sales[discount_amount])",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Refunds",
+            "expression": "SUM(fact_sales[refund_amount])",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Net Revenue",
+            "expression": "SUM(fact_sales[net_sales])",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "COGS",
+            "expression": "SUM(fact_sales[cogs])",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Gross Profit",
+            "expression": "[Net Revenue] - [COGS]",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Revenue Budget",
+            "expression": "IF(NOT [Invalid Finance Grain], SUM(fact_finance[revenue_budget]))",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Operating Expenses",
+            "expression": "IF(NOT [Invalid Finance Grain], SUM(fact_finance[opex]))",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Operating Profit",
+            "expression": "IF(NOT [Invalid Finance Grain], [Gross Profit] - [Operating Expenses])",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Profit Budget",
+            "expression": "IF(NOT [Invalid Finance Grain], SUM(fact_finance[profit_budget]))",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Revenue Variance",
+            "expression": "IF(NOT ISBLANK([Revenue Budget]), [Net Revenue] - [Revenue Budget])",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Profit Variance",
+            "expression": "IF(NOT ISBLANK([Profit Budget]), [Operating Profit] - [Profit Budget])",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Average Order Value",
+            "expression": "DIVIDE([Net Revenue], [Orders])",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Invalid Finance Grain",
+            "expression": "ISCROSSFILTERED(dim_product) || ISCROSSFILTERED(dim_customer) || ISFILTERED(dim_date[date])",
+            "formatString": "General",
+            "displayFolder": "Diagnostics"
+          },
+          {
+            "name": "Gross Margin %",
+            "expression": "DIVIDE([Gross Profit], [Net Revenue])",
+            "formatString": "0.0%",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Operating Margin %",
+            "expression": "DIVIDE([Operating Profit], [Net Revenue])",
+            "formatString": "0.0%",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Discount Rate %",
+            "expression": "DIVIDE([Discounts], [Gross Sales])",
+            "formatString": "0.0%",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Refund Rate %",
+            "expression": "DIVIDE([Refunds], [Gross Sales] - [Discounts])",
+            "formatString": "0.0%",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Revenue Variance %",
+            "expression": "DIVIDE([Revenue Variance], [Revenue Budget])",
+            "formatString": "0.0%",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Budget Attainment %",
+            "expression": "DIVIDE([Net Revenue], [Revenue Budget])",
+            "formatString": "0.0%",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Profit Variance %",
+            "expression": "DIVIDE([Profit Variance], [Profit Budget])",
+            "formatString": "0.0%",
+            "displayFolder": "Finance"
+          },
+          {
+            "name": "Orders",
+            "expression": "COUNTROWS(fact_sales)",
+            "formatString": "#,##0",
+            "displayFolder": "Sales"
+          },
+          {
+            "name": "Units Sold",
+            "expression": "SUM(fact_sales[quantity])",
+            "formatString": "#,##0",
+            "displayFolder": "Sales"
+          },
+          {
+            "name": "Returned Units",
+            "expression": "SUM(fact_sales[returned_units])",
+            "formatString": "#,##0",
+            "displayFolder": "Sales"
+          },
+          {
+            "name": "Net Units",
+            "expression": "[Units Sold] - [Returned Units]",
+            "formatString": "#,##0",
+            "displayFolder": "Sales"
+          },
+          {
+            "name": "Active Customers",
+            "expression": "DISTINCTCOUNT(fact_sales[customer_id])",
+            "formatString": "#,##0",
+            "displayFolder": "Sales"
+          },
+          {
+            "name": "Repeat Customers",
+            "expression": "COUNTROWS(FILTER(VALUES(fact_sales[customer_id]), CALCULATE([Orders]) > 1))",
+            "formatString": "#,##0",
+            "displayFolder": "Sales"
+          },
+          {
+            "name": "Active Branches",
+            "expression": "DISTINCTCOUNT(fact_sales[branch_id])",
+            "formatString": "#,##0",
+            "displayFolder": "Sales"
+          },
+          {
+            "name": "Active Products",
+            "expression": "DISTINCTCOUNT(fact_sales[product_id])",
+            "formatString": "#,##0",
+            "displayFolder": "Sales"
+          },
+          {
+            "name": "Repeat Customer %",
+            "expression": "DIVIDE([Repeat Customers], [Active Customers])",
+            "formatString": "0.0%",
+            "displayFolder": "Sales"
+          },
+          {
+            "name": "Return Unit Rate %",
+            "expression": "DIVIDE([Returned Units], [Units Sold])",
+            "formatString": "0.0%",
+            "displayFolder": "Sales"
+          },
+          {
+            "name": "Revenue per Customer",
+            "expression": "DIVIDE([Net Revenue], [Active Customers])",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Customer"
+          },
+          {
+            "name": "Gross Profit per Customer",
+            "expression": "DIVIDE([Gross Profit], [Active Customers])",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Customer"
+          },
+          {
+            "name": "Orders per Customer",
+            "expression": "DIVIDE([Orders], [Active Customers])",
+            "formatString": "#,##0.00",
+            "displayFolder": "Customer"
+          },
+          {
+            "name": "Revenue PY",
+            "expression": "CALCULATE([Net Revenue], DATEADD(dim_date[date], -1, YEAR))",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Time"
+          },
+          {
+            "name": "Revenue PM",
+            "expression": "CALCULATE([Net Revenue], DATEADD(dim_date[date], -1, MONTH))",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Time"
+          },
+          {
+            "name": "Gross Profit PY",
+            "expression": "CALCULATE([Gross Profit], DATEADD(dim_date[date], -1, YEAR))",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Time"
+          },
+          {
+            "name": "Orders PY",
+            "expression": "CALCULATE([Orders], DATEADD(dim_date[date], -1, YEAR))",
+            "formatString": "#,##0",
+            "displayFolder": "Time"
+          },
+          {
+            "name": "Revenue YoY %",
+            "expression": "DIVIDE([Net Revenue] - [Revenue PY], [Revenue PY])",
+            "formatString": "0.0%",
+            "displayFolder": "Time"
+          },
+          {
+            "name": "Revenue MoM %",
+            "expression": "DIVIDE([Net Revenue] - [Revenue PM], [Revenue PM])",
+            "formatString": "0.0%",
+            "displayFolder": "Time"
+          },
+          {
+            "name": "Gross Profit YoY %",
+            "expression": "DIVIDE([Gross Profit] - [Gross Profit PY], [Gross Profit PY])",
+            "formatString": "0.0%",
+            "displayFolder": "Time"
+          },
+          {
+            "name": "Orders YoY %",
+            "expression": "DIVIDE([Orders] - [Orders PY], [Orders PY])",
+            "formatString": "0.0%",
+            "displayFolder": "Time"
+          },
+          {
+            "name": "Revenue YTD",
+            "expression": "TOTALYTD([Net Revenue], dim_date[date])",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Time"
+          },
+          {
+            "name": "Gross Profit YTD",
+            "expression": "TOTALYTD([Gross Profit], dim_date[date])",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Time"
+          },
+          {
+            "name": "Latest Stock Date",
+            "expression": "MAX(fact_inventory[date])",
+            "formatString": "yyyy-mm-dd",
+            "displayFolder": "Inventory"
+          },
+          {
+            "name": "Ending Stock Units",
+            "expression": "IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = MAX(fact_inventory[date]) RETURN CALCULATE(SUM(fact_inventory[ending_units]), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))",
+            "formatString": "#,##0",
+            "displayFolder": "Inventory"
+          },
+          {
+            "name": "Ending Stock Value",
+            "expression": "IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = MAX(fact_inventory[date]) RETURN CALCULATE(SUM(fact_inventory[ending_value]), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Inventory"
+          },
+          {
+            "name": "Opening Stock Value",
+            "expression": "IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = MIN(fact_inventory[date]) RETURN CALCULATE(SUM(fact_inventory[opening_value]), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Inventory"
+          },
+          {
+            "name": "Low Stock Positions",
+            "expression": "IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = [Latest Stock Date] RETURN CALCULATE(COUNTROWS(FILTER(fact_inventory, fact_inventory[ending_units] <= fact_inventory[reorder_point])), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))",
+            "formatString": "#,##0",
+            "displayFolder": "Inventory"
+          },
+          {
+            "name": "Zero Stock Positions",
+            "expression": "IF(NOT ISCROSSFILTERED(dim_customer) && NOT ISFILTERED(dim_date[date]), VAR SnapshotDate = [Latest Stock Date] RETURN CALCULATE(COUNTROWS(FILTER(fact_inventory, fact_inventory[ending_units] = 0)), KEEPFILTERS(fact_inventory[date] = SnapshotDate)))",
+            "formatString": "#,##0",
+            "displayFolder": "Inventory"
+          },
+          {
+            "name": "Average Inventory Value",
+            "expression": "IF(NOT ISBLANK([Ending Stock Value]), DIVIDE([Opening Stock Value] + [Ending Stock Value], 2))",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Inventory"
+          },
+          {
+            "name": "Inventory Turnover",
+            "expression": "DIVIDE([COGS], [Average Inventory Value])",
+            "formatString": "0.00",
+            "displayFolder": "Inventory"
+          },
+          {
+            "name": "Inventory Days",
+            "expression": "DIVIDE(COUNTROWS(VALUES(dim_date[date])), [Inventory Turnover])",
+            "formatString": "0.0",
+            "displayFolder": "Inventory"
+          },
+          {
+            "name": "Trailing 3M Revenue Baseline",
+            "expression": "VAR LastMonth = MAX(dim_date[month_start]) VAR RangeStart = EDATE(LastMonth, -2) VAR Period = FILTER(ALL(dim_date), dim_date[date] >= RangeStart && dim_date[date] <= EOMONTH(LastMonth, 0)) RETURN IF(COUNTROWS(SUMMARIZE(Period, dim_date[month_start])) = 3, DIVIDE(CALCULATE([Net Revenue], Period), 3))",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Scenario"
+          },
+          {
+            "name": "Scenario Revenue",
+            "expression": "[Trailing 3M Revenue Baseline] * (1 + SELECTEDVALUE(scenario[change], 0))",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Scenario"
+          },
+          {
+            "name": "Scenario Revenue Delta",
+            "expression": "[Scenario Revenue] - [Trailing 3M Revenue Baseline]",
+            "formatString": "₹#,##0.00",
+            "displayFolder": "Scenario"
+          }
+        ]
+      },
+      {
+        "name": "fact_finance",
+        "columns": [
+          {
+            "name": "date",
+            "dataType": "dateTime",
+            "sourceColumn": "date",
+            "summarizeBy": "none",
+            "formatString": "yyyy-MM-dd"
+          },
+          {
+            "name": "branch_id",
+            "dataType": "int64",
+            "sourceColumn": "branch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "revenue_budget",
+            "dataType": "decimal",
+            "sourceColumn": "revenue_budget",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "profit_budget",
+            "dataType": "decimal",
+            "sourceColumn": "profit_budget",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "opex",
+            "dataType": "decimal",
+            "sourceColumn": "opex",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_finance",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"/fact_finance.csv\"), [Delimiter=\",\", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"date\", type date}, {\"branch_id\", Int64.Type}, {\"revenue_budget\", Currency.Type}, {\"profit_budget\", Currency.Type}, {\"opex\", Currency.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_inventory",
+        "columns": [
+          {
+            "name": "date",
+            "dataType": "dateTime",
+            "sourceColumn": "date",
+            "summarizeBy": "none",
+            "formatString": "yyyy-MM-dd"
+          },
+          {
+            "name": "branch_id",
+            "dataType": "int64",
+            "sourceColumn": "branch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "product_id",
+            "dataType": "int64",
+            "sourceColumn": "product_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "opening_units",
+            "dataType": "int64",
+            "sourceColumn": "opening_units",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "receipts_units",
+            "dataType": "int64",
+            "sourceColumn": "receipts_units",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "net_units_sold",
+            "dataType": "int64",
+            "sourceColumn": "net_units_sold",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ending_units",
+            "dataType": "int64",
+            "sourceColumn": "ending_units",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "unit_cost",
+            "dataType": "decimal",
+            "sourceColumn": "unit_cost",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "opening_value",
+            "dataType": "decimal",
+            "sourceColumn": "opening_value",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ending_value",
+            "dataType": "decimal",
+            "sourceColumn": "ending_value",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "reorder_point",
+            "dataType": "int64",
+            "sourceColumn": "reorder_point",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_inventory",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"/fact_inventory.csv\"), [Delimiter=\",\", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"date\", type date}, {\"branch_id\", Int64.Type}, {\"product_id\", Int64.Type}, {\"opening_units\", Int64.Type}, {\"receipts_units\", Int64.Type}, {\"net_units_sold\", Int64.Type}, {\"ending_units\", Int64.Type}, {\"unit_cost\", Currency.Type}, {\"opening_value\", Currency.Type}, {\"ending_value\", Currency.Type}, {\"reorder_point\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "scenario",
+        "columns": [
+          {
+            "name": "change",
+            "dataType": "double",
+            "sourceColumn": "change",
+            "summarizeBy": "none",
+            "formatString": "0%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "scenario",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "#table(type table [change=number], {{-0.2},{-0.1},{0},{0.1},{0.2}})"
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "fact_sales_dim_date",
+        "fromTable": "fact_sales",
+        "fromColumn": "date",
+        "toTable": "dim_date",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "fact_sales_dim_branch",
+        "fromTable": "fact_sales",
+        "fromColumn": "branch_id",
+        "toTable": "dim_branch",
+        "toColumn": "branch_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "fact_sales_dim_product",
+        "fromTable": "fact_sales",
+        "fromColumn": "product_id",
+        "toTable": "dim_product",
+        "toColumn": "product_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "fact_sales_dim_customer",
+        "fromTable": "fact_sales",
+        "fromColumn": "customer_id",
+        "toTable": "dim_customer",
+        "toColumn": "customer_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "fact_finance_dim_date",
+        "fromTable": "fact_finance",
+        "fromColumn": "date",
+        "toTable": "dim_date",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "fact_finance_dim_branch",
+        "fromTable": "fact_finance",
+        "fromColumn": "branch_id",
+        "toTable": "dim_branch",
+        "toColumn": "branch_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "fact_inventory_dim_date",
+        "fromTable": "fact_inventory",
+        "fromColumn": "date",
+        "toTable": "dim_date",
+        "toColumn": "date",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "fact_inventory_dim_branch",
+        "fromTable": "fact_inventory",
+        "fromColumn": "branch_id",
+        "toTable": "dim_branch",
+        "toColumn": "branch_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "fact_inventory_dim_product",
+        "fromTable": "fact_inventory",
+        "fromColumn": "product_id",
+        "toTable": "dim_product",
+        "toColumn": "product_id",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection"
+      }
+    ],
+    "expressions": [
+      {
+        "name": "DataFolder",
+        "kind": "m",
+        "expression": "\"C:/ProfitIQ/data\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ]
+  }
+}
