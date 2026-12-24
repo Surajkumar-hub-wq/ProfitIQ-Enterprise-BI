@@ -1,0 +1,18 @@
+ProfitIQ local verification — 2026-12-24
+Python 3.12.16 | Streamlit 1.69.0 | Plotly 6.9.0 | pandas 2.2.3
+Command: python -m unittest discover -s tests -v
+test_pages_filters_and_scenario (test_dashboard.DashboardAppTest) ... ok (288 page/filter combinations; scenario slider)
+test_all_scopes (test_dashboard.DashboardMetricsTest) ... ok (36 scopes)
+test_full_totals (test_dashboard.DashboardMetricsTest) ... ok
+test_scenario (test_dashboard.DashboardMetricsTest) ... ok
+test_generated_project (test_pbip.PBIPTest) ... ok
+test_corrupt_net (test_validation.TestQuality) ... ok
+test_duplicate (test_validation.TestQuality) ... ok
+test_orphan (test_validation.TestQuality) ... ok
+test_stock (test_validation.TestQuality) ... ok
+test_valid (test_validation.TestQuality) ... ok
+Ran 10 tests in 69.402s
+OK
+Local Streamlit HTTP health: ok; app root responded.
+Actual browser visual test: NOT COMPLETED (Chromium launcher missing executable).
+Streamlit emitted deprecation warnings for use_container_width; execution passed.

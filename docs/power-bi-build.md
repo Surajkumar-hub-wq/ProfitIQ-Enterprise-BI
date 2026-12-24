@@ -1,6 +1,6 @@
 # Power BI Desktop implementation guide
 
-The repository includes an editable **PBIP project** (eight pages and 72 visual definitions), a TMSL semantic model, TMDL view script, M queries and an importable theme. A verified PBIX is not included. The offline HTML report is a separate working preview, not a substitute for native Power BI.
+The repository includes an editable **PBIP project** (eight pages and 72 visual definitions), a TMSL semantic model, TMDL view script, M queries and an importable theme. A verified PBIX is not included. The Python Streamlit dashboard is a separate working application, not a substitute for native Power BI.
 
 ## Quick path: open the generated PBIP project
 
@@ -10,7 +10,7 @@ The repository includes an editable **PBIP project** (eight pages and 72 visual 
 2. In a terminal at the repo root, install requirements and run `python -m src.build_pbip --data-folder "C:/path/to/ProfitIQ/data"`. This regenerates `native/` with your absolute data path. Do this before manually customizing the native pages; regeneration overwrites generated definitions.
 3. Open `native/ProfitIQ.pbip` in Desktop. If prompted, enable the Power BI project and enhanced report format options. Refresh data. Choose the theme from `powerbi/ProfitIQ-theme.json` if desired.
 4. After a successful refresh, open DAX Query View and paste/run [desktop-verification.dax](desktop-verification.dax). Compare every Actual and Expected value. Check the date table, eight report pages, visual fields, slicer behavior (scenario select one change), whole-month finance measures, and reconciliation checks below. Save As `ProfitIQ.pbix` only after verification.
-5. If Desktop rejects the source, use the manual TMDL/M path below. The project is authored offline and passed static checks, not verified to open/render in Desktop. Do not claim otherwise.
+5. If Desktop rejects the source, use the manual TMDL/M path below. The project passed static checks and the latest Windows run opened/refreshed it and completed 13 DAX reconciliation checks before save. PBIX export/reopen and full visual testing remain pending.
 
 ## 1. Build semantic model (fallback manual path)
 1. Extract the project to a permanent folder. Install Power BI Desktop on Windows.
