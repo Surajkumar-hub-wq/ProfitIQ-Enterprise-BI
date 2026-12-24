@@ -34,6 +34,10 @@ Open the local URL printed by Streamlit (normally http://localhost:8501). Choose
 | Forecasting & Scenarios | Three-month trailing baseline and sensitivity slider |
 | Business Insights | Data-driven findings and areas to investigate |
 
+## Free hosting (optional)
+
+Deploy the Python dashboard on Streamlit Community Cloud with repository `Surajkumar-hub-wq/ProfitIQ-Enterprise-BI`, branch `main`, and entry point `app.py`. Alternatively, a [Render Blueprint](render.yaml) configures an explicitly free Python web service. The app reads packaged CSV data; no paid database or credentials are needed. See [deployment setup](docs/deployment.md). Public deployment has not been verified yet.
+
 ## Architecture
 
 ```mermaid
@@ -97,7 +101,7 @@ Refresh and apply changes, then run [desktop-verification.dax](docs/desktop-veri
 
 ## Evidence and limitations
 
-See [reconciliation](docs/reconciliation.json), [verification](docs/verification.md) and the [successful Python/PostgreSQL CI run](https://github.com/Surajkumar-hub-wq/ProfitIQ-Enterprise-BI/actions/runs/51021671577). All results are synthetic: no actual customer data, real profits, production deployment or measured business impact. The scenario baseline is descriptive sensitivity, not a trained forecast. No paid services were used.
+See [reconciliation](docs/reconciliation.json), [verification](docs/verification.md) and the [successful Python/PostgreSQL CI run](https://github.com/Surajkumar-hub-wq/ProfitIQ-Enterprise-BI/actions/runs/51598003177). All results are synthetic: no actual customer data, real profits, production deployment or measured business impact. The scenario baseline is descriptive sensitivity, not a trained forecast. No paid services were used.
 
 ## Recruiter demo (3 minutes)
 

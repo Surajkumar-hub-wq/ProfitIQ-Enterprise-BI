@@ -16,3 +16,6 @@ OK
 Local Streamlit HTTP health: ok; app root responded.
 Actual browser visual test: NOT COMPLETED (Chromium launcher missing executable).
 Streamlit emitted deprecation warnings for use_container_width; execution passed.
+
+GitHub Actions post-migration CI: SUCCESS (run 51598003177). All steps including unit tests and PostgreSQL schema/load/analytics succeeded.
+https://github.com/Surajkumar-hub-wq/ProfitIQ-Enterprise-BI/actions/runs/51598003177

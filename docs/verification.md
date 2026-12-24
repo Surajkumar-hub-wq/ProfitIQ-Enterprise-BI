@@ -20,3 +20,5 @@
 - Streamlit AppTest ran all 288 page/year/branch combinations and changed the scenario adjustment. All 10 unittest tests passed, including the original 6 Python data/model tests. All 36 scope reconciliations and full-scope verified totals passed.
 - Local Streamlit HTTP health endpoint returned `ok`, and the app root returned an HTTP response. Browser visual smoke testing was attempted, but the installed Chromium launcher lacked its binary; a full-browser visual review is not claimed.
 - Retired custom HTML/JavaScript preview and its obsolete implementation-specific tests after equivalent Python test coverage passed. Historical test logs are retained. Native Power BI files, SQL and original Python tests are unchanged.
+
+- [Post-migration GitHub CI](https://github.com/Surajkumar-hub-wq/ProfitIQ-Enterprise-BI/actions/runs/51598003177) completed successfully: dependency installation, reproducible data generation, the 10-test suite, data validation, and PostgreSQL schema, loading and analytics all passed. This is not a public-hosting test.
